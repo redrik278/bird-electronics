@@ -1,0 +1,286 @@
+{
+  "release": "v17.2",
+  "assets": [
+    {
+      "category": "air-conditioners",
+      "path": "/bird-v17-2/icons/air-conditioners.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "air-coolers",
+      "path": "/bird-v17-2/icons/air-coolers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "air-fryers",
+      "path": "/bird-v17-2/icons/air-fryers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "air-purifiers",
+      "path": "/bird-v17-2/icons/air-purifiers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "blenders-mixers",
+      "path": "/bird-v17-2/icons/blenders-mixers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "coffee-makers",
+      "path": "/bird-v17-2/icons/coffee-makers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "deep-freezers",
+      "path": "/bird-v17-2/icons/deep-freezers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "dehumidifiers",
+      "path": "/bird-v17-2/icons/dehumidifiers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "dishwashers",
+      "path": "/bird-v17-2/icons/dishwashers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "electric-irons",
+      "path": "/bird-v17-2/icons/electric-irons.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "electric-kettles",
+      "path": "/bird-v17-2/icons/electric-kettles.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "electric-ovens",
+      "path": "/bird-v17-2/icons/electric-ovens.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "fans",
+      "path": "/bird-v17-2/icons/fans.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "food-processors",
+      "path": "/bird-v17-2/icons/food-processors.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "garment-steamers",
+      "path": "/bird-v17-2/icons/garment-steamers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "gas-stoves",
+      "path": "/bird-v17-2/icons/gas-stoves.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "geysers-water-heaters",
+      "path": "/bird-v17-2/icons/geysers-water-heaters.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "hair-dryers",
+      "path": "/bird-v17-2/icons/hair-dryers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "induction-cookers",
+      "path": "/bird-v17-2/icons/induction-cookers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "infrared-cookers",
+      "path": "/bird-v17-2/icons/infrared-cookers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "juicers",
+      "path": "/bird-v17-2/icons/juicers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "kitchen-hoods",
+      "path": "/bird-v17-2/icons/kitchen-hoods.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "microwave-ovens",
+      "path": "/bird-v17-2/icons/microwave-ovens.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "other-home-electronics",
+      "path": "/bird-v17-2/icons/other-home-electronics.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "pressure-cookers",
+      "path": "/bird-v17-2/icons/pressure-cookers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "refrigerators-freezers",
+      "path": "/bird-v17-2/icons/refrigerators-freezers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "rice-electric-cookers",
+      "path": "/bird-v17-2/icons/rice-electric-cookers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "room-heaters",
+      "path": "/bird-v17-2/icons/room-heaters.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "sandwich-makers",
+      "path": "/bird-v17-2/icons/sandwich-makers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "televisions",
+      "path": "/bird-v17-2/icons/televisions.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "toasters",
+      "path": "/bird-v17-2/icons/toasters.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "vacuum-cleaners",
+      "path": "/bird-v17-2/icons/vacuum-cleaners.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "washing-machines",
+      "path": "/bird-v17-2/icons/washing-machines.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "water-dispensers",
+      "path": "/bird-v17-2/icons/water-dispensers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    },
+    {
+      "category": "water-purifiers",
+      "path": "/bird-v17-2/icons/water-purifiers.webp",
+      "width": 1024,
+      "height": 1024,
+      "kind": "Original AI-generated unbranded product-style illustration; not a photograph of a real merchant SKU",
+      "native_4k": false
+    }
+  ],
+  "note": "35 unique transparent photorealistic generic product illustrations, locally bundled. They are not genuine manufacturer photos or native 4K captures. Use them as category illustrations only, not product SKU photos."
+}

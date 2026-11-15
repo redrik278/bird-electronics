@@ -1,0 +1,54 @@
+/* Bird Electronics v39 footer geometry only. No font sizes, links or content are changed. */
+.site-footer .footer-main {
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  column-gap:clamp(20px,2.9vw,46px);
+  align-items:stretch;
+  padding-bottom:28px;
+}
+.site-footer .footer-main > div {
+  min-width:0;
+  height:100%;
+  align-self:stretch;
+}
+.site-footer .footer-main .footer-about {grid-column:auto;}
+
+/* Content formerly stacked in column one now has three equally wide groups below it.
+   display:contents preserves the original React portal ownership and link semantics. */
+.site-footer .bird-footer-details {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  column-gap:clamp(20px,2.9vw,46px);
+  border-top:1px solid #20384b;
+  padding:24px 0 32px;
+}
+.site-footer .bird-footer-details > .bird-footer-portal-slot,
+.site-footer .bird-footer-portal-slot > .bird-v182-footer-portal,
+.site-footer .bird-footer-portal-slot .bird-v182-footer-information {
+  display:contents;
+}
+.site-footer .bird-footer-details .bird-v182-store-address,
+.site-footer .bird-footer-details .bird-v182-footer-payments,
+.site-footer .bird-footer-details .bird-footer-social-slot {
+  min-width:0;
+  align-self:stretch;
+  margin:0;
+}
+.site-footer .bird-footer-details .bird-v182-footer-information {
+  max-width:none;
+  margin-top:0;
+}
+.site-footer .bird-footer-social-slot > div {margin-top:0;}
+
+@media (max-width:900px){
+  .site-footer .footer-main {grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px;}
+  .site-footer .bird-footer-details {grid-template-columns:repeat(2,minmax(0,1fr));row-gap:25px;}
+  .site-footer .bird-footer-social-slot {grid-column:1/-1;}
+}
+@media (max-width:690px){
+  .site-footer .footer-main {grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px;}
+  .site-footer .footer-main .footer-about {grid-column:1/-1;}
+  .site-footer .bird-footer-details {grid-template-columns:minmax(0,1fr);row-gap:25px;}
+  .site-footer .bird-footer-social-slot {grid-column:auto;}
+}
+@media print{.site-footer .bird-footer-details{display:none;}}

@@ -1,0 +1,8 @@
+﻿
+# Bird v16: do not deploy backups, downloaded releases, logs or development credentials.
+.env*
+.bird-install-backups/
+.bird-release-staging/
+.bird-ui-backups/
+*.zip
+*.log

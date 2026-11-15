@@ -1,17 +1,14 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
+import type { NextConfig } from 'next';
+const nextConfig:NextConfig={
+  // Traditional ISR is used for this package. Review multi-instance caching
+  // before activating Cache Components in a future distributed deployment.
+  cacheComponents:false,
+  poweredByHeader:false,
+  async headers(){return [{source:'/(.*)',headers:[
+    {key:'X-Content-Type-Options',value:'nosniff'},
+    {key:'Referrer-Policy',value:'strict-origin-when-cross-origin'},
+    {key:'X-Frame-Options',value:'DENY'},
+    {key:'Permissions-Policy',value:'camera=(), microphone=(), geolocation=()'}
+  ]}];}
 };
-
 export default nextConfig;

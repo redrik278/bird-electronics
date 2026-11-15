@@ -1,0 +1,40 @@
+/* Bird Electronics v9. Cambria-forward, readable bilingual UI and light/dark themes. */
+:root{--readable-bg:#f8fafc;--readable-panel:#fff;--readable-text:#152b37;--readable-sub:#415868;--readable-border:#c7d6dc;--readable-input:#fff;--readable-shadow:0 12px 38px rgba(19,42,56,.07)}
+html[data-theme="dark"]{color-scheme:dark;--navy:#0f2835;--dark:#07151f;--teal:#43c9b6;--amber:#ffd37c;--ink:#edf5f7;--muted:#b7c9d3;--line:#3d5660;--bg:#0b1924;--white:#192d38;--shadow:0 16px 45px rgba(0,0,0,.25);--readable-bg:#0b1924;--readable-panel:#182e3a;--readable-text:#eef7fa;--readable-sub:#c4d4db;--readable-border:#395360;--readable-input:#162c38;--readable-shadow:0 14px 42px rgba(0,0,0,.32)}
+body{background:var(--readable-bg)!important;color:var(--readable-text)!important;font-family:Cambria,Georgia,'Noto Serif Bengali','Noto Sans Bengali',serif;line-height:1.65}
+html[lang="bn"] body{font-family:'Noto Serif Bengali','Noto Sans Bengali','SolaimanLipi',Cambria,Georgia,serif;font-size:1.045rem;line-height:1.8}
+button,input,select,textarea{font-family:inherit;min-height:40px}
+.preference-switches{display:flex;align-items:center;gap:8px;flex-shrink:0}.preference-switches button{display:inline-flex;align-items:center;justify-content:center;gap:5px;border:1px solid #829ea9;border-radius:9px;padding:8px 10px;background:#22434c;color:#f9fcfd;font-size:.95rem;font-weight:700;cursor:pointer;min-height:42px}.preference-switches button:hover{background:#335762}.preference-switches button:focus-visible{outline:3px solid #ffda8a;outline-offset:2px}
+.brand-research-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0 32px}.brand-research-links strong{font-size:1.06rem;color:var(--readable-text);margin-right:4px}.brand-research-links a{border:1px solid var(--readable-border);background:var(--readable-panel);color:var(--readable-text);padding:8px 13px;border-radius:99px;text-decoration:none;font-size:1.02rem;font-weight:700}.brand-research-links a:hover{border-color:var(--teal);text-decoration:underline}
+html[data-theme="dark"] :is(.inner-page,.home-section,.footer-main,.footer-bottom,.coverage-table-wrap,.catalog-results){color:var(--readable-text)}
+html[data-theme="dark"] :is(.product-card,.category-tile,.appliance-category-tile,.filter-panel,.finder-panel,.coverage-cards>div,.coverage-table-wrap,.product-detail,.product-gallery,.product-specs,.comparison-scroll,.comparison-table,.page-controls button,.newsletter,.perks-row,.perks-row>div,.site-footer,.side-hero,.store-card,.empty-state,.research-detail-notice,.demo-strip){background-color:var(--readable-panel)!important;color:var(--readable-text)!important;border-color:var(--readable-border)!important}
+html[data-theme="dark"] :is(.product-body,.product-title,.product-category,.product-spec,.product-bottom,.section-heading h2,.inner-page h1,.page-intro,.footer-main h3,.footer-main a,.footer-about p,.footer-mini,.detail-info,.detail-info h1,.detail-info h3,.detail-sub,.detail-specs span,.detail-specs b,.gallery-caption,.ref-label,.coverage-note,.page-eyebrow,.filter-group h3,.filter-radio,.results-count,.appliance-price strong,.stock-pill,.footer-bottom,.newsletter p){color:var(--readable-text)!important}
+html[data-theme="dark"] :is(.product-spec,.ref-label,.gallery-caption,.detail-sub,.coverage-note,.footer-about p,.footer-mini,.page-intro){color:var(--readable-sub)!important}
+html[data-theme="dark"] :is(input,select,textarea,.inline-search,.catalog-tools,.filter-group select,.finder-panel select,.mobile-menu input){background:var(--readable-input)!important;color:var(--readable-text)!important;border-color:var(--readable-border)!important}
+html[data-theme="dark"] .appliance-card .product-art{background:#f5f8fb!important}
+html[data-theme="dark"] .appliance-card .product-art img{mix-blend-mode:normal}
+html[data-theme="dark"] .product-badge{background:#284d50!important;color:#e3fff5!important}
+html[data-theme="dark"] .research-stock{background:#29413f!important;color:#dbf7e7!important}
+html[data-theme="dark"] .site-header{background:#0d2634!important}
+html[data-theme="dark"] .category-nav{background:#152f3b!important;color:#e5f7f9!important;border-color:#34515e!important}
+html[data-theme="dark"] .mobile-menu{background:#172d38!important}
+html[data-theme="dark"] .mobile-menu>a{color:#f1f9fb!important;border-color:#2f4a58!important}
+html[data-theme="dark"] .mobile-bottom{background:#142d3b!important;border-color:#3b5863!important}
+html[data-theme="dark"] .mobile-bottom a{color:#eef6fa!important}
+html[data-theme="dark"] .appliance-hero{background:linear-gradient(120deg,#0c2633,#12505c)!important}
+html[data-theme="dark"] .side-hero{background:linear-gradient(115deg,#173844,#204757)!important}
+html[data-theme="dark"] .side-hero h2,html[data-theme="dark"] .side-hero b,html[data-theme="dark"] .side-hero span{color:#f1fbff!important}
+html[data-theme="dark"] :is(.btn-dark,.details-mini,.add-circle){color:#fff}
+html[data-theme="dark"] .appliance-promo{background:linear-gradient(120deg,#123e48,#154f55)!important}
+html[data-theme="dark"] .appliance-promo :is(h2,p,.eyebrow){color:#f0fff8!important}
+html[data-theme="dark"] .footer-bottom{border-top-color:#3a5563!important}
+html[data-theme="dark"] .comparison-table th,html[data-theme="dark"] .comparison-table td,html[data-theme="dark"] .coverage-table td,html[data-theme="dark"] .coverage-table th{border-color:#3e5b69!important;color:#f0f8fb!important}
+html[data-theme="dark"] a:not(.btn):hover{color:#80e4d8}
+:root a:focus-visible{outline:3px solid #eaa500;outline-offset:3px}
+html[data-theme="dark"] a:focus-visible,html[data-theme="dark"] button:focus-visible{outline-color:#ffdf7d}
+html[lang="bn"] .product-title{font-size:1.06rem;line-height:1.62}
+html[lang="bn"] .filter-group label,html[lang="bn"] .category-nav-inner a{font-size:1rem}
+@media(max-width:1240px){.preference-switches button span{font-size:.85rem}.header-main{gap:12px}.header-actions{gap:10px}}
+@media(max-width:850px){.preference-switches{margin-left:auto}.preference-switches button{padding:7px}.preference-switches button span{display:none}.mobile-menu-btn{margin-left:0}}
+@media(max-width:690px){.preference-switches{margin-left:auto;gap:7px}.preference-switches button{min-width:42px;height:42px;min-height:42px}.mobile-menu-btn{margin-left:0}.brand-research-links{margin:12px 0 20px}.brand-research-links strong{width:100%}.brand-research-links a{font-size:.98rem}.appliance-card .product-title{font-size:1rem;line-height:1.48}.appliance-card .product-spec{font-size:.91rem}}
+@media(prefers-reduced-motion:reduce){.preference-switches *, .brand-research-links *{transition:none!important}}

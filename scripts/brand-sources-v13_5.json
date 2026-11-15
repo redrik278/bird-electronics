@@ -1,0 +1,17 @@
+{
+  "release": "Bird Electronics logo completion v13.5",
+  "source": "Wikimedia Commons verified manufacturer artwork",
+  "assets": [
+    {"brand": "walton", "file": "Walton Group Logo.png", "format": "png", "note": "Group mark; check against current Walton consumer-brand artwork before public launch"},
+    {"brand": "tcl", "file": "Logo of the TCL Corporation.svg", "format": "svg"},
+    {"brand": "beko", "file": "New Beko logo.svg", "format": "svg"},
+    {"brand": "daikin", "file": "DAIKIN logo.svg", "format": "svg"},
+    {"brand": "delonghi", "file": "De’Longhi.svg", "format": "svg"},
+    {"brand": "kelvinator", "file": "Logo text Kelvinator.svg", "format": "svg", "note": "Official-mark source may differ across regional licensing"},
+    {"brand": "kenwood", "file": "Kenwood Ltd Logo.svg", "format": "svg", "note": "UK kitchen-appliance brand, not the unrelated Japanese audio company"},
+    {"brand": "sharp", "file": "Logo of the Sharp Corporation.svg", "format": "svg"},
+    {"brand": "tefal", "file": "Tefal logo.svg", "format": "svg"},
+    {"brand": "whirlpool", "file": "Whirlpool Corporation Logo (as of 2017).svg", "format": "svg"}
+  ],
+  "ambiguousOrUnverified": ["general", "oraimo", "pigeon", "pureit", "rowa", "smart", "tesy", "transtec"]
+}

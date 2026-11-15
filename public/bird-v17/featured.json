@@ -1,0 +1,7 @@
+{
+  "productIds":[],
+  "categoryOrder":["televisions","air-conditioners","washing-machines","refrigerators-freezers","blenders-mixers"],
+  "rotationSeconds":6,
+  "refreshMinutes":5,
+  "note":"ProductIds are merchant-approved IDs returned from /api/v15/products; no researched SKU is automatically promoted as available."
+}

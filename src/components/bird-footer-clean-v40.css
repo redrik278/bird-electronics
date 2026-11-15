@@ -1,0 +1,32 @@
+/* Bird Electronics v40: ONE clean footer, four equal-width columns; no font-size overrides. */
+.site-footer .footer-main{
+ display:grid;
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ align-items:stretch;
+ gap:clamp(18px,2.7vw,42px);
+ padding-bottom:42px;
+}
+.site-footer .footer-main > div{min-width:0;align-self:stretch;}
+.site-footer .footer-main .footer-about{grid-column:auto;}
+.site-footer .bird-v40-store-address{
+ display:flex;flex-direction:column;align-items:flex-start;
+ margin:24px 0 0;padding:0;
+ font-style:normal;color:#b3c9d1;line-height:1.7;
+}
+.site-footer .bird-v40-store-address .bird-v182-address-label{
+ display:block;margin:0 0 7px;
+}
+.site-footer .bird-v40-store-address a{margin:9px 0 0;text-decoration:underline;text-underline-offset:3px;}
+.site-footer .footer-about > div:has(nav){margin-top:24px;}
+/* Footer bottom retains only its original copyright rule, not a new details row. */
+@media (max-width:920px){
+ .site-footer .footer-main{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px;}
+}
+@media (max-width:690px){
+ .site-footer .footer-main{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px;}
+ .site-footer .footer-main .footer-about{grid-column:1/-1;}
+}
+@media (max-width:420px){
+ .site-footer .footer-main{grid-template-columns:minmax(0,1fr);}
+ .site-footer .footer-main .footer-about{grid-column:auto;}
+}

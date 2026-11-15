@@ -1,0 +1,11 @@
+/* Bird Electronics: compact, responsive footer social links. Scoped to this component. */
+.group {margin-top: 22px;}
+.heading {margin: 0 0 11px !important; color: #d6e8ed !important; font-size: 12px !important; font-weight: 700; letter-spacing: .02em; line-height: 1.4 !important;}
+.icons {display: flex; align-items: center; flex-wrap: wrap; gap: 10px;}
+.icons a {width: 42px; height: 42px; flex: 0 0 42px; display: inline-flex; align-items: center; justify-content: center; background: #172c3d; border: 1px solid #345065; border-radius: 11px; color: #e7f3f6; text-decoration: none; transition: background-color .2s ease, border-color .2s ease, transform .2s ease;}
+.icons svg {display: block; width: 20px; height: 20px;}
+.icons a:hover {transform: translateY(-2px); border-color: #82d4cf; background: #254452; color: #fff;}
+.icons a:focus-visible {outline: 3px solid #9ee3df; outline-offset: 4px;}
+@media (max-width: 690px) {.group {margin-top: 19px;} .icons {gap: 12px;} .icons a {width: 44px; height: 44px; flex-basis: 44px;}}
+@media (prefers-reduced-motion: reduce) {.icons a {transition: none;} .icons a:hover {transform: none;}}
+@media print {.group {display: none;}}

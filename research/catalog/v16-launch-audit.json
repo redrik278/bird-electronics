@@ -1,0 +1,48 @@
+{
+  "createdAt": "2026-11-13T17:25:28.042Z",
+  "release": "Bird Electronics v16 public prelaunch",
+  "status": "LOCAL_SOURCE_READY",
+  "publicLaunchChecks": [
+    {
+      "check": "Next.js 16 project present",
+      "pass": true
+    },
+    {
+      "check": "Public prelaunch page installed",
+      "pass": true
+    },
+    {
+      "check": "Production commerce/API gate installed",
+      "pass": true
+    },
+    {
+      "check": "Manual-onboarding instructions installed",
+      "pass": true
+    },
+    {
+      "check": "Ready-to-use Vercel deployment helper installed",
+      "pass": true
+    },
+    {
+      "check": "v15 operations preserved",
+      "pass": true
+    }
+  ],
+  "externalDeploymentVerified": false,
+  "domainVerified": false,
+  "commerceLive": false,
+  "commerceReadinessFromPreviousAudit": {
+    "passed": 0,
+    "total": 16,
+    "ready": false
+  },
+  "manualApprovalsPending": [
+    "prices",
+    "inventory",
+    "delivery",
+    "product image permissions",
+    "payment merchant configuration",
+    "hosting/account/domain verification",
+    "live transaction tests"
+  ]
+}

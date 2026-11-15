@@ -1,0 +1,41 @@
+{
+  "version": "14.7",
+  "added": [
+    "general",
+    "rowa",
+    "oraimo",
+    "transtec"
+  ],
+  "paths": {
+    "general": "/brand-logos/bird-v14-7/general.svg",
+    "rowa": "/brand-logos/bird-v14-7/rowa.svg",
+    "oraimo": "/brand-logos/bird-v14-7/oraimo.svg",
+    "transtec": "/brand-logos/bird-v14-7/transtec.svg"
+  },
+  "assets": {
+    "general": {
+      "sha256": "a9dcd9e43e722060ef5b01cec7a56bf523a5269ccc8938f8db6c2c9e776bd7f6",
+      "bytes": 2498,
+      "source": "Reference-guided transparent SVG artwork; not manufacturer-issued master asset"
+    },
+    "rowa": {
+      "sha256": "c785aa287fed6aa2ae238adad4565ac738e26289324b4d22b7b682c820c3ad17",
+      "bytes": 936,
+      "source": "Reference-guided transparent SVG artwork; not manufacturer-issued master asset"
+    },
+    "oraimo": {
+      "sha256": "1ce8011cdb811565a289e6efb80180a81b6ffdd10002abab3231be8736589a4d",
+      "bytes": 4259,
+      "source": "Reference-guided transparent SVG artwork; not manufacturer-issued master asset"
+    },
+    "transtec": {
+      "sha256": "b3f8d0b97e65e22b068fb144eb45c3bf627763ef575d13eb0036b740ca8ef729",
+      "bytes": 2910,
+      "source": "Reference-guided transparent SVG artwork; not manufacturer-issued master asset"
+    }
+  },
+  "remainingFromV146": [],
+  "allFourArtPresent": true,
+  "artworkProvenance": "Independent high-resolution SVG recreations informed by linked brand references, not exact official files supplied by owners",
+  "note": "The four brand names now render as local vector graphics, with no remote requests. This does not grant trademark rights or imply an authorized dealership."
+}

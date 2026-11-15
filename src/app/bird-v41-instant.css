@@ -1,0 +1,331 @@
+/* Bird v41: no post-hydration hero overlay. The final carousel is server-rendered. */
+.bird-v41-hero-frame{position:relative;isolation:isolate;overflow:hidden}
+.bird-v41-hero-root{position:absolute;inset:0;overflow:hidden;isolation:isolate;border-radius:inherit;color:#fff}
+.bird-v41-hero-root .bird-v17-hero-card{height:100%;box-sizing:border-box}
+.bird-v41-hero-root .bird-v17-hero-image img{object-fit:contain;background:linear-gradient(#f5f8f9,#e5edf0)}
+/* Only the two existing floating contact buttons are affected. Do not hide popover link labels. */
+#bird-v17-contact-dock>.bird-v17-floating-action{width:48px;height:48px;min-width:48px;padding:0;box-sizing:border-box;gap:0;display:flex;align-items:center;justify-content:center;border-radius:50%;line-height:1}
+#bird-v17-contact-dock>.bird-v17-floating-action>.bird-v17-contact-icon{flex-shrink:0;margin:0}
+#bird-v17-contact-dock>.bird-v17-floating-action[data-service="imo"]{background:#1768b8}
+#bird-v17-contact-dock>.bird-v17-floating-action:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:690px){.bird-v41-hero-frame{min-height:460px}.bird-v41-hero-root .bird-v17-hero-card{min-height:460px}}
+
+/* Bird v42: readable hero at every carousel slide, no controls overlapping text.
+ * Only v41's server-rendered hero is affected: footer/header/catalog untouched. */
+.bird-v41-hero-root .bird-v17-hero-card{
+ display:grid;
+ grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+ grid-template-rows:minmax(0,1fr) auto;
+ grid-template-areas:"copy media" "controls controls";
+ align-items:center;
+ gap:12px 24px;
+ padding:clamp(18px,2.6vw,32px);
+ min-width:0;
+ overflow:hidden;
+}
+.bird-v41-hero-root .bird-v17-hero-copy{grid-area:copy;min-width:0;max-height:100%;overflow:hidden;align-self:center}
+.bird-v41-hero-root .bird-v17-hero-copy h2{
+ font-size:clamp(25px,2.75vw,39px);
+ line-height:1.1;
+ margin:10px 0 9px;
+ letter-spacing:-.025em;
+ overflow:hidden;
+ display:-webkit-box;
+ -webkit-box-orient:vertical;
+ -webkit-line-clamp:3;
+ overflow-wrap:anywhere;
+}
+.bird-v41-hero-root .bird-v17-hero-copy p{
+ font-size:clamp(12px,1.05vw,14px);
+ line-height:1.45;
+ margin:0 0 13px;
+ display:-webkit-box;
+ -webkit-box-orient:vertical;
+ -webkit-line-clamp:2;
+ overflow:hidden;
+ overflow-wrap:anywhere;
+}
+.bird-v41-hero-root .bird-v17-eyebrow{font-size:clamp(10px,1vw,12px);letter-spacing:.10em}
+.bird-v41-hero-root .bird-v17-hero-actions a{padding:10px 13px;min-height:38px;box-sizing:border-box}
+.bird-v41-hero-root .bird-v17-hero-image{
+ grid-area:media;
+ height:clamp(190px,23vw,270px);
+ max-height:100%;
+ min-height:170px;
+ width:100%;
+ max-width:100%;
+ overflow:hidden;
+ align-self:center;
+ background:#f3f8f8;
+ box-shadow:0 12px 27px #03252a36;
+}
+.bird-v41-hero-root .bird-v17-hero-image img{object-fit:contain;object-position:center;background:#f3f8f8}
+.bird-v41-hero-root .bird-v17-hero-controls{
+ grid-area:controls;
+ position:relative;
+ inset:auto;
+ width:auto;
+ min-height:36px;
+ margin:0;
+ padding:10px 0 0;
+ border-top:1px solid #ffffff40;
+ display:flex;
+ align-items:center;
+ justify-content:flex-start;
+ box-sizing:border-box;
+}
+.bird-v41-hero-root .bird-v17-hero-pills{gap:8px;flex-wrap:nowrap}
+.bird-v41-hero-root .bird-v17-hero-pills button{min-width:32px;min-height:32px;padding:4px 7px}
+@media(max-width:960px){
+ .bird-v41-hero-root .bird-v17-hero-card{gap:9px 14px;padding:19px}
+ .bird-v41-hero-root .bird-v17-hero-copy h2{font-size:clamp(22px,2.7vw,31px);-webkit-line-clamp:3}
+ .bird-v41-hero-root .bird-v17-hero-image{min-height:170px}
+}
+@media(max-width:690px){
+ .bird-v41-hero-root .bird-v17-hero-card{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"copy" "controls";padding:23px}
+ .bird-v41-hero-root .bird-v17-hero-image{display:none}
+ .bird-v41-hero-root .bird-v17-hero-copy h2{font-size:clamp(27px,6vw,36px);-webkit-line-clamp:4}
+ .bird-v41-hero-root .bird-v17-hero-copy p{-webkit-line-clamp:3}
+ .bird-v41-hero-root .bird-v17-hero-controls{padding-top:10px}
+}
+
+/* BEGIN BIRD V43 LAUNCH UI POLISH -- homepage only, reversible */
+/* The selectors are deliberately bound to the React homepage carousel.
+   Admin, account, cart, checkout, footer and other routes retain their styles. */
+@supports selector(body:has(.bird-v41-hero-frame)) {
+  body:has(#main-content .bird-v41-hero-frame) {
+    --bird-v43-ink:#16313b;
+    --bird-v43-muted:#657983;
+    --bird-v43-line:#e4ebed;
+    --bird-v43-teal:#0d5661;
+    --bird-v43-gold:#f2be6d;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .home-top{margin-top:22px}
+  body:has(#main-content .bird-v41-hero-frame) #main-content .hero-grid{gap:18px}
+  /* Keep the existing fast server-rendered carousel, photos, labels and dots. */
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-frame{
+    border-radius:24px;
+    box-shadow:0 20px 42px rgba(7,40,48,.13);
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-card{
+    font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;
+    background:linear-gradient(118deg,#082c36 0%,#10515d 57%,#176c72 100%);
+    gap:14px clamp(22px,3.1vw,40px);
+    padding:clamp(24px,3.3vw,43px);
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-card::before{
+    opacity:.24;
+    background:radial-gradient(ellipse at 90% 14%,rgba(124,217,204,.36),transparent 42%),
+      repeating-linear-gradient(135deg,transparent 0 66px,rgba(255,255,255,.075) 67px,transparent 68px);
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-copy{max-width:650px}
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-eyebrow{
+    color:#f4ca82;letter-spacing:.17em;font-weight:800;font-size:11px;
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-copy h2{
+    font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;
+    font-size:clamp(27px,2.85vw,42px);font-weight:760;letter-spacing:-.045em;
+    line-height:1.13;margin:12px 0 12px;overflow-wrap:break-word;
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-copy p{
+    font-family:'Segoe UI',system-ui,Arial,sans-serif;
+    color:#c4e0e0;font-size:clamp(12px,1.05vw,14px);line-height:1.55;
+    margin-bottom:17px;
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-actions a{
+    background:var(--bird-v43-gold);color:#13343c;border-radius:12px;
+    font:750 12px/1.25 'Segoe UI',system-ui,Arial,sans-serif;
+    padding:12px 18px;min-height:44px;
+    box-shadow:0 7px 20px rgba(7,20,25,.15);
+    transition:background-color .2s,transform .2s;
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-actions a:hover{
+    background:#ffcf83;transform:translateY(-2px);
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-image{
+    border-radius:18px;background:#f8faf9;
+    border:1px solid rgba(255,255,255,.42);
+    box-shadow:0 22px 40px rgba(0,19,28,.21);
+    height:clamp(190px,22vw,276px);
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-image img{
+    background:#f8faf9;object-fit:contain;
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-controls{
+    border-top:1px solid rgba(255,255,255,.18);padding-top:12px;
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-pills{gap:9px}
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-pills button{
+    width:34px;height:34px;min-width:34px;min-height:34px;border-radius:50%;
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+    color:#f0f7f7;transition:background-color .2s,border-color .2s;
+    font:750 11px/1 'Segoe UI',system-ui,Arial,sans-serif;
+  }
+  body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-pills button[aria-current="true"]{
+    background:var(--bird-v43-gold);color:#16363c;border-color:var(--bird-v43-gold);
+  }
+  /* The supporting category tiles use the same calm, premium visual language. */
+  body:has(#main-content .bird-v41-hero-frame) #main-content .side-hero{
+    border-radius:22px;border:1px solid rgba(12,78,91,.06);
+    box-shadow:0 7px 22px rgba(11,43,55,.06);
+    transition:box-shadow .2s,transform .2s;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .side-hero:hover{
+    transform:translateY(-3px);box-shadow:0 14px 30px rgba(11,43,55,.11);
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .side-hero-top{
+    background:linear-gradient(130deg,#e8f6f5,#dcebf1);
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .side-hero-bottom{
+    background:linear-gradient(130deg,#fff2dc,#f6e3c6);
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .side-hero h2{
+    letter-spacing:-.04em;line-height:1.13;
+  }
+  /* Trust points and section headings gain whitespace, not new marketing claims. */
+  body:has(#main-content .bird-v41-hero-frame) #main-content .perks-row{
+    border-radius:18px;border:1px solid var(--bird-v43-line);
+    box-shadow:0 8px 28px rgba(28,70,75,.045);overflow:hidden;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .perks-row>div{
+    border-color:var(--bird-v43-line);
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .home-section{margin-top:clamp(46px,5.2vw,76px)}
+  body:has(#main-content .bird-v41-hero-frame) #main-content .section-heading{margin-bottom:25px}
+  body:has(#main-content .bird-v41-hero-frame) #main-content .section-heading h2{
+    color:var(--bird-v43-ink);font-size:clamp(25px,2.6vw,34px);letter-spacing:-.045em;
+    line-height:1.2;
+  }
+  /* Category cards: focused, legible, touch-friendly. */
+  body:has(#main-content .bird-v41-hero-frame) #main-content .category-tile{
+    border-radius:18px;border:1px solid var(--bird-v43-line);
+    box-shadow:0 5px 18px rgba(28,70,75,.04);
+    padding:22px;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .category-tile:hover{
+    border-color:#8cc6c9;box-shadow:0 16px 28px rgba(12,55,64,.11);
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .cat-icon{
+    border-radius:15px;background:#eaf5f4;width:65px;height:65px;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .category-tile strong{
+    color:var(--bird-v43-ink);font-size:13px;line-height:1.35;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .category-tile small{
+    line-height:1.5;color:var(--bird-v43-muted);
+  }
+  /* Product cards preserve existing prices, stock, buttons and actual images. */
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-grid{gap:clamp(12px,1.6vw,21px)}
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-card{
+    border:1px solid var(--bird-v43-line);border-radius:19px;
+    box-shadow:0 6px 21px rgba(20,62,70,.035);
+    display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-card:hover{
+    transform:translateY(-4px);box-shadow:0 20px 36px rgba(20,62,70,.11);
+    border-color:#b2d1d1;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-image-wrap{padding:12px 12px 0}
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-art{
+    border-radius:14px;height:212px;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-art img{
+    object-fit:contain;max-width:92%;max-height:92%;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-body{
+    display:flex;flex:1;flex-direction:column;padding:19px 20px 19px;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-category{
+    letter-spacing:.07em;color:#66818a;line-height:1.5;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-title{
+    color:#19343d;font-size:14px;line-height:1.45;min-height:0;
+    margin:9px 0 8px;display:-webkit-box;-webkit-box-orient:vertical;
+    -webkit-line-clamp:3;overflow:hidden;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-title:hover{color:var(--bird-v43-teal)}
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-spec{
+    color:var(--bird-v43-muted);line-height:1.55;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .price-row{margin-top:auto;padding-top:4px}
+  body:has(#main-content .bird-v41-hero-frame) #main-content .price-row strong{
+    color:#103b46;font-size:clamp(17px,1.6vw,21px);letter-spacing:-.025em;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-bottom{
+    padding-top:14px;border-top:1px solid #edf2f3;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .add-circle{
+    border-radius:12px;background:#e5f3f2;color:#0b6970;
+    min-width:40px;min-height:40px;
+  }
+  body:has(#main-content .bird-v41-hero-frame) #main-content .add-circle:hover{
+    background:#0c5962;color:#fff;
+  }
+  /* Visible keyboard focus on links and buttons without changing their actions. */
+  body:has(#main-content .bird-v41-hero-frame) #main-content .bird-v17-hero-actions a:focus-visible,
+  body:has(#main-content .bird-v41-hero-frame) #main-content .bird-v17-hero-pills button:focus-visible,
+  body:has(#main-content .bird-v41-hero-frame) #main-content .category-tile:focus-visible,
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-card a:focus-visible,
+  body:has(#main-content .bird-v41-hero-frame) #main-content .product-card button:focus-visible{
+    outline:3px solid #dfa44a;outline-offset:3px;
+  }
+  @media(max-width:960px){
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-card{padding:22px;gap:12px 18px}
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-copy h2{font-size:clamp(24px,3vw,34px)}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .product-art{height:180px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .product-body{padding:15px}
+  }
+  @media(max-width:690px){
+    body:has(#main-content .bird-v41-hero-frame) #main-content .home-top{margin-top:12px}
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-frame{min-height:530px;border-radius:19px}
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-card{
+      min-height:530px;padding:22px;
+      grid-template-columns:minmax(0,1fr);
+      grid-template-rows:minmax(0,1fr) 148px auto;
+      grid-template-areas:'copy' 'media' 'controls';
+      gap:13px;
+    }
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-copy{
+      align-self:center;
+    }
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-copy h2{
+      font-size:clamp(25px,6.7vw,34px);-webkit-line-clamp:3;margin:10px 0;
+    }
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-copy p{
+      font-size:12px;-webkit-line-clamp:2;margin-bottom:12px;
+    }
+    /* v42 hid photos on phones; v43 makes the real approved photo visible. */
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-image{
+      display:block;grid-area:media;width:100%;max-width:100%;height:148px;
+      min-height:0;max-height:none;border-radius:13px;
+    }
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-controls{padding-top:10px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .side-hero{border-radius:16px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .category-tile{padding:15px;min-height:148px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .cat-icon{width:54px;height:54px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .product-grid{gap:11px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .product-image-wrap{padding:8px 8px 0}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .product-art{height:148px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .product-body{padding:12px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .product-title{font-size:12px;-webkit-line-clamp:3}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .price-row strong{font-size:16px}
+    body:has(#main-content .bird-v41-hero-frame) #main-content .add-circle{min-width:36px;min-height:36px}
+  }
+  @media(max-width:380px){
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-card{
+      padding:16px;grid-template-rows:minmax(0,1fr) 136px auto;gap:10px;
+    }
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-image{height:136px}
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-copy h2{font-size:25px}
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-actions a{min-height:39px;padding:10px 12px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    body:has(#main-content .bird-v41-hero-frame) #main-content .product-card,
+    body:has(#main-content .bird-v41-hero-frame) #main-content .side-hero,
+    body:has(#main-content .bird-v41-hero-frame) .bird-v41-hero-root .bird-v17-hero-actions a{
+      transition:none;transform:none;
+    }
+  }
+}
+/* END BIRD V43 LAUNCH UI POLISH */

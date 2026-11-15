@@ -1,0 +1,44 @@
+.bird-v15-shell{min-height:80vh;background:var(--background,#f4f8fa);color:var(--foreground,#12313f);font-family:Cambria,Georgia,serif}
+.bird-v15-main{max-width:1160px;padding:36px 20px 70px;margin:0 auto}
+.bird-v15-heading>span{color:#077c83;font:700 12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+.bird-v15-heading h1{font-size:clamp(32px,4.2vw,52px);margin:10px 0}
+.bird-v15-heading p{line-height:1.6;max-width:740px}
+.bird-v15-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,1fr);gap:24px;margin-top:30px}
+.bird-v15-products,.bird-v15-card{background:var(--card,#fff);color:var(--card-foreground,#153440);padding:25px;border:1px solid #c8dae0;border-radius:17px;min-width:0}
+.bird-v15-products h2,.bird-v15-card h2{font-size:26px;margin:0 0 20px}
+.bird-v15-product{display:flex;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid #e2ebed;padding:15px 0}
+.bird-v15-product>div{min-width:0;display:flex;flex-direction:column;gap:5px}
+.bird-v15-product strong{font-size:17px}
+.bird-v15-product small{font:13px Arial,sans-serif;color:#52707d}
+.bird-v15-product span{font-weight:700;font-size:17px;color:#076e7a}
+.bird-v15-card form{display:grid;gap:14px}
+.bird-v15-card label{display:grid;gap:5px;font:700 13px Arial,sans-serif}
+.bird-v15-card input,.bird-v15-card select,.bird-v15-card textarea,.bird-v15-product select{min-width:0;width:100%;border:1px solid #a7c0cb;border-radius:8px;background:#fff;color:#163a48;padding:10px;font-size:15px}
+.bird-v15-product label{width:85px;font:700 12px Arial,sans-serif}
+.bird-v15-card textarea{min-height:75px}
+.bird-v15-card button{background:#087580;color:#fff;border:0;padding:14px;border-radius:9px;font:700 15px Arial,sans-serif;cursor:pointer}
+.bird-v15-card button:disabled{opacity:.5;cursor:not-allowed}
+.bird-v15-total{display:flex;justify-content:space-between;gap:12px;font-size:18px}
+.bird-v15-note{font:12px/1.5 Arial,sans-serif;color:#466575}
+.bird-v15-error{color:#8d1625;background:#fff0f0;padding:15px;border-radius:9px;border:1px solid #ea9ea4}
+.bird-v15-success{background:#e9f8f4;color:#0a4d46;padding:22px;border-radius:12px;margin-top:18px}
+html[data-theme=dark] .bird-v15-products,html[data-theme=dark] .bird-v15-card{background:#17333c;color:#e9fcfa}
+html[data-theme=dark] .bird-v15-product small,html[data-theme=dark] .bird-v15-note{color:#accdd6}
+html[data-theme=dark] .bird-v15-product{border-color:#41646f}
+@media(max-width:790px){.bird-v15-layout{grid-template-columns:1fr}.bird-v15-main{padding:22px 14px 60px}.bird-v15-products,.bird-v15-card{padding:18px}}
+.bird-v18-manual{margin-top:18px;padding:18px;background:#eff8fb;border-radius:12px;border:1px solid #b9d9e1;color:#163a45;font:14px/1.6 Arial,sans-serif}
+.bird-v18-manual h3{font:700 20px Georgia,serif;margin:0 0 10px}
+.bird-v18-manual form{display:grid;gap:12px;margin-top:16px}
+.bird-v18-manual label{display:grid;gap:7px}
+.bird-v18-manual input{padding:10px;border:1px solid #93b5c0;border-radius:8px}
+.bird-v18-manual button{padding:12px 18px;border:0;border-radius:8px;background:#087580;color:white;font-weight:bold;cursor:pointer}
+.bird-v24-controls{display:flex!important;align-items:flex-start;gap:8px!important}
+.bird-v24-remove{background:none!important;border:0!important;color:#a04e48!important;padding:7px 1px!important;text-decoration:underline;font:13px Arial,sans-serif!important;cursor:pointer}
+.bird-v24-empty{padding:16px 0;line-height:1.6}
+.bird-v24-empty a,.bird-v24-back a{color:#087580;font:bold 14px Arial,sans-serif}
+.bird-v24-back{margin:20px 0 0}
+.bird-v24-grand-total{border-top:1px solid #c8dae0;padding-top:12px;font-weight:bold}
+.bird-v182-method-grid{padding:14px;background:#edf7f6;border:1px solid #d1e4e4;border-radius:12px;font:12px/1.5 Arial,sans-serif;color:#284651}
+.bird-v182-method-row{display:flex;justify-content:space-between;gap:12px;margin-bottom:7px}.bird-v182-method-row span:last-child{color:#08775a;font-weight:bold}.bird-v182-method-row[data-ready=false] span:last-child{color:#9b5a45}
+.bird-v182-method-grid p{margin:8px 0 0}.bird-v182-method-grid a{color:#086e70}
+@media(max-width:540px){.bird-v15-product{align-items:flex-start;flex-direction:column}.bird-v24-controls{flex-direction:row!important;align-items:center}}

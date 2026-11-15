@@ -1,0 +1,2 @@
+import {NextRequest,NextResponse} from 'next/server';import {db} from '@/lib/db';import {isAdmin} from '@/lib/admin';
+export async function GET(req:NextRequest){if(!await isAdmin(req))return NextResponse.json({error:'Forbidden'},{status:403});const orders=await db()`SELECT id::text,shipping_name,total_bdt,payment_method,status,created_at FROM orders ORDER BY created_at DESC LIMIT 100`;return NextResponse.json({orders},{headers:{'Cache-Control':'no-store'}});}

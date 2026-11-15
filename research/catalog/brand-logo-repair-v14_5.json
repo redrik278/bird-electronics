@@ -1,0 +1,97 @@
+{
+  "version": "14.5",
+  "generatedAt": "2026-11-13T14:00:57.732Z",
+  "requested": [
+    "haier",
+    "midea",
+    "general",
+    "rowa",
+    "kenwood",
+    "oraimo",
+    "transtec",
+    "tefal",
+    "kelvinator",
+    "delonghi"
+  ],
+  "newLogos": 3,
+  "validLocal": 3,
+  "missing": [
+    "haier",
+    "midea",
+    "general",
+    "rowa",
+    "oraimo",
+    "transtec",
+    "tefal"
+  ],
+  "items": [
+    {
+      "brand": "haier",
+      "status": "missing",
+      "source": "",
+      "error": "invalid, opaque or non-wordmark artwork",
+      "identity": "Haier household appliances, not GE Appliances"
+    },
+    {
+      "brand": "midea",
+      "status": "missing",
+      "source": "",
+      "error": "invalid, opaque or non-wordmark artwork",
+      "identity": "Midea appliances standalone wordmark, never an FC Barcelona partnership composite"
+    },
+    {
+      "brand": "general",
+      "status": "missing",
+      "source": "",
+      "error": "No verified standalone transparent logo",
+      "identity": "GENERAL air conditioners by Fujitsu General, not unrelated GENERAL companies"
+    },
+    {
+      "brand": "rowa",
+      "status": "missing",
+      "source": "",
+      "error": "No verified standalone transparent logo",
+      "identity": "ROWA televisions associated with TCL in Bangladesh; not ROWA pumps"
+    },
+    {
+      "brand": "kenwood",
+      "status": "downloaded",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Kenwood_Ltd_Logo.svg",
+      "identity": "Kenwood Ltd kitchen appliances, NOT Japanese Kenwood Corporation audio equipment"
+    },
+    {
+      "brand": "oraimo",
+      "status": "missing",
+      "source": "",
+      "error": "invalid, opaque or non-wordmark artwork",
+      "identity": "oraimo smart accessories Bangladesh; never the red-dot design award"
+    },
+    {
+      "brand": "transtec",
+      "status": "missing",
+      "source": "",
+      "error": "No verified standalone transparent logo",
+      "identity": "TRANSTEC electronics private-label of Transcom, not the Transcom parent-company logo"
+    },
+    {
+      "brand": "tefal",
+      "status": "missing",
+      "source": "",
+      "error": "invalid, opaque or non-wordmark artwork",
+      "identity": "Tefal French cookware brand, not a loading spinner or award logo"
+    },
+    {
+      "brand": "kelvinator",
+      "status": "downloaded",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Logo_text_Kelvinator.svg",
+      "identity": "Kelvinator refrigeration appliance brand"
+    },
+    {
+      "brand": "delonghi",
+      "status": "downloaded",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/De%E2%80%99Longhi.svg",
+      "identity": "De'Longhi Italian small appliances brand, with official D’Longhi wordmark"
+    }
+  ],
+  "note": "Validated local SVG/transparent PNG only. Missing artwork retains original readable card text. Trademark/logo permission not implied."
+}

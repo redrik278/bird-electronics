@@ -1,0 +1,2 @@
+import {NextRequest,NextResponse} from 'next/server';import {db,databaseEnabled} from '@/lib/db';import {SESSION_COOKIE,tokenHash,sameOrigin} from '@/lib/auth';
+export async function POST(req:NextRequest){if(!sameOrigin(req))return NextResponse.json({error:'Invalid origin'},{status:403});const token=req.cookies.get(SESSION_COOKIE)?.value;try{if(token&&databaseEnabled())await db()`DELETE FROM sessions WHERE token_hash=${tokenHash(token)}`;}catch{}const res=NextResponse.json({ok:true});res.cookies.delete(SESSION_COOKIE);return res;}

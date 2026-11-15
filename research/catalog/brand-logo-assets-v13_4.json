@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-11-12T23:48:43.854Z",
+  "vectorCount": 12,
+  "withLocalArt": 19,
+  "withoutLocalArt": [
+    "walton",
+    "tcl",
+    "beko",
+    "daikin",
+    "delonghi",
+    "general",
+    "kelvinator",
+    "kenwood",
+    "oraimo",
+    "pigeon",
+    "pureit",
+    "rowa",
+    "sharp",
+    "smart",
+    "tefal",
+    "tesy",
+    "transtec",
+    "whirlpool"
+  ],
+  "attempts": {
+    "toshiba": {
+      "status": "already-vector",
+      "source": "existing"
+    },
+    "bosch": {
+      "status": "already-vector",
+      "source": "existing"
+    },
+    "havells": {
+      "status": "already-vector",
+      "source": "existing"
+    },
+    "honor": {
+      "status": "already-vector",
+      "source": "existing"
+    },
+    "panasonic": {
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/panasonic/default.svg",
+      "bytes": 4890
+    },
+    "sony": {
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/sony/default.svg",
+      "bytes": 2760
+    },
+    "lg": {
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/lg/default.svg",
+      "bytes": 998
+    },
+    "xiaomi": {
+      "status": "downloaded",
+      "source": "https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/xiaomi/default.svg",
+      "bytes": 918
+    },
+    "samsung": {
+      "status": "already-vector",
+      "source": "existing"
+    },
+    "hitachi": {
+      "status": "already-vector",
+      "source": "existing"
+    }
+  },
+  "note": "Real cached artwork is preserved. Exact-name SVGs are optional; failed downloads retain readable text fallback. No Wikimedia requests or affiliate/authorization claims."
+}

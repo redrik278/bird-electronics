@@ -1,0 +1,82 @@
+﻿/* Bird Electronics v17. Safely namespaced: no existing brand, payment, catalog or checkout CSS is rewritten. */
+#bird-v17-hero-root{position:absolute;inset:0;z-index:12;overflow:hidden;border-radius:inherit;min-height:0;isolation:isolate;color:#fff}
+.bird-v17-hero-card{height:100%;position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(165px,40%);padding:clamp(22px,3.1vw,46px);align-items:center;gap:clamp(16px,2vw,35px);background:linear-gradient(118deg,#092d37 0%,#115462 54%,#0c3e4b 100%);font-family:Georgia,'Times New Roman',serif;color:#fff}
+.bird-v17-hero-card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.15;background:repeating-linear-gradient(135deg,transparent 0 39px,rgba(255,255,255,.14) 40px,transparent 41px)}
+.bird-v17-hero-copy,.bird-v17-hero-image,.bird-v17-hero-controls{position:relative;z-index:1;min-width:0}
+.bird-v17-eyebrow{color:#f0c272;font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-family:Arial,sans-serif;font-weight:750}
+.bird-v17-hero-copy h2{color:#fff;font-size:clamp(28px,3.4vw,54px);line-height:1.1;margin:14px 0 13px;font-weight:760;letter-spacing:-.034em}
+.bird-v17-hero-copy p{color:#d5e4e7;font-size:clamp(13px,1.15vw,16px);line-height:1.7;max-width:42ch;margin:0 0 24px}
+.bird-v17-hero-actions a{display:inline-flex;align-items:center;gap:9px;background:#f0c272;color:#13262c;padding:12px 19px;border-radius:9px;font:700 13px Arial,sans-serif;text-decoration:none}
+.bird-v17-hero-image{height:clamp(176px,23vw,306px);border-radius:16px;overflow:hidden;background:#1b4955;box-shadow:0 18px 35px #03252a66}
+.bird-v17-hero-image img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .26s ease}
+.bird-v17-hero-image .bird-v17-photo-label{position:absolute;bottom:0;left:0;right:0;padding:30px 12px 10px;background:linear-gradient(transparent,#071e27b8);font:600 11px Arial,sans-serif;color:white}
+.bird-v17-hero-controls{position:absolute;left:clamp(22px,3.1vw,46px);right:clamp(22px,3.1vw,46px);bottom:16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.bird-v17-hero-pills{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.bird-v17-hero-pills button{background:#ffffff36;color:#fff;border:1px solid #ffffff52;border-radius:30px;padding:4px 9px;font:700 11px Arial,sans-serif;cursor:pointer}.bird-v17-hero-pills button[aria-current="true"]{background:#f0c272;color:#133c45}
+.bird-v17-hero-controls .bird-v17-pause{background:none;color:white;border:1px solid #ffffff60;border-radius:30px;cursor:pointer;padding:5px 9px;font:600 11px Arial,sans-serif}
+.bird-v17-category-photo{display:block;width:100%;height:100%;min-height:42px;max-width:100%;object-fit:cover;object-position:center;border-radius:inherit}
+.bird-v17-photo-container{position:relative!important;overflow:hidden!important;border-radius:12px!important;background:#edf4f4!important;isolation:isolate}
+.bird-v17-photo-container>img.bird-v17-category-photo{position:absolute;inset:0;z-index:3}
+.bird-v17-no-photo{display:flex;align-items:center;justify-content:center;font:600 9px/1.25 Arial,sans-serif;color:#587078;text-align:center;padding:4px;width:100%;height:100%;letter-spacing:.01em;box-sizing:border-box}
+#bird-v17-contact-dock{position:fixed;right:19px;bottom:18px;z-index:1010;font-family:Arial,Helvetica,sans-serif;color:#102d39;display:flex;flex-direction:column;align-items:end;gap:8px}
+.bird-v17-floating-action{font:750 13px Arial,sans-serif;letter-spacing:.01em;border:1px solid #ddd;display:flex;gap:8px;align-items:center;cursor:pointer;padding:11px 14px;border-radius:50px;color:white;box-shadow:0 6px 22px #0003;transition:transform .2s;background:#087b55}.bird-v17-floating-action:hover{transform:translateY(-2px)}
+.bird-v17-imo-action{background:#1768b8}.bird-v17-contact-icon{width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid #ffffff9e;border-radius:50%;font:800 11px Arial,sans-serif}
+.bird-v17-contact-panel{width:min(310px,calc(100vw - 36px));background:white;color:#122c36;border-radius:16px;padding:15px;border:1px solid #cbd8df;box-shadow:0 15px 43px #0003;display:none;box-sizing:border-box}.bird-v17-contact-panel[aria-hidden="false"]{display:block}
+.bird-v17-contact-panel strong{display:block;font-size:15px;margin-bottom:7px}.bird-v17-contact-panel p{font-size:12px;line-height:1.4;color:#506672;margin:7px 0}
+.bird-v17-contact-panel a,.bird-v17-contact-panel button{display:block;width:100%;box-sizing:border-box;text-align:left;margin-top:6px;border-radius:10px;padding:10px 12px;background:#eff7f7;border:1px solid #d2e0e0;color:#102f3a;font:700 13px Arial,sans-serif;text-decoration:none;cursor:pointer}
+.bird-v17-address-tag{font:13px/1.55 Arial,sans-serif;color:#2f535b;margin-top:14px}.bird-v17-address-tag a{color:#087d85}
+.bird-v17-location-section{display:block;margin:16px 0;padding:18px;border:1px solid #dce4e6;background:#f2f8f8;border-radius:14px}
+@media(max-width:680px){#bird-v17-contact-dock{right:10px;bottom:10px}.bird-v17-floating-action{padding:10px 12px}.bird-v17-hero-card{grid-template-columns:1fr 39%;padding:18px}.bird-v17-hero-copy h2{font-size:clamp(20px,6vw,34px)}.bird-v17-hero-copy p{font-size:12px;margin-bottom:12px}.bird-v17-hero-image{height:165px}.bird-v17-hero-controls{left:18px;right:18px;bottom:9px}.bird-v17-hero-pills button{padding:4px 6px}.bird-v17-hero-actions a{padding:8px 10px;font-size:11px}}
+@media(max-width:420px){.bird-v17-hero-card{grid-template-columns:1fr;align-content:start}.bird-v17-hero-image{display:none}.bird-v17-hero-controls{gap:6px}.bird-v17-hero-copy h2{margin:9px 0}.bird-v17-hero-pills button{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.bird-v17-hero-image img,.bird-v17-floating-action{transition:none}}
+
+.bird-v17-contact-icon svg{width:20px;height:20px;display:block;fill:white}.bird-v17-contact-icon:has(svg){border:none;width:20px;height:20px}.bird-v17-imo-monogram{font:bold 10px Arial,sans-serif;width:27px;height:20px;border-radius:5px;background:white;color:#1768b8;border:none;letter-spacing:-.04em}
+
+/* v30: reserve a separate bottom lane for carousel controls; no title or photo overlap. */
+#bird-v17-hero-root .bird-v17-hero-card{
+  padding-bottom:78px;
+  grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);
+  gap:clamp(18px,2vw,34px);
+}
+#bird-v17-hero-root .bird-v17-hero-copy h2{
+  font-size:clamp(26px,2.55vw,40px);
+  line-height:1.13;
+  max-width:100%;
+  overflow-wrap:anywhere;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;
+  line-clamp:3;
+  overflow:hidden;
+}
+#bird-v17-hero-root .bird-v17-hero-copy p{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+  line-clamp:2;overflow:hidden;
+  margin-bottom:14px;
+}
+#bird-v17-hero-root .bird-v17-hero-image{
+  height:clamp(158px,20vw,268px);
+  background:linear-gradient(145deg,#f6f9fa,#e7f0f3);
+}
+#bird-v17-hero-root .bird-v17-hero-image img{
+  object-fit:contain;
+  padding:10px;
+  box-sizing:border-box;
+}
+#bird-v17-hero-root .bird-v17-hero-controls{
+  bottom:12px;
+  padding-top:9px;
+  border-top:1px solid rgba(255,255,255,.20);
+  z-index:5;
+  min-height:36px;
+}
+@media(max-width:680px){
+  #bird-v17-hero-root .bird-v17-hero-card{padding-bottom:64px;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:10px}
+  #bird-v17-hero-root .bird-v17-hero-copy h2{font-size:clamp(20px,4vw,29px);-webkit-line-clamp:3;line-clamp:3}
+  #bird-v17-hero-root .bird-v17-hero-image{height:clamp(130px,27vw,178px)}
+  #bird-v17-hero-root .bird-v17-hero-copy p{font-size:11px;line-height:1.35;margin-bottom:8px}
+}
+@media(max-width:420px){
+  #bird-v17-hero-root .bird-v17-hero-card{grid-template-columns:1fr;align-content:center;padding-bottom:64px}
+  #bird-v17-hero-root .bird-v17-hero-copy h2{font-size:clamp(22px,6vw,30px)}
+  #bird-v17-hero-root .bird-v17-hero-image{display:none}
+}
+
+

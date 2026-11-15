@@ -1,0 +1,145 @@
+{
+  "version": "14.0",
+  "generatedAt": "2026-11-13T02:09:32.340Z",
+  "officialDownloaded": 8,
+  "officialCached": 0,
+  "localVectorCount": 14,
+  "localTransparentPngCount": 1,
+  "brandsWithArtwork": 15,
+  "artworkByBrand": {
+    "walton": "/brand-logos/bird-v14/walton.svg",
+    "lg": "/brand-logos/bird-v14/lg.svg",
+    "tcl": "/brand-logos/bird-v14/tcl.svg",
+    "hisense": "/brand-logos/bird-v14/hisense.svg",
+    "beko": "/brand-logos/bird-v14/beko.svg",
+    "sharp": "/brand-logos/bird-v14/sharp.svg",
+    "panasonic": "/brand-logos/bird-v14/panasonic.svg",
+    "daikin": "/brand-logos/bird-v14/daikin.png",
+    "samsung": "/brand-logos/samsung.svg",
+    "xiaomi": "/brand-logos/xiaomi.svg",
+    "toshiba": "/brand-logos/toshiba.svg",
+    "ariston": "/brand-logos/ariston.svg",
+    "bosch": "/brand-logos/bosch.svg",
+    "hitachi": "/brand-logos/hitachi.svg",
+    "havells": "/brand-logos/havells.svg"
+  },
+  "results": [
+    {
+      "brand": "vision",
+      "result": "not available or did not pass quality/transparent-background checks",
+      "origin": "VISION Electronics Bangladesh (official header logo)"
+    },
+    {
+      "brand": "walton",
+      "result": "downloaded official",
+      "asset": "/brand-logos/bird-v14/walton.svg",
+      "origin": "Walton Bangladesh (official website)",
+      "sha256": "cf017bd947c8fbfa183474c9e91816bc5337bc6c017c5af8296dfda8937ba460"
+    },
+    {
+      "brand": "sony",
+      "result": "not available or did not pass quality/transparent-background checks",
+      "origin": "Sony (official website)"
+    },
+    {
+      "brand": "lg",
+      "result": "downloaded official",
+      "asset": "/brand-logos/bird-v14/lg.svg",
+      "origin": "LG Electronics (official website)",
+      "sha256": "7a6eddda809946faa52cf93fb79ff9ddc60b4e6b82eb09cf9f25b294dda92a75"
+    },
+    {
+      "brand": "tcl",
+      "result": "downloaded official",
+      "asset": "/brand-logos/bird-v14/tcl.svg",
+      "origin": "TCL (official global site)",
+      "sha256": "48b02a9f8f8cfcab2f29f4e8b16618072bc19281f7efdf4a0a836dfd1eae266c"
+    },
+    {
+      "brand": "hisense",
+      "result": "downloaded official",
+      "asset": "/brand-logos/bird-v14/hisense.svg",
+      "origin": "Hisense (official website)",
+      "sha256": "bb8d458bf53ee27a0150991099be46ecd70f9b4f92c83bc40748063942bdafeb"
+    },
+    {
+      "brand": "beko",
+      "result": "downloaded official",
+      "asset": "/brand-logos/bird-v14/beko.svg",
+      "origin": "Beko (official website)",
+      "sha256": "1dd6c8d7f5133cc2160ba68206ccc873f056817a7079871592d7740c510bdd09"
+    },
+    {
+      "brand": "sharp",
+      "result": "downloaded official",
+      "asset": "/brand-logos/bird-v14/sharp.svg",
+      "origin": "Sharp (official global website)",
+      "sha256": "8c623ae9490b2cfcb512914f6939ef31d042be98e084416d3329be872c13b8df"
+    },
+    {
+      "brand": "panasonic",
+      "result": "downloaded official",
+      "asset": "/brand-logos/bird-v14/panasonic.svg",
+      "origin": "Panasonic Group (official website)",
+      "sha256": "2f3caf0a5340457ca7bc847b3bf374303499812d3696b44e8a8fd4442a9e4e41"
+    },
+    {
+      "brand": "haier",
+      "result": "not available or did not pass quality/transparent-background checks",
+      "origin": "Haier Bangladesh (official website)"
+    },
+    {
+      "brand": "gree",
+      "result": "not available or did not pass quality/transparent-background checks",
+      "origin": "Gree (official global website)"
+    },
+    {
+      "brand": "daikin",
+      "result": "downloaded official",
+      "asset": "/brand-logos/bird-v14/daikin.png",
+      "origin": "Daikin North America (official website)",
+      "sha256": "56887ad8638ee2eaf91c87ee5727bfd642e2a3f286d509e88b259b04576bc071"
+    },
+    {
+      "brand": "hitachi",
+      "result": "not available or did not pass quality/transparent-background checks",
+      "origin": "Hitachi (official website)"
+    },
+    {
+      "brand": "samsung",
+      "result": "reused earlier locally saved SVG (manufacturer origin needs confirmation)",
+      "asset": "/brand-logos/samsung.svg"
+    },
+    {
+      "brand": "xiaomi",
+      "result": "reused earlier locally saved SVG (manufacturer origin needs confirmation)",
+      "asset": "/brand-logos/xiaomi.svg"
+    },
+    {
+      "brand": "toshiba",
+      "result": "reused earlier locally saved SVG (manufacturer origin needs confirmation)",
+      "asset": "/brand-logos/toshiba.svg"
+    },
+    {
+      "brand": "ariston",
+      "result": "reused earlier locally saved SVG (manufacturer origin needs confirmation)",
+      "asset": "/brand-logos/ariston.svg"
+    },
+    {
+      "brand": "bosch",
+      "result": "reused earlier locally saved SVG (manufacturer origin needs confirmation)",
+      "asset": "/brand-logos/bosch.svg"
+    },
+    {
+      "brand": "hitachi",
+      "result": "reused earlier locally saved SVG (manufacturer origin needs confirmation)",
+      "asset": "/brand-logos/hitachi.svg"
+    },
+    {
+      "brand": "havells",
+      "result": "reused earlier locally saved SVG (manufacturer origin needs confirmation)",
+      "asset": "/brand-logos/havells.svg"
+    }
+  ],
+  "warning": "Structural checks do not establish trademark permissions or supplier authorization. Reused older SVGs still need visual identity confirmation."
+}

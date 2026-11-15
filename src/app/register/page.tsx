@@ -1,0 +1,1 @@
+import {AuthForm} from '@/components/auth-form';export default function Register(){return <div className="container auth-layout"><AuthForm mode="register"/><p className="form-note" style={{textAlign:"center",padding:"12px 0"}}>Registration is optional. You can <a href="/shop">shop as a guest</a> and add products to your cart without signing in.</p></div>}

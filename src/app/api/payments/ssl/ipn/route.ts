@@ -1,0 +1,2 @@
+import {NextRequest,NextResponse} from 'next/server';import {confirmPayment} from '@/lib/payment-confirm';
+export async function POST(req:NextRequest){try{const form=await req.formData();const status=await confirmPayment(String(form.get('val_id')||''),String(form.get('tran_id')||''));return NextResponse.json({status},{status:status==='invalid'?400:200});}catch{return NextResponse.json({status:'verification-unavailable'},{status:503});}}

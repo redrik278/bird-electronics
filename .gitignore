@@ -39,3 +39,61 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.bird-install-backups/
+.bird-release-staging/
+.npm-cache/
+!.env.example
+research/catalog/discovered-products.json
+research/catalog/crawl-state.json
+research/catalog/catalog-report.json
+research/catalog/catalog-observations.csv
+research/catalog/official-sync-state.json
+research/catalog/official-sync-report.json
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Dependencies and generated files
+node_modules/
+.next/
+.turbo/
+coverage/
+dist/
+out/
+*.log
+
+# Database files and backups
+*.sql
+*.dump
+*.db
+*.sqlite
+*.sqlite3
+.bird-install-backups/
+backups/
+pgdata/
+postgres-data/
+
+# Local editor files
+.vscode/
+.idea/
+# Bird Electronics local backups
+.bird-sync-backups/
+.bird-ui-backups/
+.bird-install-backups/
+
+# Historical patch archives and local reports
+/*.zip
+/Bird-Electronics-Setup-Report.txt
+
+# Additional local-only artifacts
+*.zip
+*.7z
+*.rar
+*.bak
+*.backup

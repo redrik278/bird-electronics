@@ -1,0 +1,21 @@
+name: Bird Electronics CI
+on:
+  push:
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run test:unit
+      - run: npm run catalog:audit
+      - run: node scripts/release-code-check.mjs
+      - run: node scripts/release-catalog-audit.mjs
+      - run: npx tsc --noEmit
+      - run: npm run build

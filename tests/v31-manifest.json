@@ -1,0 +1,10 @@
+{
+  "src/components/product-card.tsx": {
+    "beforeSha256": "1fd49e4d3622f26617c5740620de6af25bcccf75166646f5c1b81eedd0a8d80d",
+    "afterSha256": "7fccddf88a87d53ce3ae5fc3360eeead900259006a0271d2097b18ae820b4930"
+  },
+  "src/app/product/[slug]/page.tsx": {
+    "beforeSha256": "91142364c43f9de063522ad7b49cf6c19b25c92cb182a2422549fd5f165f28be",
+    "afterSha256": "c11f4bec802fcc23e5ef697958e84442797edd1b336d6cef0e433f522b4d76ca"
+  }
+}

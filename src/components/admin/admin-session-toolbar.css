@@ -1,0 +1,11 @@
+.be343-admin-toolbar{width:100%;background:#edf5f5;border-bottom:1px solid #cfe1e1}
+.be343-admin-toolbar-inner{box-sizing:border-box;max-width:1390px;margin:0 auto;padding:10px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.be343-admin-home{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#115258;font-size:13px;font-weight:800}
+.be343-admin-home:hover,.be343-admin-home:focus-visible{color:#007e82;text-decoration:underline}
+.be343-admin-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end}
+.be343-admin-signout{font:inherit;font-size:13px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#163d45;color:white;border:1px solid #163d45;border-radius:9px;padding:10px 15px;cursor:pointer;transition:background .15s}
+.be343-admin-signout:hover:not(:disabled){background:#0a5a60}
+.be343-admin-signout:focus-visible{outline:3px solid #63babc;outline-offset:2px}
+.be343-admin-signout:disabled{opacity:.65;cursor:wait}
+.be343-admin-error{color:#a4362d;font-size:12px}
+@media(max-width:580px){.be343-admin-toolbar-inner{padding:10px 14px;gap:8px}.be343-admin-home,.be343-admin-signout{font-size:12px}}

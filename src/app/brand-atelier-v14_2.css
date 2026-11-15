@@ -1,0 +1,14 @@
+/* Bird v14.2: every catalog brand receives one consistent premium card. */
+.be14-more-grid {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:stretch}
+.be14-more-grid .be14-card {min-height:178px;padding:18px 14px 14px;gap:9px}
+.be14-more-grid .be14-card-logo {flex:1;min-height:104px;align-items:center;justify-content:center}
+.be14-more-grid .be14-lettermark {font-size:clamp(17px,1.65vw,27px);line-height:1.12;letter-spacing:-.5px;overflow-wrap:break-word;max-width:100%}
+.be14-more-grid .be14-mark{object-fit:contain;mix-blend-mode:normal!important;max-width:100%;max-height:100px!important;background:transparent!important}
+.be14-feature-row>.be14-card{flex:1 1 0;min-width:0}
+.be14-card-logo{overflow:visible}
+.be14-lettermark{font-family:Arial,Helvetica,sans-serif;font-weight:850;overflow-wrap:break-word;letter-spacing:-.4px}
+.be14-more-header{margin-bottom:17px}
+.be14-name-grid,.be14-unverified{display:none!important}
+@media (max-width:1180px){.be14-more-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:860px){.be14-more-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:610px){.be14-more-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.be14-more-grid .be14-card{min-height:155px;padding:12px 10px}.be14-more-grid .be14-card-logo{min-height:84px}.be14-more-grid .be14-lettermark{font-size:clamp(17px,5vw,24px)}}

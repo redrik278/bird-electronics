@@ -1,0 +1,18 @@
+import Link from 'next/link';
+import {notFound} from 'next/navigation';
+import {requireAdminPage} from '@/lib/admin/auth-v34';
+import {orderDetails} from '@/lib/admin/v37-data';
+import '@/components/admin/control-center.css';
+export const dynamic='force-dynamic';
+const taka=(v:unknown)=>'৳'+Number(v||0).toLocaleString('en-BD');
+const date=(v:unknown)=>v?new Date(String(v)).toLocaleString('en-BD'):'—';
+export default async function OrderDetail({params}:{params:Promise<{id:string}>}){await requireAdminPage();const {id}=await params;if(!/^[a-f\d]{8}-([a-f\d]{4}-){3}[a-f\d]{12}$/i.test(id))notFound();const d=await orderDetails(id);if(!d.order)notFound();const o=d.order;
+ return <main className="container inner-page be34-page"><Link href="/admin/orders">← All orders</Link><div className="page-eyebrow">ORDER RECORD · READ-ONLY DETAILS</div><h1>Order {String(o.id).slice(0,8).toUpperCase()}</h1><p className="page-intro">Created {date(o.created_at)} · Last updated {date(o.updated_at)}</p><div className="be37-order-grid"><section><h2>Customer & delivery</h2><p><strong>{o.customer_name}</strong><br/>{o.customer_email}<br/>{o.customer_phone}<br/>{o.customer_address}<br/>Region: {o.region}</p></section><section><h2>Status & payment</h2><p>Fulfillment: <strong>{o.status}</strong><br/>Payment: <strong>{o.payment_status}</strong><br/>Method: {o.payment_method}<br/>Payment window: {date(o.expires_at)}</p><Link href="/admin/payments">Review payments and collections</Link></section></div>
+ <div className="be34-section-title"><h2>Purchased line items</h2></div><div className="be34-table-scroll"><table><thead><tr><th>Product</th><th>Quantity</th><th>Price at purchase</th><th>Line total</th></tr></thead><tbody>{d.items.map(item=><tr key={String(item.product_id)}><td>{item.title_at_sale}<small>Catalog ID: {item.product_id}</small></td><td>{Number(item.quantity)}</td><td>{taka(item.unit_price_bdt)}</td><td>{taka(Number(item.unit_price_bdt)*Number(item.quantity))}</td></tr>)}</tbody></table></div>
+ <div className="be37-order-totals"><span>Subtotal: {taka(o.subtotal_bdt)}</span><span>Delivery: {taka(o.shipping_bdt)}</span><strong>Total: {taka(o.total_bdt)}</strong></div>
+ <div className="be34-section-title"><h2>Payment evidence & event history</h2></div>{d.claim&&<p className="be37-info">Manual claim: {d.claim.method} · {d.claim.status} · Reference {d.claim.transaction_ref} · Review: {d.claim.review_note||'Not yet reviewed'}</p>}{d.cod&&<p className="be37-info">COD remittance: {d.cod.courier_ref} · {taka(d.cod.amount_bdt)} · Recorded {date(d.cod.verified_at)}</p>}
+ <div className="be34-table-scroll"><table><thead><tr><th>Provider validation result</th><th>When</th></tr></thead><tbody>{d.events.map((e,i)=><tr key={i}><td>{e.result}</td><td>{date(e.created_at)}</td></tr>)}</tbody></table>{!d.events.length&&<p className="be34-empty">No gateway validation events.</p>}</div>
+ <div className="be34-section-title"><h2>Stock movements</h2></div><div className="be34-table-scroll"><table><thead><tr><th>Product ID</th><th>Quantity change</th><th>Reason</th><th>When</th></tr></thead><tbody>{d.stock.map((s,i)=><tr key={i}><td>{s.product_id}</td><td>{Number(s.delta)>0?'+':''}{s.delta}</td><td>{s.reason}</td><td>{date(s.created_at)}</td></tr>)}</tbody></table>{!d.stock.length&&<p className="be34-empty">No stock movement recorded.</p>}</div>
+ <div className="be34-section-title"><h2>Audited changes</h2></div><div className="be34-table-scroll"><table><thead><tr><th>Action</th><th>Actor</th><th>When</th></tr></thead><tbody>{d.audit.map((a,i)=><tr key={i}><td>{a.action}</td><td>{a.actor}</td><td>{date(a.created_at)}</td></tr>)}</tbody></table>{!d.audit.length&&<p className="be34-empty">No audit changes for this order.</p>}</div>
+ </main>;
+}

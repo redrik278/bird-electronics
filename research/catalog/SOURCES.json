@@ -1,0 +1,173 @@
+[
+  {
+    "id": "startech",
+    "name": "Star Tech",
+    "domain": "www.startech.com.bd",
+    "url": "https://www.startech.com.bd/",
+    "category_urls": [
+      "https://www.startech.com.bd/television-startech",
+      "https://www.startech.com.bd/air-conditioner",
+      "https://www.startech.com.bd/washing-machine",
+      "https://www.startech.com.bd/refrigerator",
+      "https://www.startech.com.bd/geyser-water-heater",
+      "https://www.startech.com.bd/air-fryer",
+      "https://www.startech.com.bd/oven",
+      "https://www.startech.com.bd/rice-cooker",
+      "https://www.startech.com.bd/electric-kettle",
+      "https://www.startech.com.bd/induction-cooker",
+      "https://www.startech.com.bd/dishwasher",
+      "https://www.startech.com.bd/blender"
+    ]
+  },
+  {
+    "id": "vision",
+    "name": "VISION",
+    "domain": "vision.com.bd",
+    "url": "https://vision.com.bd/products",
+    "category_urls": [
+      "https://vision.com.bd/products"
+    ]
+  },
+  {
+    "id": "walton",
+    "name": "Walton",
+    "domain": "waltonbd.com",
+    "url": "https://waltonbd.com/",
+    "category_urls": []
+  },
+  {
+    "id": "konka",
+    "name": "Shamim Electronics / Konka",
+    "domain": "shamimelectronics.com.bd",
+    "url": "https://shamimelectronics.com.bd/product-category/konka/smart-led-tv/",
+    "category_urls": [
+      "https://shamimelectronics.com.bd/product-category/konka/smart-led-tv/",
+      "https://shamimelectronics.com.bd/product-category/konka/smart-led-tv/page/2/"
+    ]
+  },
+  {
+    "id": "trizone",
+    "name": "Trizone Bangladesh",
+    "domain": "www.trizonebangladesh.com",
+    "url": "https://www.trizonebangladesh.com/",
+    "category_urls": []
+  },
+  {
+    "id": "bristi",
+    "name": "Bristi Electronics",
+    "domain": "bristielectronics.com",
+    "url": "https://bristielectronics.com/products",
+    "category_urls": [
+      "https://bristielectronics.com/products"
+    ]
+  },
+  {
+    "id": "mk",
+    "name": "M.K. Electronics",
+    "domain": "mke.com.bd",
+    "url": "https://mke.com.bd/categories",
+    "category_urls": [
+      "https://mke.com.bd/categories"
+    ]
+  },
+  {
+    "id": "galaxy",
+    "name": "Galaxy Emart",
+    "domain": "galaxyemart.com",
+    "url": "https://galaxyemart.com/search",
+    "category_urls": [
+      "https://galaxyemart.com/search"
+    ]
+  },
+  {
+    "id": "sikder",
+    "name": "Sikder Electronics",
+    "domain": "sikderelectronics.com",
+    "url": "https://sikderelectronics.com/",
+    "category_urls": []
+  },
+  {
+    "id": "amar",
+    "name": "Amar Electronics",
+    "domain": "amarelectronics.com.bd",
+    "url": "https://amarelectronics.com.bd/",
+    "category_urls": []
+  },
+  {
+    "id": "lm",
+    "name": "LM Electronics",
+    "domain": "lmelectronics.com.bd",
+    "url": "https://lmelectronics.com.bd/index.php/shop",
+    "category_urls": [
+      "https://lmelectronics.com.bd/index.php/shop"
+    ]
+  },
+  {
+    "id": "sl",
+    "name": "SL Electronics",
+    "domain": "slelectronics.com.bd",
+    "url": "https://slelectronics.com.bd/",
+    "category_urls": []
+  },
+  {
+    "id": "transcom",
+    "name": "Transcom Digital",
+    "domain": "transcomdigital.com",
+    "url": "https://transcomdigital.com/",
+    "category_urls": []
+  },
+  {
+    "id": "shamimcatalog",
+    "name": "Shamim Electronics Catalog",
+    "domain": "shamimelectronics.com",
+    "url": "https://shamimelectronics.com/products",
+    "category_urls": [
+      "https://shamimelectronics.com/products"
+    ]
+  },
+  {
+    "id": "best",
+    "name": "Best Electronics",
+    "domain": "www.bestelectronics.com.bd",
+    "url": "https://www.bestelectronics.com.bd/",
+    "category_urls": [
+      "https://www.bestelectronics.com.bd/"
+    ]
+  },
+  {
+    "id": "minister",
+    "name": "Minister",
+    "domain": "ministerbd.com",
+    "url": "https://ministerbd.com/",
+    "category_urls": [
+      "https://ministerbd.com/"
+    ]
+  },
+  {
+    "id": "butterfly",
+    "name": "Butterfly Group",
+    "domain": "www.butterflygroupbd.com",
+    "url": "https://www.butterflygroupbd.com/",
+    "category_urls": [
+      "https://www.butterflygroupbd.com/"
+    ]
+  },
+  {
+    "id": "ebd",
+    "name": "Electronics Bangladesh",
+    "domain": "electronicsbangladesh.com",
+    "url": "https://electronicsbangladesh.com/",
+    "category_urls": [
+      "https://electronicsbangladesh.com/"
+    ]
+  },
+  {
+    "id": "electromart",
+    "name": "Electro Mart",
+    "domain": "electromart.com.bd",
+    "url": "https://electromart.com.bd/product.html",
+    "category_urls": [
+      "https://electromart.com.bd/product.html"
+    ]
+  }
+]

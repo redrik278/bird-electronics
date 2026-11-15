@@ -1,0 +1,42 @@
+{
+  "version": "v27",
+  "files": {
+    "src/components/brand-atelier.tsx": {
+      "allowedPriorSha256": [
+        "5af86b0e0d2305807c01a14d1cde7e26840a2d6113d95550ab1335ef5d6a31ad",
+        "5887231893b5e22d383ecb4e1a1a30c146a96280a68c99aa4daf3cdf5107c800"
+      ],
+      "patchSha256": "5887231893b5e22d383ecb4e1a1a30c146a96280a68c99aa4daf3cdf5107c800"
+    },
+    "src/components/product-card.tsx": {
+      "allowedPriorSha256": [
+        "a2c946862bc149cd5553832b14ef00bc3b64e868b5c8fdabd026ec9df8b7c5b9",
+        "cc48734eb9a12a6d2a7d15e297b494fdc885c3ee4996ea7852d73b52f1a6b7aa"
+      ],
+      "patchSha256": "1fd49e4d3622f26617c5740620de6af25bcccf75166646f5c1b81eedd0a8d80d"
+    },
+    "public/bird-v17-2/site.js": {
+      "allowedPriorSha256": [
+        "b1983689c1f207a29b727663a5fb944f57e0728b65110f4b8a09b6e1e7cc8202"
+      ],
+      "patchSha256": "634d64684f27d02f342b5cab8ce8233294e679f3932ff3709d90fe66421f0c05"
+    },
+    "tests/v25-storefront.test.mjs": {
+      "allowedPriorSha256": [
+        "4603695d6260bd4803a19c3570856e230f21254896c7acbbbb784e63934c5ff0",
+        "d81d37a3c412fee0451194601ec83d5905c5cee2f87fa64cedcee2aa3cbda487"
+      ],
+      "patchSha256": "397a89a6a1d5383e613e2dcae11b2650dcbc5aa8ceed45443825b9ee4067ac58"
+    },
+    "tests/v26-performance.test.mjs": {
+      "allowedPriorSha256": [
+        "66c63358b911b4e7bb24fd7cf5d28845dec14bd9d88cdab2b3013b827af17338"
+      ],
+      "patchSha256": "ac7ebb09f3b175c6d54d102c1d12aa3ce9561049882dc8e94a3ed809ced10882"
+    },
+    "tests/v27-brand-interaction.test.mjs": {
+      "allowedPriorSha256": [],
+      "patchSha256": "424949b6b48fe44005a5321b720c331b266355e8193db1622f703fb50bdb499a"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Optional: copy into .github/workflows/bird-v15.yml after you review it.
+# This is a template and is NOT installed into existing CI automatically.
+name: Bird Electronics v15 validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: node --test tests/v15-rules.test.mjs
+      - run: node scripts/v15/static-verify.mjs
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build

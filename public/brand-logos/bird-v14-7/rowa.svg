@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1200"
+   height="250"
+   viewBox="0 0 1200 250"
+   version="1.1"
+   id="svg4"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <g
+     fill="#090a0c"
+     transform="translate(25 21)"
+     id="g4">
+    <path
+       d="M0 4H222Q250 4 250 34V105Q250 133 223 141L271 204H191L137 142H72V204H0ZM72 57V92H174Q182 92 182 83V66Q182 57 174 57Z"
+       fill-rule="evenodd"
+       id="path1" />
+    <path
+       d="M295 4H506Q534 4 534 31V177Q534 204 506 204H295Q268 204 268 177V31Q268 4 295 4ZM341 57V151H460V57Z"
+       fill-rule="evenodd"
+       id="path2" />
+    <path
+       d="M557 4H628L675 118L724 4H785L832 118L879 4H950L860 204H798L756 106L707 204H646Z"
+       id="path3" />
+    <path
+       d="M978 204H909L1010 4H1088L1190 204H1116L1094 160H998L1021 112H1073L1050 62Z"
+       id="path4" />
+  </g>
+</svg>

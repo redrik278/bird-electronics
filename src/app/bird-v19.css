@@ -1,0 +1,27 @@
+/* Scoped to the optional inquiry-cart affordances. Existing verified checkout untouched. */
+.bird-v19-portal-host{display:block;min-width:0;width:100%;clear:both}
+.bird-v19-actions{margin:12px 0 13px;max-width:610px;font-family:Arial,Helvetica,sans-serif;position:relative;z-index:2}
+.bird-v19-action-buttons{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bird-v19-action-buttons button{border-radius:10px;min-height:42px;padding:10px 16px;cursor:pointer;font:bold 13px Arial,sans-serif;transition:filter .16s ease}
+.bird-v19-action-buttons button:hover{filter:brightness(.94)}.bird-v19-add{border:1px solid #0a7074;color:#0a696c;background:#fff}
+.bird-v19-buy{border:1px solid #102f3b;color:white;background:#102f3b}.bird-v19-disclosure{display:block;color:#617582;font:12px/1.5 Arial,sans-serif;margin:9px 0 0}
+.bird-v19-feedback{display:block;color:#08745d;font:12px/1.4 Arial,sans-serif;margin:6px 0}
+.bird-v19-actions--card{margin:10px 0 0}.bird-v19-actions--card .bird-v19-action-buttons{gap:6px}
+.bird-v19-actions--card .bird-v19-action-buttons button{padding:8px 9px;font-size:11px;min-height:34px;flex:1 1 auto}
+.bird-v19-cart-dock{position:fixed;right:15px;bottom:158px;z-index:1002;background:#102f3b;color:#fff!important;display:flex;align-items:center;gap:8px;border:1px solid #65808b;border-radius:30px;padding:10px 14px;font:bold 13px Arial,sans-serif;text-decoration:none!important;box-shadow:0 6px 28px #041c2a4d}
+.bird-v19-cart-dock strong{border-radius:18px;background:#efd192;color:#0e2d3a;padding:2px 7px;min-width:12px;text-align:center}
+.bird-v19-cart-notice{border:1px solid #bee1df;background:#f0faf7;padding:12px 14px;margin:14px 0;border-radius:12px;color:#17414b;font:13px/1.6 Arial,sans-serif}
+.bird-v19-cart-notice a{color:#037d77;font-weight:700;margin-left:8px}
+.bird-v19-cart-notice p{margin:5px 0 0;color:#58757a}
+@media(max-width:520px){.bird-v19-cart-dock{right:10px;bottom:142px}.bird-v19-actions--card .bird-v19-action-buttons button{flex:1 0 48%}}
+@media(prefers-reduced-motion:reduce){.bird-v19-action-buttons button{transition:none}}
+
+/* Bird Electronics v19.1: detail-only actions, no listing-card buttons. */
+.bird-v19-portal-host.bird-v191-detail-host{display:block;max-width:610px;width:100%;min-width:0;clear:both;margin:10px 0 18px}
+.bird-v191-detail-only .bird-v19-action-buttons{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bird-v191-detail-only .bird-v19-action-buttons button{min-height:48px;font-size:14px;flex:auto}
+.bird-v191-detail-only{max-width:610px}
+.bird-v191-detail-only .bird-v191-truth{font:12px/1.5 Arial,sans-serif;color:#5b7180;margin:8px 0 0}
+.bird-v191-hidden-request{display:none!important;visibility:hidden!important;pointer-events:none!important}
+.bird-v191-redundant-status{display:none!important}
+@media(max-width:480px){.bird-v191-detail-only .bird-v19-action-buttons{grid-template-columns:1fr 1fr;gap:8px}}

@@ -1,0 +1,176 @@
+{
+  "checked_on": "2026-11-14",
+  "basis": "Direct product-specific retailer pages viewed during research. Many pages say Out Of Stock in the buying panel but retain a narrative price; those are reference prices, not live buy offers.",
+  "prices": [
+    {
+      "id": "666fd56bbc5ef0ce0ac89d75d1e585b5",
+      "brand": "Daikin",
+      "model": "FTL12TV16W1D",
+      "title": "Daikin 1 Ton Non-Inverter AC",
+      "price_bdt": 73500,
+      "source_url": "https://www.startech.com.bd/daikin-1-ton-non-inverter-ac",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "57c31dabbe0e7e2b23a50b754eb2c220",
+      "brand": "Gree",
+      "model": "GS-12XCM32",
+      "title": "Gree 1 Ton Charmo-Split Non-Inverter AC",
+      "price_bdt": 45000,
+      "source_url": "https://www.startech.com.bd/gree-1-ton-non-inverter-ac-gs-12xcm32",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "16d16bc8a0beabf640c020a068acb869",
+      "brand": "Haier",
+      "model": "HCF-175",
+      "title": "Haier HCF-175 146L Deep Freezer",
+      "price_bdt": 30500,
+      "source_url": "https://www.startech.com.bd/haier-hcf-175-deep-freezer",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "dc1c450a3cc3a7ea988bbe745bd4aa53",
+      "brand": "Haier",
+      "model": "HSU-12AntirustCool (INV)(Pro)",
+      "title": "Haier 1 Ton AntirustCool Inverter Pro AC",
+      "price_bdt": 44550,
+      "source_url": "https://www.startech.com.bd/haier-1-ton-antirustcool-inverter-pro-ac",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "2a7605d7ddfed397779d26e07ea70cfe",
+      "brand": "Hisense",
+      "model": "32A4S",
+      "title": "Hisense 32A4S 32\" Direct LED HD Smart TV",
+      "price_bdt": 26500,
+      "source_url": "https://www.startech.com.bd/hisense-32a4s-32-inch-hd-smart-tv",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "7ecb9872f0c0bb2cf174f3a823bffa42",
+      "brand": "Hisense",
+      "model": "WTJA8012US/BD3",
+      "title": "Hisense WTJA8012US/BD3 8KG Top Load Washing Machine",
+      "price_bdt": 26990,
+      "source_url": "https://www.startech.com.bd/hisense-wtja8012us-bd3-washing-machine",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "285db16e07f4f48e1ab254ee3eb27474",
+      "brand": "Kelvinator",
+      "model": "KRS-663TBX",
+      "title": "Kelvinator KRS-663TBX 663 Liter Twin Eco-Inverter Double Door Refrigerator",
+      "price_bdt": 158900,
+      "source_url": "https://www.startech.com.bd/kelvinator-krs-663tbx-663-liter-refrigerator",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "fdd30ac81c5e58a17f7a15915634dbf5",
+      "brand": "Philips",
+      "model": "HD4944/00",
+      "title": "Philips HD4944/00 Series-1000 Induction Cooker",
+      "price_bdt": 6800,
+      "source_url": "https://www.startech.com.bd/philips-hd4944-00-induction-cooker",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "46e78ef9f0b3477c1a3bb8826c0f1749",
+      "brand": "Samsung",
+      "model": "32H5000H",
+      "title": "Samsung 32H5000H 32\" HD LED Smart TV",
+      "price_bdt": 30500,
+      "source_url": "https://www.startech.com.bd/samsung-32h5000h-32-inch-smart-tv",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "d5ee6ffd42d9ba3cc0071d7b7127f144",
+      "brand": "Samsung",
+      "model": "43U8000F",
+      "title": "Samsung 43U8000F 43\" Crystal 4K UHD LED Smart TV",
+      "price_bdt": 45990,
+      "source_url": "https://www.startech.com.bd/samsung-43u8000f-43-inch-smart-tv",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "b4452c266b858f9328c8e6f5a75f1f9f",
+      "brand": "Samsung",
+      "model": "50U8500F",
+      "title": "Samsung 50U8500F 50\" 4K UHD LED Smart TV",
+      "price_bdt": 68000,
+      "source_url": "https://www.startech.com.bd/samsung-50u8500f-50-inch-smart-tv",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "e26e22121c664d5c8ce240344ffe6382",
+      "brand": "Samsung",
+      "model": "WA90T5260BY",
+      "title": "Samsung WA90T5260BY 9KG Top Load Fully Automatic Washing Machine",
+      "price_bdt": 49500,
+      "source_url": "https://www.startech.com.bd/samsung-wa90t5260by-9-kg-top-load-washing-machine",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "566ff9700f89baa7f3672d4f690d927b",
+      "brand": "Smart",
+      "model": "SEL-32G25F",
+      "title": "Smart SEL-32G25F 32\" FHD Voice Control Android Smart Google TV",
+      "price_bdt": 23500,
+      "source_url": "https://www.startech.com.bd/smart-sel-32g25f-tv",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "1f7f4d112ab9feab64d80c4800bb1545",
+      "brand": "Sony",
+      "model": "KD-75X77L",
+      "title": "Sony Bravia KD-75X77L 75 Inch 4K Ultra HD Smart LED Google TV (Unofficial)",
+      "price_bdt": 188000,
+      "source_url": "https://www.startech.com.bd/sony-bravia-kd-75x77l-75-inch-smart-tv",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "6f45c181ab18151d1ff8bb66c1e89152",
+      "brand": "TCL",
+      "model": "43P7K",
+      "title": "TCL 43P7K 43\" 4K UHD QLED Smart Google TV",
+      "price_bdt": 50000,
+      "source_url": "https://www.startech.com.bd/tcl-43p7k-qled-google-tv",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "da7be1c70980496d3cf30b62e14bd027",
+      "brand": "TCL",
+      "model": "55P8K",
+      "title": "TCL 55P8K 55\" 4K UHD QLED Smart Google TV",
+      "price_bdt": 98000,
+      "source_url": "https://www.startech.com.bd/tcl-55p8k-qled-google-tv",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    },
+    {
+      "id": "fbf9b47b5207b53ce4bdc4da1fec62d0",
+      "brand": "Walton",
+      "model": "WWM-ATP70",
+      "title": "Walton WWM-ATP70 7 KG Top Load Fully Automatic Washing Machine",
+      "price_bdt": 21510,
+      "source_url": "https://www.startech.com.bd/walton-wwm-atp70-washing-machine",
+      "checked_on": "2026-11-14",
+      "evidence": "Exact model retailer page price statement; reference price, not confirmed seller inventory or availability"
+    }
+  ]
+}

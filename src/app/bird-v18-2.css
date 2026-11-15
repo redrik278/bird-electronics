@@ -1,0 +1,32 @@
+/* v18.2: footer placement is a React portal created only after hydration. */
+#bird-v17-footer-address.bird-v172-address { display:none!important; }
+.bird-v182-footer-portal{display:block;width:100%;}
+.bird-v182-footer-information{margin-top:12px;display:grid;gap:14px;max-width:340px;color:#b3c9d1;font:normal 12px/1.7 Georgia,'Times New Roman',serif;}
+.bird-v182-store-address{display:flex;flex-direction:column;gap:4px;font-style:normal;color:inherit;}
+.bird-v182-address-label{font:700 10px/1.5 Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:#85cfcf;}
+.bird-v182-store-address a,.bird-v182-footer-payments a{color:#b2dedf;text-decoration:underline;text-decoration-color:#85b9c766;text-underline-offset:3px;font:650 12px/1.55 Arial,sans-serif;}
+.bird-v182-footer-payments{display:grid;gap:3px;}
+.bird-v182-footer-payments span{color:#adc0cb;}
+.bird-v182-payments-shell{width:min(1120px,calc(100% - 36px));margin:44px auto 68px;color:#15323d;}
+.bird-v182-payment-hero{padding:25px 0 22px;max-width:780px;}
+.bird-v182-payment-hero h1{font-size:clamp(32px,4vw,52px);line-height:1.1;margin:12px 0;}
+.bird-v182-payment-hero p{line-height:1.75;}
+.bird-v182-eyebrow{color:#087e81;letter-spacing:.09em;text-transform:uppercase;font:750 11px Arial,sans-serif;}
+.bird-v182-payment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.bird-v182-payment-card{background:#fff;border:1px solid #d5e4e7;border-radius:17px;padding:22px;box-shadow:0 3px 14px #06282a0a;}
+.bird-v182-payment-card h2{font-size:23px;margin:20px 0 10px;line-height:1.2;}
+.bird-v182-payment-card p{font-size:14px;line-height:1.7;color:#526975;}
+.bird-v182-payment-state{display:inline-flex;border:1px solid #dbe1e5;background:#f0f3f5;border-radius:40px;padding:6px 11px;font:750 11px Arial,sans-serif;color:#5b6a75;}
+.bird-v182-payment-state[data-active="true"]{background:#e6f5f0;color:#126d50;border-color:#9cd9c2;}
+.bird-v182-payment-notice{margin:22px 0;background:#e9f3f5;border-radius:16px;padding:17px 22px;color:#355562;line-height:1.65;font-size:13px;}
+.bird-v182-payment-notice p{margin:4px 0 9px;}
+.bird-v182-payment-links{display:flex;gap:12px;flex-wrap:wrap;}
+.bird-v182-payment-links a{display:inline-block;padding:11px 17px;background:#0b3440;color:#fff!important;border-radius:9px;text-decoration:none;font:700 13px Arial,sans-serif;}
+.bird-v182-payment-links a:nth-child(2){background:#e6f2f3;color:#16404a!important;}
+.bird-v182-method-grid{display:grid;gap:7px;padding:14px;background:#f0f7f7;border-radius:12px;margin:12px 0;border:1px solid #d4e3e3;}
+.bird-v182-method-grid .bird-v182-method-row{display:flex;justify-content:space-between;gap:8px;align-items:center;color:#163744;font:650 12px/1.5 Arial,sans-serif;}
+.bird-v182-method-row span:last-child{color:#7b5960;font-size:11px;}
+.bird-v182-method-row[data-ready="true"] span:last-child{color:#17694d;}
+.bird-v182-method-grid p{margin:5px 0 0;color:#5b7580;font-size:12px;line-height:1.45;}
+.bird-v182-method-grid a{color:#0c7884;text-decoration:underline;}
+@media(max-width:760px){.bird-v182-payment-grid{grid-template-columns:1fr;}.bird-v182-payments-shell{margin:18px auto 42px;}.bird-v182-payment-card{padding:18px;}}

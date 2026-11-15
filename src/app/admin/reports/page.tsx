@@ -1,0 +1,9 @@
+import Link from 'next/link';
+import {requireAdminPage} from '@/lib/admin/auth-v34';
+import {financeOverview} from '@/lib/admin/v37-data';
+import '@/components/admin/control-center.css';
+export const dynamic='force-dynamic';
+const bd=(n:unknown)=>Number(n||0).toLocaleString('en-BD');
+export default async function Reports(){await requireAdminPage();const r=await financeOverview();
+ return <main className="container inner-page be34-page"><Link href="/admin">← Admin dashboard</Link><div className="page-eyebrow">STORE REPORTING</div><h1>Orders & actual payment reports</h1><p className="page-intro">Only orders whose payment status is <strong>paid</strong> contribute to collected sales. Placed orders, unverified wallet claims and undelivered COD are not revenue.</p><div className="be34-stats"><div><span>Total checkout orders</span><strong>{bd(r.orders.total)}</strong></div><div><span>Orders recorded paid</span><strong>{bd(r.orders.paid_orders)}</strong></div><div><span>Collected order value</span><strong>৳{bd(r.orders.paid_bdt)}</strong></div><div><span>Open orders</span><strong>{bd(r.orders.open_orders)}</strong></div></div><div className="be34-section-title"><h2>14-day daily order history</h2><p>Placed and recorded paid figures are intentionally separate.</p></div><div className="be34-table-scroll"><table><thead><tr><th>Date</th><th>Orders placed</th><th>Order value recorded paid</th></tr></thead><tbody>{r.daily.map(d=><tr key={String(d.day)}><td>{String(d.day)}</td><td>{bd(d.orders)}</td><td>৳{bd(d.paid_bdt)}</td></tr>)}</tbody></table>{!r.daily.length&&<p className="be34-empty">No orders recorded in the last 14 days.</p>}</div><p className="be34-alert" style={{marginTop:20}}>Reporting is based on application records, not a bank reconciliation. Refunded or disputed payment handling requires separate accounting reconciliation before treating the figures as net revenue.</p></main>;
+}

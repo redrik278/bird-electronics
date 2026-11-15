@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Refrigerator product artwork">
+<rect width="1200" height="1200" rx="140" fill="#eef6f7"/>
+<rect x="360" y="100" width="480" height="980" rx="44" fill="#f7fbfc" stroke="#d2dee3" stroke-width="8"/>
+<path d="M360 520h480" stroke="#cedce1" stroke-width="10"/>
+<rect x="714" y="246" width="20" height="168" rx="10" fill="#a6b8bf"/>
+<rect x="714" y="644" width="20" height="224" rx="10" fill="#a6b8bf"/>
+<rect x="408" y="160" width="384" height="876" rx="30" fill="url(#g)" opacity=".3"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#d6e3e8"/></linearGradient></defs>
+</svg>

@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-14T00:33:58.021Z",
+  "sourceRecords": 1413,
+  "uniqueCandidates": 1147,
+  "duplicates": 56,
+  "missingModelOrKey": 210,
+  "excludedBrandRows": 0,
+  "invalidRows": 0,
+  "sourceUnmodified": true,
+  "approvedInventoryAutomatically": 0,
+  "duplicateSample": [
+    {
+      "index": 631,
+      "first": 626,
+      "key": "smart|not stated|televisions"
+    },
+    {
+      "index": 701,
+      "first": 700,
+      "key": "general|not stated|air-conditioners"
+    },
+    {
+      "index": 842,
+      "first": 490,
+      "key": "haier|hwm80-1269s6|washing-machines"
+    },
+    {
+      "index": 843,
+      "first": 481,
+      "key": "haier|hwm80-316s6|washing-machines"
+    },
+    {
+      "index": 844,
+      "first": 482,
+      "key": "haier|hwm90-316s6|washing-machines"
+    },
+    {
+      "index": 846,
+      "first": 483,
+      "key": "haier|hwm100-316s6|washing-machines"
+    },
+    {
+      "index": 848,
+      "first": 496,
+      "key": "haier|hd80-v939s|washing-machines"
+    },
+    {
+      "index": 849,
+      "first": 484,
+      "key": "haier|hwm120-316s6|washing-machines"
+    },
+    {
+      "index": 850,
+      "first": 491,
+      "key": "haier|hwm130-b1678es8|washing-machines"
+    },
+    {
+      "index": 853,
+      "first": 495,
+      "key": "haier|hwm200-bd2178s8|washing-machines"
+    },
+    {
+      "index": 854,
+      "first": 494,
+      "key": "haier|hw90-bp12357s8|washing-machines"
+    },
+    {
+      "index": 856,
+      "first": 499,
+      "key": "haier|hw100-bp12357s8|washing-machines"
+    },
+    {
+      "index": 859,
+      "first": 501,
+      "key": "haier|hw120-bp12357s8|washing-machines"
+    },
+    {
+      "index": 865,
+      "first": 493,
+      "key": "haier|hwd140-bpd14387gnu1|washing-machines"
+    },
+    {
+      "index": 871,
+      "first": 480,
+      "key": "haier|hwm70-1269s5|washing-machines"
+    },
+    {
+      "index": 888,
+      "first": 485,
+      "key": "haier|hw80-bp12929s6|washing-machines"
+    },
+    {
+      "index": 892,
+      "first": 486,
+      "key": "haier|hw90-bp14959s8|washing-machines"
+    },
+    {
+      "index": 904,
+      "first": 489,
+      "key": "haier|hw105-b14959s8u1|washing-machines"
+    },
+    {
+      "index": 907,
+      "first": 487,
+      "key": "haier|hw120-bp14959s8|washing-machines"
+    },
+    {
+      "index": 908,
+      "first": 500,
+      "key": "haier|hwd120-bp12357s8|washing-machines"
+    },
+    {
+      "index": 913,
+      "first": 488,
+      "key": "haier|hwd105-b14959s8u1|washing-machines"
+    },
+    {
+      "index": 916,
+      "first": 497,
+      "key": "haier|hw140-bd14697wu1|washing-machines"
+    },
+    {
+      "index": 957,
+      "first": 463,
+      "key": "haier|hrf-475vmb|refrigerators"
+    },
+    {
+      "index": 962,
+      "first": 462,
+      "key": "haier|hrf-500vmb|refrigerators"
+    },
+    {
+      "index": 973,
+      "first": 458,
+      "key": "haier|hrf-622icg|refrigerators"
+    },
+    {
+      "index": 1010,
+      "first": 438,
+      "key": "haier|hrf-266epmc|refrigerators"
+    },
+    {
+      "index": 1012,
+      "first": 437,
+      "key": "haier|hrf-234eppw|refrigerators"
+    },
+    {
+      "index": 1013,
+      "first": 436,
+      "key": "haier|hrf-234epda|refrigerators"
+    },
+    {
+      "index": 1015,
+      "first": 435,
+      "key": "haier|hrf-200epmb|refrigerators"
+    },
+    {
+      "index": 1016,
+      "first": 434,
+      "key": "haier|hrf-200epgl|refrigerators"
+    },
+    {
+      "index": 1041,
+      "first": 444,
+      "key": "haier|hrf-278wmss|refrigerators"
+    },
+    {
+      "index": 1056,
+      "first": 445,
+      "key": "haier|hrf-270wmbg|refrigerators"
+    },
+    {
+      "index": 1058,
+      "first": 446,
+      "key": "haier|hrf-300wmbg|refrigerators"
+    },
+    {
+      "index": 1063,
+      "first": 447,
+      "key": "haier|hrf-330wdbg|refrigerators"
+    },
+    {
+      "index": 1065,
+      "first": 448,
+      "key": "haier|hrf-360wdbg|refrigerators"
+    }
+  ],
+  "missingModelSample": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ]
+}

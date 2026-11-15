@@ -1,0 +1,148 @@
+/* The Bird Edit / Brand Atelier — logo-forward update with real-world brand marks. */
+.brand-atelier{margin:45px auto 56px;color:var(--readable-text);font-family:Cambria,Georgia,serif}
+.brand-atelier-heading{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-bottom:25px}
+.brand-atelier-intro{max-width:720px}
+.brand-atelier-eyebrow{display:flex;align-items:center;gap:9px;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:800;letter-spacing:2.05px;color:var(--teal);text-transform:uppercase}
+.brand-atelier-eyebrow svg{flex:none}
+.brand-atelier-heading h2{font-size:clamp(31px,3.35vw,50px);line-height:1.08;letter-spacing:-1.45px;margin:12px 0 12px;font-weight:750}
+.brand-atelier-heading h2 em{font-weight:500;font-style:normal;color:var(--teal)}
+.brand-atelier-heading p{color:var(--readable-sub);font-size:16px;line-height:1.6;max-width:620px;margin:0}
+.brand-atelier-header-mark{align-self:center;display:flex;flex-direction:column;align-items:flex-end;gap:1px;min-width:125px;color:var(--readable-sub)}
+.brand-atelier-header-mark span{font-family:Arial,Helvetica,sans-serif;font-size:64px;letter-spacing:-9px;line-height:1;font-weight:900;color:transparent;-webkit-text-stroke:1px var(--readable-border)}
+.brand-atelier-header-mark small{font:800 10px Arial,Helvetica,sans-serif;letter-spacing:1.8px}
+.brand-atelier-filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 15px}
+.brand-atelier-filters button{font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:800;border:1px solid var(--readable-border);background:var(--readable-panel);color:var(--readable-sub);border-radius:999px;padding:10px 16px;transition:background .22s,color .22s,border-color .22s,box-shadow .22s}
+.brand-atelier-filters button:hover{border-color:#5899a2;color:var(--readable-text)}
+.brand-atelier-filters button.is-active{background:#123b47;color:white;border-color:#123b47;box-shadow:0 8px 18px #103a4724}
+.brand-atelier-stage{display:grid;grid-template-columns:minmax(310px,.84fr) minmax(0,1.68fr);gap:13px;min-height:465px}
+.brand-atelier-spotlight{--atelier-accent:#147b8d;position:relative;isolation:isolate;overflow:hidden;min-height:465px;border-radius:22px;background:radial-gradient(circle at 95% 7%,color-mix(in srgb,var(--atelier-accent) 40%,transparent),transparent 51%),linear-gradient(142deg,#092634,#123e4a 50%,#0b2535);color:white;display:flex;flex-direction:column;justify-content:space-between;padding:29px 32px 32px;box-shadow:0 22px 55px #0c314229}
+.brand-atelier-spotlight:after{content:'';pointer-events:none;position:absolute;inset:0;background:linear-gradient(135deg,#ffffff13,transparent 45%);z-index:-1}
+.brand-atelier-spotlight-kicker{font:800 10px Arial,Helvetica,sans-serif;letter-spacing:2px;display:flex;align-items:center;gap:9px;position:relative;z-index:2;color:#d4e9f0}
+.brand-atelier-pulse{width:7px;height:7px;flex:none;background:#b5eee4;border-radius:50%;box-shadow:0 0 0 4px #b5eee433}
+.brand-atelier-hero-mark{display:flex;align-items:center;justify-content:center;flex:1;min-height:165px;padding:10px 8px;position:relative;z-index:1}
+.brand-atelier-spotlight-copy{z-index:2;position:relative}
+.brand-atelier-spotlight-copy small{display:block;font:800 10px Arial,Helvetica,sans-serif;letter-spacing:1.5px;color:#a5d4df}
+.brand-atelier-spotlight-copy h3{font-size:clamp(21px,2.2vw,30px);line-height:1.16;letter-spacing:-.7px;max-width:330px;margin:8px 0 22px;font-weight:650}
+.brand-atelier-spotlight-link{display:inline-flex;align-items:center;gap:14px;justify-content:space-between;padding:12px 15px;border-radius:10px;background:white;color:#103a44!important;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:800;min-width:178px;transition:transform .2s,background .2s}
+.brand-atelier-spotlight-link:hover{background:#d8f5f1;color:#103a44!important;transform:translateY(-2px)}
+.brand-atelier-orbit{position:absolute;right:-110px;top:-110px;width:450px;height:450px;border-radius:50%;border:1px solid #ffffff17;pointer-events:none;z-index:-1;transform:rotate(-18deg)}
+.brand-atelier-orbit:before,.brand-atelier-orbit:after{content:'';position:absolute;border-radius:50%;inset:36px;border:1px solid #ffffff21}
+.brand-atelier-orbit:after{inset:87px;border-color:#ffffff2a}
+.brand-atelier-orbit i{position:absolute;background:#ffffff35;width:5px;height:5px;border-radius:50%}.brand-atelier-orbit i:first-child{top:24%;left:7%}.brand-atelier-orbit i:nth-child(2){bottom:19%;left:23%}.brand-atelier-orbit i:last-child{top:16%;right:12%}
+.brand-atelier-spotlight-index{font:800 12px Arial,Helvetica,sans-serif;letter-spacing:2px;position:absolute;right:28px;bottom:28px;color:#a1d5df7f}
+.brand-atelier-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(140px,1fr);gap:12px;align-content:stretch}
+.brand-atelier-card{--atelier-accent:#147b8d;min-width:0;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;position:relative;isolation:isolate;padding:18px 16px 15px;background:var(--readable-panel);border:1px solid var(--readable-border);color:var(--readable-text);border-radius:17px;overflow:hidden;box-shadow:0 5px 19px #102e3510;transition:transform .22s,border-color .22s,box-shadow .22s}
+.brand-atelier-card:before{content:'';position:absolute;top:0;left:0;bottom:0;width:3px;background:var(--atelier-accent);opacity:0;transition:opacity .22s}
+.brand-atelier-card:after{content:'';position:absolute;right:-42px;top:-52px;width:138px;height:138px;border-radius:50%;background:var(--atelier-accent);opacity:.045;transition:opacity .25s,transform .3s;z-index:-1}
+.brand-atelier-card:hover,.brand-atelier-card:focus-visible,.brand-atelier-card.is-spotlit{transform:translateY(-3px);border-color:color-mix(in srgb,var(--atelier-accent) 49%,var(--readable-border));box-shadow:0 13px 28px #122a3c19;color:var(--readable-text)}
+.brand-atelier-card:hover:before,.brand-atelier-card:focus-visible:before,.brand-atelier-card.is-spotlit:before{opacity:1}
+.brand-atelier-card:hover:after,.brand-atelier-card.is-spotlit:after{opacity:.11;transform:scale(1.1)}
+.brand-atelier-card-dot{border-radius:50%;width:7px;height:7px;background:var(--atelier-accent);opacity:.65}
+.brand-atelier-logo-wrap{display:flex;align-items:center;justify-content:center;flex:1;min-height:66px;padding:6px 4px}
+.brand-atelier-logo-image{display:block;max-width:100%;height:auto;max-height:44px;width:auto;object-fit:contain}
+.brand-atelier-hero-mark .brand-atelier-logo-image{max-height:86px}
+.brand-atelier-logo-image.is-invert{filter:drop-shadow(0 10px 27px #001b2247)}
+.brand-atelier-logo-text{font-family:Arial,Helvetica,sans-serif;display:block;align-self:center;text-align:center;color:var(--atelier-accent);font-size:clamp(20px,2.1vw,32px);line-height:1.1;font-weight:900;white-space:nowrap;letter-spacing:-1.3px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.brand-atelier-hero-mark .brand-atelier-logo-text{font-size:clamp(46px,5.7vw,84px);letter-spacing:-3px;color:#fff;text-shadow:0 10px 27px #001b2247}
+.brand-wordmark-samsung .brand-atelier-logo-text,.brand-wordmark-samsung.brand-atelier-logo-text{font-size:clamp(17px,1.65vw,25px);letter-spacing:1.2px;font-weight:900}
+.brand-wordmark-sony .brand-atelier-logo-text,.brand-wordmark-sony.brand-atelier-logo-text{font-family:Georgia,'Times New Roman',serif;letter-spacing:1px;font-weight:850}
+.brand-wordmark-gree .brand-atelier-logo-text,.brand-wordmark-gree.brand-atelier-logo-text{font-weight:900;letter-spacing:-1px;font-style:italic}
+.brand-wordmark-midea .brand-atelier-logo-text,.brand-wordmark-midea.brand-atelier-logo-text{font-weight:600;letter-spacing:-2px}
+.brand-wordmark-lg .brand-atelier-logo-text,.brand-wordmark-lg.brand-atelier-logo-text{letter-spacing:-2px;font-weight:850}
+.brand-wordmark-philips .brand-atelier-logo-text,.brand-wordmark-philips.brand-atelier-logo-text{font-weight:900;letter-spacing:0}
+.brand-wordmark-vision .brand-atelier-logo-text,.brand-wordmark-vision.brand-atelier-logo-text{font-weight:900;letter-spacing:-1px}
+.brand-wordmark-tcl .brand-atelier-logo-text,.brand-wordmark-tcl.brand-atelier-logo-text{letter-spacing:2px}
+.brand-wordmark-xiaomi .brand-atelier-logo-text,.brand-wordmark-xiaomi.brand-atelier-logo-text{font-size:clamp(17px,1.9vw,27px)}
+.brand-wordmark-walton .brand-atelier-logo-text,.brand-wordmark-walton.brand-atelier-logo-text{letter-spacing:1.2px;font-size:clamp(18px,1.95vw,28px)}
+.brand-wordmark-toshiba .brand-atelier-logo-text,.brand-wordmark-toshiba.brand-atelier-logo-text{letter-spacing:1px}
+.brand-atelier-card-bottom{display:flex;justify-content:space-between;align-items:center;gap:9px;color:var(--readable-sub);font:800 11px Arial,Helvetica,sans-serif}
+.brand-atelier-card-bottom svg{color:var(--atelier-accent);transition:transform .2s}
+.brand-atelier-card:hover .brand-atelier-card-bottom svg{transform:translate(2px,-2px)}
+.brand-atelier-footer{display:flex;align-items:start;justify-content:space-between;gap:20px;margin:18px 1px 0;font-family:Arial,Helvetica,sans-serif}
+.brand-atelier-footer>span{display:flex;gap:9px;align-items:center;color:var(--readable-sub);font-size:11px;line-height:1.5;max-width:610px}
+.brand-atelier-footer>span svg{flex:none;color:var(--teal)}
+.brand-atelier-footer>a{white-space:nowrap;display:flex;align-items:center;gap:9px;color:var(--teal);font-size:13px;font-weight:800}
+.brand-atelier-footer>a:hover{text-decoration:underline}
+html[data-theme='dark'] .brand-atelier-card{background:#1b3541;border-color:#3c5a67}
+html[data-theme='dark'] .brand-atelier-card:hover,html[data-theme='dark'] .brand-atelier-card.is-spotlit{background:#25424f;color:#eaf9ff}
+html[data-theme='dark'] .brand-atelier-filters button.is-active{background:#e5f8f7;border-color:#e5f8f7;color:#193945}
+html[data-theme='dark'] .brand-atelier-heading h2 em{color:#76d7ca}
+html[data-theme='dark'] .brand-atelier-logo-image{filter:brightness(1.04) saturate(.96)}
+html[data-theme='dark'] .brand-atelier-logo-image.is-invert{filter:brightness(1.04) saturate(.96) drop-shadow(0 10px 27px #001b2247)}
+html[lang='bn'] .brand-atelier-heading h2{letter-spacing:0}
+html[lang='bn'] .brand-atelier-spotlight-copy h3{letter-spacing:0}
+@media(max-width:1150px){.brand-atelier-stage{grid-template-columns:minmax(250px,.7fr) minmax(0,1.5fr)}.brand-atelier-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.brand-atelier-card{min-height:125px}.brand-atelier-hero-mark .brand-atelier-logo-image{max-height:72px}.brand-atelier-hero-mark .brand-atelier-logo-text{font-size:clamp(40px,5.2vw,72px)}}
+@media(max-width:840px){.brand-atelier-stage{grid-template-columns:1fr}.brand-atelier-spotlight{min-height:320px}.brand-atelier-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.brand-atelier-card{min-height:130px}.brand-atelier-heading p{max-width:480px}.brand-atelier-hero-mark{min-height:128px}.brand-atelier-hero-mark .brand-atelier-logo-image{max-height:68px}.brand-atelier-hero-mark .brand-atelier-logo-text{font-size:60px}}
+@media(max-width:590px){.brand-atelier{margin:28px auto 45px}.brand-atelier-heading{margin-bottom:18px}.brand-atelier-header-mark{display:none}.brand-atelier-heading h2{font-size:clamp(28px,8.3vw,39px);line-height:1.12}.brand-atelier-heading p{font-size:14px}.brand-atelier-filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;margin:0 -15px 14px;padding:0 15px 7px;scroll-snap-type:x proximity}.brand-atelier-filters button{flex:none;scroll-snap-align:start;font-size:11px;padding:9px 12px}.brand-atelier-spotlight{padding:22px;min-height:320px;border-radius:17px}.brand-atelier-spotlight-copy h3{font-size:22px;max-width:260px;margin-bottom:16px}.brand-atelier-orbit{right:-140px;top:-160px}.brand-atelier-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:122px;gap:9px}.brand-atelier-card{padding:12px 13px;min-height:122px;border-radius:13px}.brand-atelier-logo-wrap{min-height:56px}.brand-atelier-logo-image{max-height:34px}.brand-atelier-hero-mark .brand-atelier-logo-image{max-height:56px}.brand-atelier-logo-text{font-size:clamp(18px,5.9vw,29px)}.brand-wordmark-samsung .brand-atelier-logo-text,.brand-wordmark-samsung.brand-atelier-logo-text{font-size:clamp(15px,4.7vw,22px)}.brand-atelier-footer{flex-direction:column;gap:13px}.brand-atelier-footer>a{align-self:flex-end}}
+@media(prefers-reduced-motion:reduce){.brand-atelier *, .brand-atelier *:before, .brand-atelier *:after{transition:none!important;animation:none!important}.brand-atelier-card:hover,.brand-atelier-card:focus-visible{transform:none}}
+/* v13.2: verified-local, balanced-size visual brand marks, no external logo loads */
+.brand-atelier-stage{align-items:stretch}
+.brand-atelier-grid{grid-auto-rows:minmax(146px,1fr)}
+.brand-atelier-card{min-width:0;min-height:146px;border:1px solid var(--readable-border);cursor:pointer;font:inherit;text-align:left}
+.bird-brand-card-logo{width:100%;min-height:72px;flex:1;display:flex;align-items:center;justify-content:center;align-self:center;padding:9px 8px;margin:0;overflow:hidden}
+.bird-brand-mark{display:block;object-fit:contain;object-position:center;max-width:100%;width:auto;height:auto;max-height:59px;filter:none;image-rendering:auto}
+.bird-brand-mark-wide{max-height:65px}
+.bird-brand-card-logo img[src$="/samsung.png"]{width:95%!important;max-width:195px;max-height:62px!important}
+.bird-brand-card-logo img[src$="/midea.png"]{max-height:67px}
+.bird-brand-card-logo img[src$="/vision.png"]{max-height:60px}
+.bird-brand-card-logo img[src$="/xiaomi.png"]{max-height:57px}
+.bird-brand-featured-wrap{display:flex;align-items:center;justify-content:center;flex:1;min-height:162px;position:relative;z-index:1;padding:0 6px}
+.bird-brand-featured-wrap:has(img){background:rgba(255,255,255,.97);border-radius:18px;min-height:138px;max-height:170px;margin:12px 0;box-shadow:0 10px 32px #031b2c39}
+.bird-brand-featured-wrap .bird-brand-mark{max-height:104px;max-width:91%;width:auto;height:auto;filter:none}
+.bird-brand-featured-wrap img[src$="/samsung.png"]{width:90%;max-width:325px;max-height:88px}
+.bird-brand-featured-wrap img[src$="/vision.png"]{width:92%;max-height:105px}
+.bird-brand-featured-wrap img[src$="/xiaomi.png"]{height:95px;max-height:95px}
+.bird-brand-text-logo{display:block;font:900 clamp(20px,2vw,30px)/1.1 Arial,Helvetica,sans-serif;letter-spacing:-1px;white-space:nowrap;max-width:100%;color:var(--atelier-accent);overflow:hidden;text-overflow:ellipsis;text-align:center}
+.bird-brand-text-toshiba{font-size:clamp(20px,2.2vw,33px);letter-spacing:.5px;color:#e61e1e;font-weight:900}
+.bird-brand-text-walton{letter-spacing:1px;color:#0c5eb8}
+.bird-brand-text-tcl{font-size:clamp(21px,2.5vw,36px);letter-spacing:1px;color:#d52b1e}
+.bird-brand-featured-wrap .bird-brand-text-logo{color:#fff;font-size:clamp(47px,5.8vw,82px);letter-spacing:-2.5px;text-shadow:0 10px 24px #001a2630}
+.bird-brand-featured-wrap .bird-brand-text-toshiba{letter-spacing:0}
+.bird-brand-more-row{margin:20px auto 0;display:flex;justify-content:center}
+.bird-brand-expand{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:41px;border:1px solid var(--readable-border);color:var(--readable-text);background:var(--readable-panel);border-radius:999px;font:800 12px Arial,Helvetica,sans-serif;padding:10px 17px;transition:box-shadow .2s,transform .2s;cursor:pointer}
+.bird-brand-expand:hover{box-shadow:0 7px 18px #16364718;transform:translateY(-1px)}
+.bird-brand-expand svg{transition:transform .2s}
+.bird-brand-expand svg.rotate{transform:rotate(180deg)}
+.brand-atelier-footer{margin-top:17px}
+html[data-theme='dark'] .bird-brand-card-logo{background:rgba(255,255,255,.95);border-radius:10px}
+html[data-theme='dark'] .bird-brand-card-logo .bird-brand-mark{filter:none}
+html[data-theme='dark'] .brand-atelier-card:has(.bird-brand-text-logo) .bird-brand-card-logo{background:transparent}
+html[data-theme='dark'] .bird-brand-text-logo{filter:brightness(1.25)}
+@media(max-width:590px){.brand-atelier-grid{grid-auto-rows:130px}.brand-atelier-card{min-height:130px}.bird-brand-card-logo{padding:6px 3px;min-height:55px}.bird-brand-mark{max-height:44px}.bird-brand-card-logo img[src$="/samsung.png"]{max-height:51px!important}.bird-brand-featured-wrap{min-height:106px}.bird-brand-featured-wrap:has(img){min-height:110px;max-height:130px;margin:10px 0}.bird-brand-featured-wrap .bird-brand-mark{max-height:72px}.bird-brand-featured-wrap img[src$="/samsung.png"]{max-height:74px}.bird-brand-text-logo{font-size:clamp(17px,5.6vw,27px)}.bird-brand-featured-wrap .bird-brand-text-logo{font-size:clamp(38px,10vw,55px)}}
+
+/* v13.3 VECTOR RESTORATION — full artwork coverage, no cropped names or stretched spotlight */
+.brand-atelier-stage{align-items:start;grid-template-columns:minmax(300px,.85fr) minmax(0,1.65fr)}
+.brand-atelier-spotlight{height:100%;min-height:465px;max-height:620px;position:relative}
+.brand-atelier-grid{grid-auto-rows:minmax(140px,auto);align-items:stretch}
+.brand-atelier-card{min-height:140px}
+.bird-brand-card-logo{background:#fff;border:1px solid #eef1f4;border-radius:10px;min-height:80px;margin:4px 0 7px;padding:7px 9px;overflow:hidden}
+.bird-brand-card-logo .bird-brand-mark{width:100%!important;max-width:225px!important;height:65px!important;max-height:65px!important;object-fit:contain!important;object-position:center;filter:none!important}
+.bird-brand-card-logo .bird-brand-mark[data-brand='samsung']{max-width:245px!important;height:76px!important;max-height:76px!important}
+.bird-brand-card-logo .bird-brand-mark[data-brand='xiaomi']{height:62px!important;max-height:62px!important}
+.bird-brand-card-logo .bird-brand-mark[data-brand='kelvinator']{height:72px!important;max-height:72px!important}
+.bird-brand-featured-wrap,.bird-brand-featured-wrap:has(img){display:flex;align-items:center;justify-content:center;width:100%;min-height:164px;max-height:164px;margin:17px 0 20px;padding:18px 24px;border-radius:17px;background:#fff;box-shadow:0 12px 26px #00192440;overflow:hidden}
+.bird-brand-featured-wrap .bird-brand-mark,.bird-brand-featured-wrap img[data-brand='samsung']{width:100%!important;max-width:100%!important;height:115px!important;max-height:115px!important;object-fit:contain!important;filter:none!important}
+.bird-brand-featured-wrap .bird-brand-text-logo{color:var(--atelier-accent);text-shadow:none;font-size:clamp(30px,3.6vw,58px);letter-spacing:-1px}
+.bird-brand-text-logo,.brand-atelier-logo-text{max-width:100%;color:var(--atelier-accent);font-size:clamp(18px,1.78vw,27px);white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word;line-height:1.05;letter-spacing:-.55px}
+.bird-brand-text-toshiba{font-size:clamp(19px,1.9vw,29px);letter-spacing:-.6px}
+.bird-brand-text-kelvinator,.bird-brand-text-panasonic{font-size:clamp(16px,1.6vw,25px);letter-spacing:-.65px}
+.bird-brand-expanded{margin:26px 0 6px;padding-top:24px;border-top:1px solid var(--readable-border)}
+.bird-brand-expanded-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;font-family:Arial,Helvetica,sans-serif}
+.bird-brand-expanded-heading strong{font-size:17px;color:var(--readable-text)}
+.bird-brand-expanded-heading span{font-size:12px;color:var(--readable-sub)}
+.bird-brand-expanded-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.bird-brand-expanded-grid .brand-atelier-card{min-height:136px}
+html[data-theme='dark'] .bird-brand-card-logo{background:#fff;border-color:#dce1e7}
+html[data-theme='dark'] .bird-brand-text-logo{filter:none;color:var(--atelier-accent)}
+@media(max-width:1150px){.brand-atelier-stage{grid-template-columns:minmax(245px,.7fr) minmax(0,1.5fr)}.bird-brand-expanded-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:840px){.brand-atelier-stage{grid-template-columns:1fr}.brand-atelier-spotlight{height:auto;min-height:350px;max-height:none}.bird-brand-featured-wrap,.bird-brand-featured-wrap:has(img){min-height:135px;max-height:135px}.bird-brand-featured-wrap .bird-brand-mark{height:95px!important;max-height:95px!important}.bird-brand-expanded-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:590px){.bird-brand-expanded-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.brand-atelier-card,.bird-brand-expanded-grid .brand-atelier-card{min-height:130px}.bird-brand-card-logo{min-height:63px;padding:5px 6px;margin:2px 0 5px}.bird-brand-card-logo .bird-brand-mark{height:49px!important;max-height:49px!important}.bird-brand-card-logo .bird-brand-mark[data-brand='samsung']{height:55px!important;max-height:55px!important}.bird-brand-text-logo{font-size:clamp(16px,4.9vw,24px)}.bird-brand-featured-wrap,.bird-brand-featured-wrap:has(img){min-height:120px;max-height:120px;margin:10px 0}.bird-brand-featured-wrap .bird-brand-mark{height:78px!important;max-height:78px!important}.bird-brand-featured-wrap .bird-brand-text-logo{font-size:clamp(27px,7vw,42px)}.bird-brand-expanded{margin-top:18px;padding-top:17px}.bird-brand-expanded-heading strong{font-size:14px}.brand-atelier-spotlight{min-height:325px}}
+
+/* Bird local vector quality v13.4 */
+.bird-brand-vector-inline{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-width:0;height:100%;max-height:72px}
+.bird-brand-vector-inline .bird-brand-mark{width:57px!important;max-width:30%!important;height:49px!important;max-height:49px!important;flex:0 0 auto;object-fit:contain!important}
+.bird-brand-vector-inline strong{font:800 clamp(15px,1.5vw,22px)/1 Arial,Helvetica,sans-serif;color:var(--atelier-accent);letter-spacing:-.55px;max-width:70%;overflow-wrap:anywhere;text-align:center}
+.bird-brand-vector-spotlight{gap:15px;max-height:105px}
+.bird-brand-vector-spotlight .bird-brand-mark{width:86px!important;height:82px!important;max-height:82px!important}
+.bird-brand-vector-spotlight strong{font-size:clamp(25px,3.9vw,44px);max-width:73%}
+@media(max-width:590px){.bird-brand-vector-inline{gap:4px}.bird-brand-vector-inline .bird-brand-mark{width:42px!important;height:42px!important;max-height:42px!important}.bird-brand-vector-inline strong{font-size:clamp(13px,3.7vw,18px)}.bird-brand-vector-spotlight .bird-brand-mark{width:60px!important;height:64px!important}.bird-brand-vector-spotlight strong{font-size:clamp(23px,6.5vw,32px)}}

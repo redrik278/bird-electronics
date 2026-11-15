@@ -1,0 +1,8 @@
+/* v17.2: the product cutouts only decorate category cards after hydration. */
+.bird-v172-icon-slot{position:relative!important;isolation:isolate;min-width:62px;min-height:62px;overflow:hidden;border-radius:12px}
+.bird-v172-icon-slot-inserted{display:block;width:74px;height:74px;margin:0 0 13px;background:#edf4f5}
+.bird-v172-category-img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;display:block!important;z-index:19!important;background:#edf4f5;padding:2px;border-radius:inherit;box-sizing:border-box}
+.bird-v172-no-asset{background:#eef4f4}
+.bird-v172-no-asset:after{content:'Image unavailable';position:absolute;inset:0;display:flex;align-items:center;text-align:center;justify-content:center;color:#60757c;font:9px/1.2 Arial,sans-serif;z-index:20;padding:5px}
+#bird-v17-footer-address.bird-v172-address{display:block;background:#071c28;color:#d7e2e7;font:normal 13px/1.7 Arial,sans-serif;padding:12px clamp(16px,5vw,70px);margin:0;text-align:center}
+#bird-v17-footer-address.bird-v172-address a{color:#eed29b;text-decoration:underline}

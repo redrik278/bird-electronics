@@ -1,0 +1,3428 @@
+{
+  "created_at": "2026-11-14T03:51:31.179Z",
+  "applied_requested": true,
+  "proposed": [
+    {
+      "id": "0059fdeab2954a4d7e4fcb65427524dd",
+      "brand": "Sony",
+      "model": "75XR70",
+      "title": "Sony Bravia 7 K-75XR70 75 Inch 4K HDR QLED Google TV",
+      "price_bdt": 484000,
+      "source_url": "https://www.startech.com.bd/sony-bravia-7-k-75xr70-75-inch-4k-qled-google-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "01fa15ec422c8243f9d484e1d3617137",
+      "brand": "Kelvinator",
+      "model": "KHV-590NFSBS2DBG",
+      "title": "Kelvinator KHV-590NFSBS2DBG 590 Liters Inverter Refrigerator",
+      "price_bdt": 104405,
+      "source_url": "https://www.startech.com.bd/kelvinator-khv-590nfsbs2dbg-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "08e34969de99effd95ad616218b88a56",
+      "brand": "Hisense",
+      "model": "RTDG276NARG/BD3",
+      "title": "Hisense RTDG276NARG/BD3 277L Glass Door Refrigerator",
+      "price_bdt": 39000,
+      "source_url": "https://www.startech.com.bd/hisense-rtdg276narg-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "09a842da299f69d9fb2400ca34a2e7a6",
+      "brand": "Bosch",
+      "model": "KIV87NSF0M",
+      "title": "BOSCH KIV87NSF0M Series 2 270L Refrigerator",
+      "price_bdt": 269900,
+      "source_url": "https://www.startech.com.bd/bosch-kiv87nsf0m-series-2-270l-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "09e3d92416c9ab1c6d07770f5dd8cdfa",
+      "brand": "Samsung",
+      "model": "83S90D",
+      "title": "Samsung 83S90D 83\" OLED 4K AI Smart TV (Unofficial)",
+      "price_bdt": 640000,
+      "source_url": "https://www.startech.com.bd/samsung-83s90d-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "0ab9a2fe245a20fdc4fd2cf52593e7a0",
+      "brand": "Samsung",
+      "model": "85U8500F",
+      "title": "Samsung 85U8500F 85\" 4K UHD LED Smart TV (Unofficial)",
+      "price_bdt": 197000,
+      "source_url": "https://www.startech.com.bd/samsung-85u8500f-85-inch-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "0adfff29d34940af602eb6d80abd73e7",
+      "brand": "Sharp",
+      "model": "KF-AF70RT-S3",
+      "title": "Sharp KF-AF70RT-S3 7L Air Fryer",
+      "price_bdt": 14040,
+      "source_url": "https://www.startech.com.bd/sharp-kf-af70rt-s3-air-fryer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "0bdec1ce40332a7ff97d30410be6e9e8",
+      "brand": "Samsung",
+      "model": "75M70H",
+      "title": "Samsung 75M70H 75\" 4K Mini LED Vision AI Smart TV",
+      "price_bdt": 192000,
+      "source_url": "https://www.startech.com.bd/samsung-75m70h-75-inch-4k-mini-led-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "0ddfa156f982decf0dc24f5493fd25ae",
+      "brand": "Havells",
+      "model": "SUPERMIX-NV-700",
+      "title": "Havells SUPERMIX-NV-700 700W Blender",
+      "price_bdt": 6951,
+      "source_url": "https://www.startech.com.bd/havells-supermix-nv-700-700w-blender",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "10bda66991b836f02ca393c7e022abd2",
+      "brand": "Sharp",
+      "model": "SJ-EX455P-BR",
+      "title": "Sharp SJ-EX455P-BR 397 Liters Inverter Refrigerator",
+      "price_bdt": 121900,
+      "source_url": "https://www.startech.com.bd/sharp-sj-ex455p-br-397-liters-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "14c74877d88da22430025ee9b3cf2b29",
+      "brand": "Sharp",
+      "model": "SJC-178-GY",
+      "title": "Sharp SJC-178-GY 160 Liters Deep Freezer",
+      "price_bdt": 51900,
+      "source_url": "https://www.startech.com.bd/sharp-sjc-178-gy-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "152471050a16dcbc2a798f25ead424d5",
+      "brand": "Sony",
+      "model": "85XR90",
+      "title": "Sony Bravia 9 K-85XR90 85\" 4K Mini LED QLED HDR Google TV",
+      "price_bdt": 989000,
+      "source_url": "https://www.startech.com.bd/sony-bravia-9-k-85xr90-4k-qled-google-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "1551c6c4ad98c5c512a34e1f9cff7ff0",
+      "brand": "Samsung",
+      "model": "43M70H",
+      "title": "Samsung 43M70H 43\" 4K Mini LED Vision AI Smart TV",
+      "price_bdt": 70000,
+      "source_url": "https://www.startech.com.bd/samsung-43m70h-43inch-4k-mini-led-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "16d16bc8a0beabf640c020a068acb869",
+      "brand": "Haier",
+      "model": "HCF-175",
+      "title": "Haier HCF-175 146L Deep Freezer",
+      "price_bdt": 30500,
+      "source_url": "https://www.startech.com.bd/haier-hcf-175-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "191fd6be65d211d2afc6c9df389b6ce7",
+      "brand": "Samsung",
+      "model": "77S90C",
+      "title": "Samsung 77S90C 77\" OLED 4K Smart TV (Unofficial)",
+      "price_bdt": 350000,
+      "source_url": "https://www.startech.com.bd/samsung-77s90c-77-inch-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "198e12b3ed2e2b57f8c5a6e4a974621a",
+      "brand": "Panasonic",
+      "model": "MX-AE475",
+      "title": "Panasonic MX-AE475 2000W Mixer Grinder",
+      "price_bdt": 13700,
+      "source_url": "https://www.startech.com.bd/panasonic-mx-ae475-2000w-mixer-grinder",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "19b80f1f6e9dd41fdb5d79482c113acf",
+      "brand": "Haier",
+      "model": "HCF-230GE",
+      "title": "Haier HCF-230GE 200L Deep Freezer",
+      "price_bdt": 43690,
+      "source_url": "https://www.startech.com.bd/haier-hcf-230ge-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "1a1e5c9fd03bfbd20ef5e0660cc5dd41",
+      "brand": "Panasonic",
+      "model": "MX-GC3550",
+      "title": "Panasonic MX-GC3550 1.5L Mixer Grinder",
+      "price_bdt": 7690,
+      "source_url": "https://www.startech.com.bd/panasonic-mx-gc3550-mixer-grinder",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "1a2cafd54a2d36b85eec851d4b851aaa",
+      "brand": "Samsung",
+      "model": "RT31CG5424S9SS",
+      "title": "SAMSUNG RT31CG5424S9SS 301L Top Mount Refrigerator",
+      "price_bdt": 86000,
+      "source_url": "https://www.startech.com.bd/samsung-rt31cg5424s9ss-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "1cb77f6debf88032b1dcf2223fb11261",
+      "brand": "Samsung",
+      "model": "85QN950F",
+      "title": "Samsung 85QN950F 85\" 8K QLED Vision AI Smart TV",
+      "price_bdt": 950000,
+      "source_url": "https://www.startech.com.bd/samsung-85qn950f-85-inch-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "1f5defebfbd8b2dc3856618bbc5317ab",
+      "brand": "Kelvinator",
+      "model": "KHV-365FF",
+      "title": "Kelvinator KHV-365FF 365 Litre Defrost Refrigerator",
+      "price_bdt": 50600,
+      "source_url": "https://www.startech.com.bd/kelvinator-khv-365ff-365-litre-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "1f7f4d112ab9feab64d80c4800bb1545",
+      "brand": "Sony",
+      "model": "KD-75X77L",
+      "title": "Sony Bravia KD-75X77L 75 Inch 4K Ultra HD Smart LED Google TV (Unofficial)",
+      "price_bdt": 188000,
+      "source_url": "https://www.startech.com.bd/sony-bravia-kd-75x77l-75-inch-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "20c34624d62fc4c35f181f6bdcc76367",
+      "brand": "Hisense",
+      "model": "RT1G236NAB/BD3",
+      "title": "Hisense RT1G236NAB/BD3 238L Glass Door Refrigerator",
+      "price_bdt": 36900,
+      "source_url": "https://www.startech.com.bd/hisense-rt1g236nab-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "22cceb49fc71895f545da87df97422be",
+      "brand": "Whirlpool",
+      "model": "WFC105604RT",
+      "title": "Whirlpool WFC105604RT-D 10.5 KG Front Load Washing Machine",
+      "price_bdt": 65990,
+      "source_url": "https://www.startech.com.bd/whirlpool-wfc105604rt-d-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "2342b07378b9c0557e7fd978d6ab5287",
+      "brand": "LG",
+      "model": "FV1411S2B",
+      "title": "LG FV1411S2B 11KG Front Load Inverter Washing Machine",
+      "price_bdt": 121000,
+      "source_url": "https://www.startech.com.bd/lg-fv1411s2b-11kg-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "237fa898be3593cf8ad9dfe89804921b",
+      "brand": "Sharp",
+      "model": "KF-AF50",
+      "title": "Sharp KF-AF50 5L Air Fryer",
+      "price_bdt": 13000,
+      "source_url": "https://www.startech.com.bd/sharp-kf-af50-air-fryer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "24d3438b29cd8782f03f2b878a1e95b4",
+      "brand": "Hisense",
+      "model": "WT5J1013DT",
+      "title": "Hisense WT5J1013DT 10.5 kg Top Load Washing Machine",
+      "price_bdt": 36990,
+      "source_url": "https://www.startech.com.bd/hisense-wt5j1013dt-10-5-kg-top-load-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "25d7a63a0f83721584c3b9c5bc0a70ca",
+      "brand": "Samsung",
+      "model": "75QN85C",
+      "title": "Samsung 75QN85C 75\" Neo QLED UHD 4K Smart TV (Unofficial)",
+      "price_bdt": 285000,
+      "source_url": "https://www.startech.com.bd/samsung-75qn85c-75-inch-neo-qled-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "285db16e07f4f48e1ab254ee3eb27474",
+      "brand": "Kelvinator",
+      "model": "KRS-663TBX",
+      "title": "Kelvinator KRS-663TBX 663 Liter Twin Eco-Inverter Double Door Refrigerator",
+      "price_bdt": 158900,
+      "source_url": "https://www.startech.com.bd/kelvinator-krs-663tbx-663-liter-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "293d9d627c2fcaddb5d50dce3729b801",
+      "brand": "Haier",
+      "model": "HCF-175SG",
+      "title": "Haier HCF-175SG 142L Deep Freezer",
+      "price_bdt": 33500,
+      "source_url": "https://www.startech.com.bd/haier-hcf-175sg-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "2990ea72879521b5e711c323f5cfe9e5",
+      "brand": "Hisense",
+      "model": "RT1G276NAB/BD3",
+      "title": "Hisense RT1G276NAB/BD3 277L Top Mount Inverter Refrigerator",
+      "price_bdt": 41000,
+      "source_url": "https://www.startech.com.bd/hisense-rt1g276nab-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "299d13a16f7167863f57234e4178937d",
+      "brand": "Smart",
+      "model": "SER-217TS",
+      "title": "SMART SER-217TS 217 Ltr Top Mount Refrigerator",
+      "price_bdt": 41900,
+      "source_url": "https://www.startech.com.bd/smart-ser-217ts-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "2a7605d7ddfed397779d26e07ea70cfe",
+      "brand": "Hisense",
+      "model": "32A4S",
+      "title": "Hisense 32A4S 32\" Direct LED HD Smart TV",
+      "price_bdt": 26500,
+      "source_url": "https://www.startech.com.bd/hisense-32a4s-32-inch-hd-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "2b6f58f8cb75cbda88a6d8112a7deaa9",
+      "brand": "Samsung",
+      "model": "85QN90B",
+      "title": "Samsung 85QN90B 85\" Neo QLED UHD 4K Smart TV (Unofficial)",
+      "price_bdt": 486500,
+      "source_url": "https://www.startech.com.bd/samsung-85qn90b-85-inch-neo-qled-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "2d0e372292db69d6c03a7a874df05a6d",
+      "brand": "ROWA",
+      "model": "43S52",
+      "title": "ROWA 43S52 43 Inch Full HD Android Smart TV",
+      "price_bdt": 30500,
+      "source_url": "https://www.startech.com.bd/rowa-43s52-43-inch-android-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "333928356388c729f81d07a8d8b042d8",
+      "brand": "Hisense",
+      "model": "BD189BLK",
+      "title": "Hisense BD189BLK 189L Deep Freezer",
+      "price_bdt": 36500,
+      "source_url": "https://www.startech.com.bd/hisense-bd189blk-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "34e0e971f5113d62b29295073cfa7b7e",
+      "brand": "Hisense",
+      "model": "WTJA801T",
+      "title": "Hisense WTJA801T 8 kg Top Load Washing Machine",
+      "price_bdt": 31000,
+      "source_url": "https://www.startech.com.bd/hisense-wtja801t-8-kg-top-load-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3532c8a01d50408dc7726f61f58b1fad",
+      "brand": "Samsung",
+      "model": "WA80F12S5CTL",
+      "title": "Samsung WA80F12S5CTL 12KG Inverter Top Loading Washing Machine",
+      "price_bdt": 61920,
+      "source_url": "https://www.startech.com.bd/samsung-wa80f12s5ctl-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "35a387181a10633416a5fe8d92821267",
+      "brand": "LG",
+      "model": "T2310VSAB",
+      "title": "LG T2310VSAB 10KG Top Load Inverter Washing Machine",
+      "price_bdt": 61500,
+      "source_url": "https://www.startech.com.bd/lg-t2310vsab-10kg-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "366203a4b8b20714ba7c33c1d0cfbf2e",
+      "brand": "Hisense",
+      "model": "RT42W4AK",
+      "title": "Hisense RT42W4AK 346 L Refrigerator",
+      "price_bdt": 61500,
+      "source_url": "https://www.startech.com.bd/hisense-rt42w4ak-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "37a057e01af25ac0455b1d210b1629d5",
+      "brand": "Hisense",
+      "model": "RTDG236NAMB/BD3",
+      "title": "Hisense RTDG236NAMB/BD3 238L Glass Door Refrigerator",
+      "price_bdt": 36900,
+      "source_url": "https://www.startech.com.bd/hisense-rtdg236namb-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "387ce1c3fe81bf6f5fb359b621ee515b",
+      "brand": "Havells",
+      "model": "MOMENTA-NV-900",
+      "title": "Havells MOMENTA-NV-900 900W Blender",
+      "price_bdt": 7237,
+      "source_url": "https://www.startech.com.bd/havells-momenta-nv-900-900w-blender",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3981c55e9791b969a22bcbdbf118ff2c",
+      "brand": "Samsung",
+      "model": "50M70H",
+      "title": "Samsung 50M70H 50\" 4K Mini LED Vision AI Smart TV",
+      "price_bdt": 93000,
+      "source_url": "https://www.startech.com.bd/samsung-50m70h-50-inch-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3aeeb3f87b6552a6c124fb812b240e0c",
+      "brand": "Haier",
+      "model": "HCF-290SM",
+      "title": "Haier HCF-290SM 251L Deep Freezer",
+      "price_bdt": 49000,
+      "source_url": "https://www.startech.com.bd/haier-hcf-290sm-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3af972a7c009657bf3c672b70566acad",
+      "brand": "Kelvinator",
+      "model": "KCCF-168DF",
+      "title": "Kelvinator KCCF-168DF 168 Litre Deep Freezer",
+      "price_bdt": 28500,
+      "source_url": "https://www.startech.com.bd/kelvinator-kccf-168df-168-litre-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3d8c88e11646fa439126d7794f401dfe",
+      "brand": "Panasonic",
+      "model": "MX-AE465",
+      "title": "Panasonic MX-AE465 2000W 4 Jar Mixer Grinder",
+      "price_bdt": 15500,
+      "source_url": "https://www.startech.com.bd/panasonic-mx-ae465-mixer-grinder",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3e76aaae75e30589c8cdcf1097320679",
+      "brand": "Sharp",
+      "model": "ES-W95TWXT-SA",
+      "title": "Sharp ES-W95TWXT-SA 9.5 KG Full Auto J-Tech Inverter Washing Machine",
+      "price_bdt": 55900,
+      "source_url": "https://www.startech.com.bd/sharp-es-w95twxt-sa-inverter-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3eb4628fa9533b94b33ddaa1cb14f016",
+      "brand": "LG",
+      "model": "GS-Q6472NS",
+      "title": "LG GS-Q6472NS 647L Side By Side In Door Refrigerator",
+      "price_bdt": 288000,
+      "source_url": "https://www.startech.com.bd/lg-ggs-q6472ns-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3edaf45f32dcbc7fc7afeda749f262f0",
+      "brand": "Samsung",
+      "model": "55QN70H",
+      "title": "Samsung 55QN70H 55\" Neo QLED 4K Smart TV",
+      "price_bdt": 136000,
+      "source_url": "https://www.startech.com.bd/samsung-55qn70h-55-inch-neo-qled-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "3fe0c2f043c972b14b684ee5bd7e46ca",
+      "brand": "Samsung",
+      "model": "65S95F",
+      "title": "Samsung 65S95F 65\" 4K OLED Smart TV",
+      "price_bdt": 360000,
+      "source_url": "https://www.startech.com.bd/samsung-65s95f-65-inch-4k-oled-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "431b05b109f143d6e300045bb168c29a",
+      "brand": "Samsung",
+      "model": "RT47CB664422",
+      "title": "Samsung RT47CB664422 465L Top Mount Refrigerator",
+      "price_bdt": 142500,
+      "source_url": "https://www.startech.com.bd/samsung-rt47cb664422-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "4515a2901c97756208562c6c9799afae",
+      "brand": "Haier",
+      "model": "HCF-175SGM",
+      "title": "Haier HCF-175SGM 142L Deep Freezer",
+      "price_bdt": 31000,
+      "source_url": "https://www.startech.com.bd/haier-hcf-175sgm-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "46e78ef9f0b3477c1a3bb8826c0f1749",
+      "brand": "Samsung",
+      "model": "32H5000H",
+      "title": "Samsung 32H5000H 32\" HD LED Smart TV",
+      "price_bdt": 30500,
+      "source_url": "https://www.startech.com.bd/samsung-32h5000h-32-inch-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "47454de6fe058176c18a3b6470382a5d",
+      "brand": "LG",
+      "model": "GT-T5107BM",
+      "title": "LG GT-T5107BM 506 Liters Refrigerator",
+      "price_bdt": 156000,
+      "source_url": "https://www.startech.com.bd/lg-gt-t5107bm-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "47fb04162dc3dca2d210cde7af6aaffb",
+      "brand": "Samsung",
+      "model": "WW80T4040CX/RQ",
+      "title": "Samsung WW80T4040CX/RQ 8KG Inverter Front Loading Washing Machine",
+      "price_bdt": 75000,
+      "source_url": "https://www.startech.com.bd/samsung-ww80t4040cx-rq-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "48ad68682943a19cd1d492bff1101c8e",
+      "brand": "Transtec",
+      "model": "TEG-32KN1S",
+      "title": "Transtec TEG-32KN1S EVO 32\" HD Google TV",
+      "price_bdt": 23500,
+      "source_url": "https://www.startech.com.bd/transtec-teg-32kn1s-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "4f3441a3eb0a8fb1e5a252b28c54342c",
+      "brand": "Philips",
+      "model": "NA230/00",
+      "title": "Philips NA230/00 2000 Series Digital XL 6.2 Liter Air Fryer",
+      "price_bdt": 12300,
+      "source_url": "https://www.startech.com.bd/philips-na23000-digital-xl-air-fryer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "500dcad23e92a0944265aa4f65d35322",
+      "brand": "Samsung",
+      "model": "43U8000H",
+      "title": "Samsung 43U8000H 43\" Crystal 4K UHD AI Smart TV",
+      "price_bdt": 51000,
+      "source_url": "https://www.startech.com.bd/samsung-43u8000h-43-inch-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "512bf7381e7bf1c41bd7ff6555f1f752",
+      "brand": "Kelvinator",
+      "model": "KRS-537SBW",
+      "title": "Kelvinator KRS-537SBW 537 Liter Inverter Double Door Refrigerator with Water Dispenser",
+      "price_bdt": 124500,
+      "source_url": "https://www.startech.com.bd/kelvinator-krs-537sbw-537-liter-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "554f496ec5a1b8e0181140f42e7230b1",
+      "brand": "Haier",
+      "model": "HCF-230SG",
+      "title": "Haier HCF-230SG 200L Deep Freezer",
+      "price_bdt": 39000,
+      "source_url": "https://www.startech.com.bd/haier-hcf-230sg-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "566ff9700f89baa7f3672d4f690d927b",
+      "brand": "Smart",
+      "model": "SEL-32G25F",
+      "title": "Smart SEL-32G25F 32\" FHD Voice Control Android Smart Google TV",
+      "price_bdt": 23500,
+      "source_url": "https://www.startech.com.bd/smart-sel-32g25f-tv",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "5683510ac74fc898823741c06316879e",
+      "brand": "Hisense",
+      "model": "RC67WS4OWQ",
+      "title": "Hisense RC67WS4OWQ 564 L Refrigerator",
+      "price_bdt": 97000,
+      "source_url": "https://www.startech.com.bd/hisense-rc67ws4owq-564-liter-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "56936c4397080801b3be2eba64ce56b7",
+      "brand": "Bosch",
+      "model": "MJ4412A1GI",
+      "title": "BOSCH TrueMixx MJ4412A1GI 750W Juicer Mixer Grinder",
+      "price_bdt": 15900,
+      "source_url": "https://www.startech.com.bd/bosch-mj4412a1gi-750w-juicer-mixer-grinder",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "57c31dabbe0e7e2b23a50b754eb2c220",
+      "brand": "Gree",
+      "model": "GS-12XCM32",
+      "title": "Gree 1 Ton Charmo-Split Non-Inverter AC",
+      "price_bdt": 45000,
+      "source_url": "https://www.startech.com.bd/gree-1-ton-non-inverter-ac-gs-12xcm32",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "59585dd059ef86d054592da1ca2f7613",
+      "brand": "Samsung",
+      "model": "RT35CG5444S9",
+      "title": "Samsung RT35CG5444S9 348L Top Mount Refrigerator",
+      "price_bdt": 89000,
+      "source_url": "https://www.startech.com.bd/samsung-rt35cg5444s9-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "59ab8aa7b2dc54815c2798030aa5d9b8",
+      "brand": "Kelvinator",
+      "model": "KCCF-230DFV",
+      "title": "Kelvinator KCCF-230DFV 230 Litre Deep Freezer",
+      "price_bdt": 32900,
+      "source_url": "https://www.startech.com.bd/kelvinator-kccf-230dfv-230-litre-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "5a58b8399660e9931cbb2e3290ca2519",
+      "brand": "Kelvinator",
+      "model": "KRS-537SGX",
+      "title": "Kelvinator KRS-537SGX 537 Liter Inverter Double Door Refrigerator",
+      "price_bdt": 120000,
+      "source_url": "https://www.startech.com.bd/kelvinator-krs-537sgx-537-liter-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "5b633b33a4775e4598b6001d876ea8aa",
+      "brand": "Samsung",
+      "model": "RZ32M71157F",
+      "title": "Samsung RZ32M71157F 315L Upright Refrigerator",
+      "price_bdt": 114000,
+      "source_url": "https://www.startech.com.bd/samsung-rz32m71157f-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "606a38283ab80266af2bfdfcd402d421",
+      "brand": "Hisense",
+      "model": "RBDG266NAFB/BD3",
+      "title": "Hisense RBDG266NAFB/BD3 270L Glass Door Refrigerator",
+      "price_bdt": 41500,
+      "source_url": "https://www.startech.com.bd/hisense-rbdg266nafb-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "6102f42eda52c0aaeeae07229ac01a05",
+      "brand": "Kelvinator",
+      "model": "KRF-265B0G1AX",
+      "title": "Kelvinator KRF-265B0G1AX 265 Litre Glass Door Refrigerator",
+      "price_bdt": 49490,
+      "source_url": "https://www.startech.com.bd/kelvinator-krf-265b0g1ax-265-litre-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "64f840372f96e0ec2e1fe11319b8e7e3",
+      "brand": "Samsung",
+      "model": "65DU7700",
+      "title": "Samsung 65DU7700 65 Inch Crystal 4K UHD Smart TV",
+      "price_bdt": 98000,
+      "source_url": "https://www.startech.com.bd/samsung-65du7700-65-inch-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "65ce9a2a1deaf5455af0ecc5ea110602",
+      "brand": "Samsung",
+      "model": "50U8000F",
+      "title": "Samsung 50U8000F 50\" Crystal 4K UHD LED Smart TV",
+      "price_bdt": 64000,
+      "source_url": "https://www.startech.com.bd/samsung-50u8000f-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "6656db67b9521601daefa0f7b6c426be",
+      "brand": "Bosch",
+      "model": "CMG7241B1M",
+      "title": "BOSCH Series 8 CMG7241B1M Microwave Oven",
+      "price_bdt": 294900,
+      "source_url": "https://www.startech.com.bd/bosch-series-8-cmg7241b1m-microwave-oven",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "666fd56bbc5ef0ce0ac89d75d1e585b5",
+      "brand": "Daikin",
+      "model": "FTL12TV16W1D",
+      "title": "Daikin 1 Ton Non-Inverter AC",
+      "price_bdt": 73500,
+      "source_url": "https://www.startech.com.bd/daikin-1-ton-non-inverter-ac",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "68d40977908c6bf376ddc68c6a843f5a",
+      "brand": "Sony",
+      "model": "55A80L",
+      "title": "Sony Bravia XR 55A80L 55\" 4K Ultra HD OLED Android Smart TV (Unofficial)",
+      "price_bdt": 231900,
+      "source_url": "https://www.startech.com.bd/sony-bravia-xr-55a80l-55-inch-4k-android-smart-google-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "6a638002f1ad34ed08f1f85d4c9c2f66",
+      "brand": "Haier",
+      "model": "HCF-340",
+      "title": "Haier HCF-340 301L Deep Freezer",
+      "price_bdt": 50255,
+      "source_url": "https://www.startech.com.bd/haier-hcf-340-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "6b934686b51cce7e3e3aa668fe1b4f61",
+      "brand": "Hisense",
+      "model": "BD189BLU",
+      "title": "Hisense BD189BLU 189L Deep Freezer",
+      "price_bdt": 36500,
+      "source_url": "https://www.startech.com.bd/hisense-bd189blu-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "6f45c181ab18151d1ff8bb66c1e89152",
+      "brand": "TCL",
+      "model": "43P7K",
+      "title": "TCL 43P7K 43\" 4K UHD QLED Smart Google TV",
+      "price_bdt": 50000,
+      "source_url": "https://www.startech.com.bd/tcl-43p7k-qled-google-tv",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "6fff8203f20fd73fd1292fe396fd638b",
+      "brand": "Transtec",
+      "model": "TEG-43KN1S",
+      "title": "Transtec TEG-43KN1S EVO 43\" FHD Google TV",
+      "price_bdt": 34000,
+      "source_url": "https://www.startech.com.bd/transtec-teg-43kn1s-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "744b994fd32c7ac1678e7530114b958c",
+      "brand": "TCL",
+      "model": "75P8K",
+      "title": "TCL 75P8K 75\" 4K UHD QLED Smart Google TV",
+      "price_bdt": 150000,
+      "source_url": "https://www.startech.com.bd/tcl-75p8k-qled-google-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "76bcb79fa2488e9b761df4fa7f6b4cb2",
+      "brand": "Hisense",
+      "model": "RTDG276NAFB/BD3",
+      "title": "Hisense RTDG276NAFB/BD3 277L Glass Door Refrigerator",
+      "price_bdt": 39000,
+      "source_url": "https://www.startech.com.bd/hisense-rtdg276nafb-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "787d77a4022d4af37ada02e220aca2bd",
+      "brand": "Hisense",
+      "model": "RS3G558NMB/BD3",
+      "title": "Hisense RS3G558NMB/BD3 580L Side by Side Refrigerator",
+      "price_bdt": 115000,
+      "source_url": "https://www.startech.com.bd/hisense-rs3g558nmb-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "7a5e5489f31eb7b22585127ad1fdc9e4",
+      "brand": "Philips",
+      "model": "NA350/00",
+      "title": "Philips NA350/00 9 Liter Dual Basket Air Fryer",
+      "price_bdt": 24000,
+      "source_url": "https://www.startech.com.bd/philips-na350-00-air-fryer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "7c163e2e43126a73c4df32fce9d268ca",
+      "brand": "Hisense",
+      "model": "WT5J9513DT/BD3",
+      "title": "Hisense WT5J9513DT/BD3 9.5 kg Top Load Washing Machine",
+      "price_bdt": 37000,
+      "source_url": "https://www.startech.com.bd/hisense-wt5j9513dt-bd3-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "7d8b8dceb489f8ffb2cc9e1e3873ecf3",
+      "brand": "Hisense",
+      "model": "WF3S8043BW",
+      "title": "Hisense WF3S8043BW 8kg Inverter Front Load Washing Machine",
+      "price_bdt": 54000,
+      "source_url": "https://www.startech.com.bd/hisense-wf3s8043bw-front-load-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "7e880f434dd7c89070e3a8738ccc4eb7",
+      "brand": "LG",
+      "model": "T2108VSAB",
+      "title": "LG T2108VSAB 8KG Top Load Inverter Washing Machine",
+      "price_bdt": 51990,
+      "source_url": "https://www.startech.com.bd/lg-t2108vsab-8kg-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "7ecb9872f0c0bb2cf174f3a823bffa42",
+      "brand": "Hisense",
+      "model": "WTJA8012US/BD3",
+      "title": "Hisense WTJA8012US/BD3 8KG Top Load Washing Machine",
+      "price_bdt": 26990,
+      "source_url": "https://www.startech.com.bd/hisense-wtja8012us-bd3-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "80f8f20b07b8f5bd043e8149928c58d9",
+      "brand": "Bosch",
+      "model": "MG8724A1KI",
+      "title": "BOSCH TrueMixx Pro MG8724A1KI 1000W Mixer Grinder",
+      "price_bdt": 19900,
+      "source_url": "https://www.startech.com.bd/bosch-mg8724a1ki-truemixx-pro-1000w-mixer-grinder",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8154574b7f23833415e9f9ad46b8dc85",
+      "brand": "Philips",
+      "model": "HD4934/00",
+      "title": "Philips HD4934/00 1300W Induction Cooker",
+      "price_bdt": 7311,
+      "source_url": "https://www.startech.com.bd/philips-hd4934-00-induction-cooker",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "82e79094a2dab53ab7360b77ca13405f",
+      "brand": "Samsung",
+      "model": "65S95B",
+      "title": "Samsung 65S95B 65\" LaserSlim Design OLED 4K Smart TV (Unofficial)",
+      "price_bdt": 309900,
+      "source_url": "https://www.startech.com.bd/samsung-65s95b-65-inch-oled-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "83080e7eb0d28d9b99438c8ea5c7aa51",
+      "brand": "Samsung",
+      "model": "85M70H",
+      "title": "Samsung 85M70H 85\" 4K Mini LED Vision AI Smart TV",
+      "price_bdt": 222000,
+      "source_url": "https://www.startech.com.bd/samsung-85m70h-85-inch-4k-mini-led-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "86b90f380437da4b232235190ee67866",
+      "brand": "Samsung",
+      "model": "85QN85C",
+      "title": "Samsung 85QN85C 85\" Neo QLED UHD 4K Smart TV (Unofficial)",
+      "price_bdt": 475000,
+      "source_url": "https://www.startech.com.bd/samsung-85qn85c-85-inch-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "87339190eb9756f5c6da60a4af2478a8",
+      "brand": "Sharp",
+      "model": "ES-X858",
+      "title": "Sharp ES-X858 8.0 KG Full Auto Washing Machine",
+      "price_bdt": 41690,
+      "source_url": "https://www.startech.com.bd/sharp-es-x858-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "88e333d37964c5006f47ea11b2ac214e",
+      "brand": "Samsung",
+      "model": "50U8500H",
+      "title": "Samsung 50U8500H 50\" Crystal 4K UHD Smart TV",
+      "price_bdt": 65000,
+      "source_url": "https://www.startech.com.bd/samsung-50u8500h-50-inch-4k-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8adb6163d1a5a80a10135923e4c355c5",
+      "brand": "Sharp",
+      "model": "SJ-ESB631XN",
+      "title": "SHARP SJ-ESB631XN 521 Liters 2-Door Inverter Refrigerator",
+      "price_bdt": 162900,
+      "source_url": "https://www.startech.com.bd/sharp-sj-esb631xn-521-liters-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8b0329876183a090415bffbacf617dba",
+      "brand": "Panasonic",
+      "model": "MX-AV325",
+      "title": "Panasonic MX-AV325 1.5L Mixer Grinder",
+      "price_bdt": 12000,
+      "source_url": "https://www.startech.com.bd/panasonic-mx-av325-mixer-grinder",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8bc1dddaf10ef2b9c369fb5fff18cd6d",
+      "brand": "Samsung",
+      "model": "WA95CG4545BDSV",
+      "title": "Samsung WA95CG4545BDSV 9.5KG Inverter Top Loading Washing Machine",
+      "price_bdt": 46500,
+      "source_url": "https://www.startech.com.bd/samsung-wa95cg4545bdsv-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8cc0c388ccdb819003b46b2b924c0e87",
+      "brand": "Samsung",
+      "model": "RT31CG5420B1SE",
+      "title": "SAMSUNG RT31CG5420B1SE 305L Top Mount Refrigerator",
+      "price_bdt": 85000,
+      "source_url": "https://www.startech.com.bd/samsung-rt31cg5420b1se-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8d842ba58868d0f7fab17f06aaa14e74",
+      "brand": "Kelvinator",
+      "model": "KRS-537SGW",
+      "title": "Kelvinator KRS-537SGW 537 Liter Inverter Double Door Refrigerator with Water Dispenser",
+      "price_bdt": 124500,
+      "source_url": "https://www.startech.com.bd/kelvinator-krs-537sgw-537-liter-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8d94e04bfd7f0b43a8413cc99418075f",
+      "brand": "Kelvinator",
+      "model": "KRF-230T0G1AX",
+      "title": "Kelvinator KRF-230T0G1AX 230 Liter Top Mount Refrigerator",
+      "price_bdt": 37990,
+      "source_url": "https://www.startech.com.bd/kelvinator-krf-230t0g1ax-230-liter-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8e30a775be6b38137f285acb0677c8af",
+      "brand": "Sharp",
+      "model": "SJ-EFD589X-BK",
+      "title": "Sharp SJ-EFD589X-BK 473 Liters 4-Door Inverter Refrigerator",
+      "price_bdt": 178000,
+      "source_url": "https://www.startech.com.bd/sharp-sj-efd589x-bk-473-liters-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8eb55f7735ed2097ece18ae5dafb1544",
+      "brand": "Philips",
+      "model": "HD9200",
+      "title": "Philips HD9200 4.1 Liter Air Fryer",
+      "price_bdt": 9500,
+      "source_url": "https://www.startech.com.bd/philips-hd9200-air-fryer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "8ffe73ec27ecdde8aab36620875db428",
+      "brand": "Smart",
+      "model": "L32D01",
+      "title": "Realview L32D01 32\" HD LED Android Smart TV",
+      "price_bdt": 21500,
+      "source_url": "https://www.startech.com.bd/realview-l32d01-led-android-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "97bbbbb103b3e9b90546c2465d1cf609",
+      "brand": "Haier",
+      "model": "HCF-290N",
+      "title": "Haier HCF-290N 251L Deep Freezer",
+      "price_bdt": 40900,
+      "source_url": "https://www.startech.com.bd/haier-hcf-290n-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "98400e3f5f7417019c7979bca761fd84",
+      "brand": "Samsung",
+      "model": "MS23K3513AK/D2",
+      "title": "Samsung MS23K3513AK/D2 23L Solo Microwave Oven With Ceramic Enamel Cavity",
+      "price_bdt": 16000,
+      "source_url": "https://www.startech.com.bd/samsung-ms23k3513ak-d2-23l-microwave-oven",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "98a19940fcd6a2a4d1e54714ebae132b",
+      "brand": "Sony",
+      "model": "KD-43X75K",
+      "title": "Sony Bravia KD-43X75K 43 Inch 4K Ultra HD Smart Android LED TV (Unofficial)",
+      "price_bdt": 61000,
+      "source_url": "https://www.startech.com.bd/sony-bravia-kd-43x75-43-inch-4k-smart-android-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "99739452a66f1bfc3b0c5fd75f8d4352",
+      "brand": "Hisense",
+      "model": "RBDG266NARG/BD3",
+      "title": "Hisense RBDG266NARG/BD3 270L Glass Door Refrigerator",
+      "price_bdt": 41500,
+      "source_url": "https://www.startech.com.bd/hisense-rbdg266narg-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "9ac03afba8d9c65aefe1c403b63dc165",
+      "brand": "Samsung",
+      "model": "65Q70C",
+      "title": "Samsung 65Q70C 65 Inch QLED 4K UHD Smart TV (Unofficial)",
+      "price_bdt": 134000,
+      "source_url": "https://www.startech.com.bd/samsung-65q70c-65-inch-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "9b3d6b80d565340f74413adbf462835b",
+      "brand": "Panasonic",
+      "model": "SR-Y18",
+      "title": "Panasonic SR-Y18(J)SLR 1.8L Rice Cooker",
+      "price_bdt": 6000,
+      "source_url": "https://www.startech.com.bd/panasonic-sr-y18-j-slr-rice-cooker",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "9c5442a225d0dbdccba11644e6c32ae2",
+      "brand": "Haier",
+      "model": "HCF-340N",
+      "title": "Haier HCF-340N 301L Deep Freezer",
+      "price_bdt": 47500,
+      "source_url": "https://www.startech.com.bd/haier-hcf-340n-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "9cb6287b6bad20849bc9d193f70603ef",
+      "brand": "Hisense",
+      "model": "WT5J9513DS/BD3",
+      "title": "Hisense WT5J9513DS/BD3 9.5 kg Top Load Washing Machine",
+      "price_bdt": 36700,
+      "source_url": "https://www.startech.com.bd/hisense-wt5j9513ds-bd3-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "9f768f86358fd66f155ec3df821c99d1",
+      "brand": "Hisense",
+      "model": "RTDG236NAAB/BD3",
+      "title": "Hisense RTDG236NAAB/BD3 238L Glass Door Refrigerator",
+      "price_bdt": 36000,
+      "source_url": "https://www.startech.com.bd/hisense-rtdg236naab-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "9fa33c91c37877d048c943e090798f33",
+      "brand": "Beko",
+      "model": "BOREF-B3RCNS37HXB",
+      "title": "Beko BOREF-B3RCNS37HXB 375 Liter Refrigerator",
+      "price_bdt": 68500,
+      "source_url": "https://www.startech.com.bd/beko-boref-b3rcns37hxb-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "9fcef0e050db957f8c05bfaeb6ab04a8",
+      "brand": "Haier",
+      "model": "HMW-E2301GBBD",
+      "title": "Haier HMW-E2301GBBD 23L Grill Microwave Oven",
+      "price_bdt": 14900,
+      "source_url": "https://www.startech.com.bd/haier-hmw-e2301gbbd-23l-microwave-oven",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "a23cd71fd32b890b8b8aaa6514e0695b",
+      "brand": "Hisense",
+      "model": "BD240",
+      "title": "Hisense BD240 240 L Deep Freezer",
+      "price_bdt": 40500,
+      "source_url": "https://www.startech.com.bd/hisense-bd240-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "a390c2c8ed8bb4f06b51dc845623c5f4",
+      "brand": "Sharp",
+      "model": "SJ-ESB691X-DX",
+      "title": "SHARP SJ-ESB691X-DX 599 Liters 2 Door Refrigerator",
+      "price_bdt": 165000,
+      "source_url": "https://www.startech.com.bd/sharp-sj-esb691x-dx-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "a4613d551ecd2319df2ab6d82f733354",
+      "brand": "Hisense",
+      "model": "RTDG236NADP/BD3",
+      "title": "Hisense RTDG236NADP/BD3 238L Glass Door Refrigerator",
+      "price_bdt": 35900,
+      "source_url": "https://www.startech.com.bd/hisense-rtdg236nadp-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "a4ba3a26b03bb17756b7918e215c3145",
+      "brand": "LG",
+      "model": "FV1410H3BA",
+      "title": "LG FV1410H3BA 10KG Front Load Inverter Washing Machine",
+      "price_bdt": 135000,
+      "source_url": "https://www.startech.com.bd/lg-fv1410h3ba-10kg-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "a607b0570a10b8bbccda563bd2d725f3",
+      "brand": "Hisense",
+      "model": "RS67W4NV",
+      "title": "Hisense RS67W4NV 566 L Inverter Refrigerator",
+      "price_bdt": 102000,
+      "source_url": "https://www.startech.com.bd/hisense-rs67w4nv-566-liters-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "a6653ea804cd5c0683bacb903acb4142",
+      "brand": "Panasonic",
+      "model": "MX-GE3750",
+      "title": "Panasonic MX-GE3750 1.5L Mixer Grinder",
+      "price_bdt": 8100,
+      "source_url": "https://www.startech.com.bd/panasonic-mx-ge3750-mixer-grinder",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "acb93a4d4ef5ca97bfd5e4c16a377c1c",
+      "brand": "Hisense",
+      "model": "WF3S9043BT",
+      "title": "Hisense WF3S9043BT 9KG Front Load Washing Machine",
+      "price_bdt": 59500,
+      "source_url": "https://www.startech.com.bd/hisense-wf3s9043bt-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "ae132a225ffc3b63230e40405001633c",
+      "brand": "Havells",
+      "model": "MOMENTA-NV-750",
+      "title": "Havells MOMENTA-NV-750 750W Blender",
+      "price_bdt": 7237,
+      "source_url": "https://www.startech.com.bd/havells-momenta-nv-750-750w-blender",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "aed4a9f16558cf87289bf854d1aa543a",
+      "brand": "Sharp",
+      "model": "ES-F120G",
+      "title": "Sharp ES-F120G 12 KG Full Auto Inverter Washing Machine",
+      "price_bdt": 61900,
+      "source_url": "https://www.startech.com.bd/sharp-es-f120g-inverter-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "b0c760c4037eb5e1abd5acca68fc9795",
+      "brand": "Whirlpool",
+      "model": "WFC90604RT",
+      "title": "Whirlpool WFC90604RT-D 9 KG Front Load Washing Machine",
+      "price_bdt": 60500,
+      "source_url": "https://www.startech.com.bd/whirlpool-wfc90604rt-d-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "b4452c266b858f9328c8e6f5a75f1f9f",
+      "brand": "Samsung",
+      "model": "50U8500F",
+      "title": "Samsung 50U8500F 50\" 4K UHD LED Smart TV",
+      "price_bdt": 68000,
+      "source_url": "https://www.startech.com.bd/samsung-50u8500f-50-inch-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "b65cc8d1a3a52b4f8b51f965d36446eb",
+      "brand": "Haier",
+      "model": "HRF-488IFFB",
+      "title": "Haier HRF-488IFFB 488L No Frost Refrigerator",
+      "price_bdt": 95000,
+      "source_url": "https://www.startech.com.bd/haier-hrf-488iffb-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "b7914992fd926ce036695abd72ce49bb",
+      "brand": "Hisense",
+      "model": "RD36W42",
+      "title": "Hisense RD36W42 300 L Freezer",
+      "price_bdt": 81000,
+      "source_url": "https://www.startech.com.bd/hisense-rd36w42-300-liter-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "b84e9b1ddc4cd3fadaa1cce6a46f47c4",
+      "brand": "Whirlpool",
+      "model": "288BL",
+      "title": "Whirlpool Jet Crisp GT 288BL 25L Convection Microwave Oven",
+      "price_bdt": 24000,
+      "source_url": "https://www.startech.com.bd/whirlpool-jet-crisp-gt-288bl-25l-microwave-oven",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "bbc53c67471191f4ab8b77390bc17495",
+      "brand": "Sharp",
+      "model": "ES-718X",
+      "title": "Sharp ES-718X 7.0 KG Full Auto Washing Machine",
+      "price_bdt": 35900,
+      "source_url": "https://www.startech.com.bd/sharp-es-718x-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "bcbb5c786854daa115dea1142ce7b6a5",
+      "brand": "TCL",
+      "model": "65P8K",
+      "title": "TCL 65P8K 65\" 4K UHD QLED Smart Google TV",
+      "price_bdt": 110000,
+      "source_url": "https://www.startech.com.bd/tcl-65p8k-qled-google-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "bcceb5741a25ebbe6f77ca27399d1c5f",
+      "brand": "Philips",
+      "model": "HD4938/01",
+      "title": "Philips HD4938/01 Induction Cooker",
+      "price_bdt": 9500,
+      "source_url": "https://www.startech.com.bd/philips-hd4938-01-induction-cooker",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "bfbde203f884378374325cf10a8860bd",
+      "brand": "Hisense",
+      "model": "RTDG236NASR/BD3",
+      "title": "Hisense RTDG236NASR/BD3 238L Glass Door Refrigerator",
+      "price_bdt": 42000,
+      "source_url": "https://www.startech.com.bd/hisense-rtdg236nasr-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "c180eed5dc4b4651086628d760e1d910",
+      "brand": "Smart",
+      "model": "SER-216BS",
+      "title": "SMART SER-216BS 216 Ltr Bottom Mount Refrigerator",
+      "price_bdt": 36000,
+      "source_url": "https://www.startech.com.bd/smart-ser-216bs-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "c345675064dcacd46539af7d049a10ca",
+      "brand": "Hisense",
+      "model": "WF3S1043BT",
+      "title": "Hisense WF3S1043BT 10.5 kg Front Load Washing Machine",
+      "price_bdt": 60500,
+      "source_url": "https://www.startech.com.bd/hisense-wf3s1043bt-10-5-kg-front-load-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "c475a15ca55494f2086188c842e7218d",
+      "brand": "Oraimo",
+      "model": "OH-B2N",
+      "title": "Oraimo SmartBlender Sleek OH-B2N 1.5L Blender",
+      "price_bdt": 4700,
+      "source_url": "https://www.startech.com.bd/oraimo-smartblender-sleek-oh-b2n-15l-blender",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "c67b9ce34fc4f1ef9463999f152cee1f",
+      "brand": "Sony",
+      "model": "65XR80",
+      "title": "Sony Bravia 8 K-65XR80 65 Inch 4K HDR OLED Google TV",
+      "price_bdt": 439000,
+      "source_url": "https://www.startech.com.bd/sony-bravia-8-k-65xr80-65-inch-4k-hdr-oled-google-tv",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "cd1f1a6c6467d99b01746f4b473d5711",
+      "brand": "Haier",
+      "model": "HCF-290",
+      "title": "Haier HCF-290 251L Deep Freezer",
+      "price_bdt": 44500,
+      "source_url": "https://www.startech.com.bd/haier-hcf-290-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "cec75222ab213a07ab460630a4988827",
+      "brand": "Tefal",
+      "model": "EY2018",
+      "title": "Tefal EY2018 Air Fryer",
+      "price_bdt": 15500,
+      "source_url": "https://www.startech.com.bd/tefal-ey2018-air-fryer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "d09c1a7491118511bd5ff76778b7a21b",
+      "brand": "Haier",
+      "model": "HCF-230",
+      "title": "Haier HCF-230 203L Deep Freezer",
+      "price_bdt": 34500,
+      "source_url": "https://www.startech.com.bd/haier-hcf-230-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "d0ef03ec90e178e0ecb7a9f12fe71e6e",
+      "brand": "Hitachi",
+      "model": "HDF-F146VX",
+      "title": "Hitachi HDF-F146VX Freestanding Dishwasher (14 Place Settings)",
+      "price_bdt": 67000,
+      "source_url": "https://www.startech.com.bd/hitachi-hdf-f146vx-freestanding-dishwasher",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "d417c70372c0c962558f80c9fa12bf56",
+      "brand": "Hisense",
+      "model": "RC73WC4A1WR",
+      "title": "Hisense RC73WC4A1WR 664 L Refrigerator",
+      "price_bdt": 157000,
+      "source_url": "https://www.startech.com.bd/hisense-rc73wc4a1wr-664-liters-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "d5ee6ffd42d9ba3cc0071d7b7127f144",
+      "brand": "Samsung",
+      "model": "43U8000F",
+      "title": "Samsung 43U8000F 43\" Crystal 4K UHD LED Smart TV",
+      "price_bdt": 45990,
+      "source_url": "https://www.startech.com.bd/samsung-43u8000f-43-inch-smart-tv",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "d6bfafd0c1a43937b7f7d848a9d97e45",
+      "brand": "Whirlpool",
+      "model": "31CES",
+      "title": "Whirlpool Magicook Pro 31CES 29 Litre Convection Microwave Oven",
+      "price_bdt": 26990,
+      "source_url": "https://www.startech.com.bd/whirlpool-magicook-pro-31ces-29l-microwave-oven",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "d911b67a0dbf22c97eccb512350a91f9",
+      "brand": "Sharp",
+      "model": "ES-W80EW",
+      "title": "Sharp ES-W80EW-H 8 KG Full Auto Washing Machine",
+      "price_bdt": 47900,
+      "source_url": "https://www.startech.com.bd/sharp-es-w80ew-h-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "da7be1c70980496d3cf30b62e14bd027",
+      "brand": "TCL",
+      "model": "55P8K",
+      "title": "TCL 55P8K 55\" 4K UHD QLED Smart Google TV",
+      "price_bdt": 98000,
+      "source_url": "https://www.startech.com.bd/tcl-55p8k-qled-google-tv",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "daec52bc543c514adb146ba8dc9df5af",
+      "brand": "Hisense",
+      "model": "WTJA8012UT/BD3",
+      "title": "Hisense WTJA8012UT/BD3 8KG Top Load Washing Machine",
+      "price_bdt": 27490,
+      "source_url": "https://www.startech.com.bd/hisense-wtja8012ut-bd3-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "dc1c450a3cc3a7ea988bbe745bd4aa53",
+      "brand": "Haier",
+      "model": "HSU-12AntirustCool (INV)(Pro)",
+      "title": "Haier 1 Ton AntirustCool Inverter Pro AC",
+      "price_bdt": 44550,
+      "source_url": "https://www.startech.com.bd/haier-1-ton-antirustcool-inverter-pro-ac",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "e1de6276d21c7d0768035e4dd7eaff38",
+      "brand": "Smart",
+      "model": "SER-250CS",
+      "title": "SMART SER-250CS 250 Ltr Glass Door Deep Freezer",
+      "price_bdt": 37900,
+      "source_url": "https://www.startech.com.bd/smart-ser-250cs-deep-freezer",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "e26e22121c664d5c8ce240344ffe6382",
+      "brand": "Samsung",
+      "model": "WA90T5260BY",
+      "title": "Samsung WA90T5260BY 9KG Top Load Fully Automatic Washing Machine",
+      "price_bdt": 49500,
+      "source_url": "https://www.startech.com.bd/samsung-wa90t5260by-9-kg-top-load-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "e2a50fc420d66c05e350bc6dda43cf2c",
+      "brand": "Hisense",
+      "model": "RB1G266NAB/BD3",
+      "title": "Hisense RB1G266NAB/BD3 270L Bottom Mount Inverter Refrigerator",
+      "price_bdt": 43000,
+      "source_url": "https://www.startech.com.bd/hisense-rb1g266nab-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "e3bd385ee575c908af934efcb39bc51c",
+      "brand": "Panasonic",
+      "model": "MX-GS1",
+      "title": "Panasonic MX-GS1 Hand Blender",
+      "price_bdt": 6800,
+      "source_url": "https://www.startech.com.bd/panasonic-mx-gs1-hand-blender",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "e421962f545f766aef81e673beafcfac",
+      "brand": "Hisense",
+      "model": "RBDG266NAAR/BD3",
+      "title": "Hisense RBDG266NAAR/BD3 270L Glass Door Refrigerator",
+      "price_bdt": 41000,
+      "source_url": "https://www.startech.com.bd/hisense-rbdg266naar-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "e769176a3c710d03b75ab3be3005994e",
+      "brand": "Samsung",
+      "model": "WW90DG6G94LBU4",
+      "title": "Samsung WW90DG6G94LBU4 9KG Inverter Front Loading AI Washing Machine",
+      "price_bdt": 91000,
+      "source_url": "https://www.startech.com.bd/samsung-ww90dg6g94lbu4-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "e7f8d76e7e01274963bba44d8e7af5ca",
+      "brand": "Hisense",
+      "model": "RS3G558NAB/BD3",
+      "title": "Hisense RS3G558NAB/BD3 580 L Refrigerator",
+      "price_bdt": 100000,
+      "source_url": "https://www.startech.com.bd/hisense-rs3g558nab-bd3-580-liter-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "e901db042ff40309e6fb8aa2662d31ea",
+      "brand": "Kelvinator",
+      "model": "KRF-268T0G1AX",
+      "title": "Kelvinator KRF-268T0G1AX 268 Liter Top Mount Refrigerator",
+      "price_bdt": 41500,
+      "source_url": "https://www.startech.com.bd/kelvinator-krf-268t0g1ax-268-liter-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "f0204f8eccdc560cff168d6eb896f959",
+      "brand": "Sharp",
+      "model": "ES-W85TWXT-SA",
+      "title": "Sharp ES-W85TWXT-SA 8.5 KG Full Auto J-Tech Inverter Washing Machine",
+      "price_bdt": 52900,
+      "source_url": "https://www.startech.com.bd/sharp-es-w85twxt-sa-inverter-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "f227103c7566c0226130855e85ddb024",
+      "brand": "Bosch",
+      "model": "PIV975DC1E",
+      "title": "BOSCH PIV975DC1E 90 cm Induction Cooktop",
+      "price_bdt": 266900,
+      "source_url": "https://www.startech.com.bd/bosch-piv975dc1e-induction-cooktop",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "f3b305e39b905a05438314d9cc11029f",
+      "brand": "LG",
+      "model": "FB1209S6M",
+      "title": "LG FB1209S6M 9.0KG Front Load Inverter Washing Machine",
+      "price_bdt": 91000,
+      "source_url": "https://www.startech.com.bd/lg-fb1209s6m-9kg-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "f47967b1f0775fe1742d3b2f38de5831",
+      "brand": "Sharp",
+      "model": "SJ-EX315E-SL",
+      "title": "Sharp SJ-EX315E-SL 253 Liters Inverter Refrigerator",
+      "price_bdt": 75900,
+      "source_url": "https://www.startech.com.bd/sharp-sj-ex315e-sl-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "f4aef931e9157167e3809fcdf564647c",
+      "brand": "Kelvinator",
+      "model": "KHV-333FF",
+      "title": "Kelvinator KHV-333FF 333L Refrigerator",
+      "price_bdt": 45500,
+      "source_url": "https://www.startech.com.bd/kelvinator-khv-333ff-333-litre-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "f670981778a2267ff762d55b89909c35",
+      "brand": "Kelvinator",
+      "model": "KHV-279GDF",
+      "title": "Kelvinator KHV-279GDF 279L Glass Door Refrigerator",
+      "price_bdt": 39900,
+      "source_url": "https://www.startech.com.bd/kelvinator-khv-279gdf-279-litre-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "f7bac9ae52c516ddf1afaf1d0a15caf8",
+      "brand": "Samsung",
+      "model": "CE76JD",
+      "title": "Samsung CE76JD-M/D2 21L Convection Microwave Oven",
+      "price_bdt": 26000,
+      "source_url": "https://www.startech.com.bd/samsung-ce76jd-m-d2-21l-oven",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "f8bf0270a2e0f9f242aa50fd8039c741",
+      "brand": "Samsung",
+      "model": "WW80T534DAX",
+      "title": "Samsung WW80T534DAX 8KG Front Load Inverter Washing Machine",
+      "price_bdt": 58500,
+      "source_url": "https://www.startech.com.bd/samsung-ww80t534dax-8kg-front-load-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "fbf9b47b5207b53ce4bdc4da1fec62d0",
+      "brand": "Walton",
+      "model": "WWM-ATP70",
+      "title": "Walton WWM-ATP70 7 KG Top Load Fully Automatic Washing Machine",
+      "price_bdt": 21510,
+      "source_url": "https://www.startech.com.bd/walton-wwm-atp70-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "fc2e9acbe7ea78c046e59e6d1d900f9e",
+      "brand": "Philips",
+      "model": "HL7757/01",
+      "title": "Philips HL7757/01 1.5L Mixer Grinder",
+      "price_bdt": 5900,
+      "source_url": "https://www.startech.com.bd/philips-hl7757-01-mixer-grinder",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "fc98ad692cf873ea57d6cd19ec23b6e8",
+      "brand": "Hisense",
+      "model": "RTDG276NAGS/BD3",
+      "title": "Hisense RTDG276NAGS/BD3 277L Top Mount Door Refrigerator",
+      "price_bdt": 39000,
+      "source_url": "https://www.startech.com.bd/hisense-rtdg276nags-bd3-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "fd19d797aedb88f1fd84736ad27f6783",
+      "brand": "Hisense",
+      "model": "RD31DC4SHA",
+      "title": "Hisense RD31DC4SHA 259 L Inverter Refrigerator",
+      "price_bdt": 47500,
+      "source_url": "https://www.startech.com.bd/hisense-rd31dc4sha-refrigerator",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    },
+    {
+      "id": "fdd30ac81c5e58a17f7a15915634dbf5",
+      "brand": "Philips",
+      "model": "HD4944/00",
+      "title": "Philips HD4944/00 Series-1000 Induction Cooker",
+      "price_bdt": 6800,
+      "source_url": "https://www.startech.com.bd/philips-hd4944-00-induction-cooker",
+      "observed_on": "2026-11-14",
+      "method": "hand-verified retailer listing (ZIP evidence)",
+      "availability_note": "Reference only; merchant stock/availability not verified"
+    },
+    {
+      "id": "ffab595dafde9e5a26a28ded51cdd10e",
+      "brand": "Samsung",
+      "model": "WA75H4200SY",
+      "title": "Samsung WA75H4200SY 7.5KG Top Load Fully Automatic Washing Machine",
+      "price_bdt": 32500,
+      "source_url": "https://www.startech.com.bd/samsung-wa75h4200sy-7-5-kg-washing-machine",
+      "observed_on": "2026-11-14",
+      "method": "model-specific retailer price statement",
+      "availability_note": "Availability not verified"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "003657802945227a3dda5663bd78e4ec",
+      "brand": "Xiaomi",
+      "model": "Not stated",
+      "title": "Xiaomi Vacuum Cleaner Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/xiaomi-vacuum-cleaner",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "003b5b323a56823a0b69a11b51ec9d65",
+      "brand": "Hisense",
+      "model": "Not stated",
+      "title": "Hisense Refrigerator Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/hisense-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "003badf1df41ba1511a39c6f43f8f05c",
+      "brand": "Walton",
+      "model": "WFA-2D4-GERB-XX",
+      "title": "Walton Refrigerator WFA-2D4-GERB-XX",
+      "source_url": "https://waltonbd.com/refrigerator-freezer/direct-cool-refrigerator/wfa-2d4-gerb-xx",
+      "reason": "no unambiguous exact-model BDT price"
+    },
+    {
+      "id": "00f7e970abcc08e2e60eca56192b1733",
+      "brand": "Gree",
+      "model": "GS-24XCMV410 Pro",
+      "title": "Gree 2 Ton Pro Charmo-Split Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-2-ton-charmo-inverter-ac-gs-24xcmv410-pro",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "0116dc9e2e27387f58bce52473c107b0",
+      "brand": "Samsung",
+      "model": "AR18CVFYAWKWFE",
+      "title": "Samsung 1.5 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/samsung-1-5-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "04a3746527333353662091ddc8e98aa7",
+      "brand": "Kelvinator",
+      "model": "KSV-12HCTINV-SW",
+      "title": "KELVINATOR 1 Ton Heat & Cool WIFI Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-ton-heat-cool-wifi-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "057c299f36be28655b4b027fb83df585",
+      "brand": "Philips",
+      "model": "Not stated",
+      "title": "Philips Coffee Maker Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/philips-coffee-maker",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "064adc936279658383959ee1d8248f9e",
+      "brand": "Oraimo",
+      "model": "OAO-561A",
+      "title": "Oraimo BakeAir Pro 8-in-1 1850W 20L Air Oven (OAO-561A)",
+      "source_url": "https://www.startech.com.bd/oraimo-bakeair-pro-8-in-1-20l-air-oven",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "0680219b93f8f4e5f5382b1f2aa62413",
+      "brand": "Beko",
+      "model": "BOREF-RDNE295DWBE-EX",
+      "title": "Beko BOREF-RDNE295DWBE-EX 275 Liter Refrigerator",
+      "source_url": "https://www.startech.com.bd/beko-boref-rdne295dwbe-ex-refrigerator",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "06a9b19f12a711535765f59dae74c447",
+      "brand": "Beko",
+      "model": "BOWM-WCV9736XB0M",
+      "title": "Beko 9 KG Front Load Washing Machine (BOWM-WCV9736XB0M)",
+      "source_url": "https://www.startech.com.bd/beko-bowm-wcv9736xb0m-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "06c78d64458cb5546efe6b206177b1ff",
+      "brand": "Whirlpool",
+      "model": "Not stated",
+      "title": "Whirlpool Oven Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/whirlpool-oven",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "07218c39d6c10b39c05d4b5dbd46c41c",
+      "brand": "Gree",
+      "model": "GS-18XLMV32",
+      "title": "Gree 1.5 Ton Lomo Split Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-5-ton-inverter-ac-gs-18xlmv32",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "09b5a726a3425340cdcc602b767bd540",
+      "brand": "Bosch",
+      "model": "Not stated",
+      "title": "BOSCH Blender Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/bosch-blender",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "0d26aab04f7552ed52c41ec3f58ac71d",
+      "brand": "Kelvinator",
+      "model": "KSV-24NVBD",
+      "title": "KELVINATOR 2 Ton Non Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-2-ton-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "0dc05d7a196ef4ba068bd106039c0a5d",
+      "brand": "Beko",
+      "model": "Not stated",
+      "title": "beko Oven Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/beko-oven",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "0de067cc3df501d471bbe68a0fb9081c",
+      "brand": "Walton",
+      "model": "WSI-DIAMOND-12J FROST CLEAN",
+      "title": "Walton 1 Ton Frost Clean Inverter AC",
+      "source_url": "https://www.startech.com.bd/walton-1-ton-inverter-ac-frost-clean",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "106729eb41a10f294aa2f02196992d6b",
+      "brand": "Sharp",
+      "model": "Not stated",
+      "title": "Sharp Air Fryer Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/sharp-air-fryer",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "10be07930ea62abfc9af07fd2bd6486c",
+      "brand": "Philips",
+      "model": "HD9270/91",
+      "title": "Philips 3000 Series 6.2L Air Fryer (HD9270/91)",
+      "source_url": "https://www.startech.com.bd/philips-3000-series-xl-air-fryer",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "12139b4a7ee7c4a223d803ff1c779e51",
+      "brand": "Sharp",
+      "model": "Not stated",
+      "title": "Sharp Air Purifier Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/sharp-air-purifier",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "123dade0b79e4222d857c956072ecc2e",
+      "brand": "Haier",
+      "model": "Not stated",
+      "title": "Haier Oven Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/haier-oven",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "1244a6793a5308c16c272aff5cc4db37",
+      "brand": "Havells",
+      "model": "Not stated",
+      "title": "Havells Geyser Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/havells-geyser-and-water-heater",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "12bff235d95005bcbb0e5839bc57f724",
+      "brand": "Beko",
+      "model": "BOREF-B5RCNS34HUG",
+      "title": "Beko BOREF-B5RCNS34HUG 340 Liter Refrigerator",
+      "source_url": "https://www.startech.com.bd/beko-boref-b5rcns34hug-refrigerator",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "14af2aada30bf4f7f807a7333bc63d47",
+      "brand": "Kelvinator",
+      "model": "KSV-12NVBD",
+      "title": "KELVINATOR 1 Ton Non Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-ton-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "151cf4cc1c6cbc252fa5bc89bda3f54c",
+      "brand": "Hisense",
+      "model": "Not stated",
+      "title": "Hisense Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/hisense-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "1655c837e55451ef95dab151a575b3eb",
+      "brand": "Haier",
+      "model": "Not stated",
+      "title": "Haier Geyser Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/haier-geyser-and-water-heater",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "175a1aa877ddc8ed32cb5b2eaca1f949",
+      "brand": "Hitachi",
+      "model": "09M00",
+      "title": "Hitachi 9KG Top Load Washing Machine (LTL 09M00 GG)",
+      "source_url": "https://www.startech.com.bd/hitachi-ltl-09m00-gg-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "199fbeaf4fa7a97093a82eb577a56102",
+      "brand": "Daikin",
+      "model": "JTKJ18TV16UD",
+      "title": "Daikin 1.5 Ton Premium Inverter AC",
+      "source_url": "https://www.startech.com.bd/daikin-1-5-ton-premium-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "1b397b8093646e82b5f41e8af9278a15",
+      "brand": "Haier",
+      "model": "Not stated",
+      "title": "Haier AC Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/haier-air-conditioner",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "1df5fdc3c798af90dca1e116f3e14d2a",
+      "brand": "Kelvinator",
+      "model": "KSV-24TPINV-SW",
+      "title": "KELVINATOR 2 Ton WIFI Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-2-ton-wifi-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "1e75819dacab98e434f6518af7c165d4",
+      "brand": "Sharp",
+      "model": "Not stated",
+      "title": "Sharp Fridge Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/sharp-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "1f7ec5914a54ac19a2b06e3895441a4c",
+      "brand": "Kelvinator",
+      "model": "Not stated",
+      "title": "Kelvinator Refrigerator Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/kelvinator-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "1fc7eeff4a3b051ad96d9472c332ddea",
+      "brand": "Oraimo",
+      "model": "OEK-261A",
+      "title": "Oraimo FastBrew 1.7L Electric Kettle (OEK-261A)",
+      "source_url": "https://www.startech.com.bd/oraimo-fastbrew-electric-kettle",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "1fd5174e801704e77b95b1e817616752",
+      "brand": "Samsung",
+      "model": "Not stated",
+      "title": "Samsung Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/samsung-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "21ef46bb18bb7d5d2d8af0a26610a595",
+      "brand": "Haier",
+      "model": "Not stated",
+      "title": "Haier TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/haier-television",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "234ab27d8c9ae9f4ccda134c017bd0ec",
+      "brand": "Gree",
+      "model": "GS-60XDWV32",
+      "title": "Gree 5 Ton Inverter Ceiling AC",
+      "source_url": "https://www.startech.com.bd/gree-5-ton-ceiling-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "23946dd427527727e9d70ced32c28fd9",
+      "brand": "Samsung",
+      "model": "WW90DG5G34ABLE",
+      "title": "Samsung 9 KG Front Loading Inverter AI Washing Machine (WW90DG5G34ABLE)",
+      "source_url": "https://www.startech.com.bd/samsung-ww90dg5g34able-9-kg-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "2455e492ad264ea5bf0c032195e89ab8",
+      "brand": "Walton",
+      "model": "Not stated",
+      "title": "Walton Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/walton-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "2464c5b672bacf4a2b774c87ca9b3207",
+      "brand": "General",
+      "model": "ASGA30AFC",
+      "title": "General 2.5 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/general-2-5-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "28be7060393c123f09850e6461079875",
+      "brand": "Haier",
+      "model": "HSU-18AquaCool",
+      "title": "Haier 1.5 Ton AquaCool Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/haier-1-5-ton-non-inverter-ac-hsu-18aquacool",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "291a323b3b544b3996008c304b29d53c",
+      "brand": "Xiaomi",
+      "model": "Not stated",
+      "title": "XIAOMI TV Price in Bangladesh | Latest Mi TV in 2026",
+      "source_url": "https://www.startech.com.bd/xiaomi-television",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "29b381cbc465d0aabf41948696dc839a",
+      "brand": "Gree",
+      "model": "GS-18XSMA1",
+      "title": "Gree 1.5 Ton Shimo-Split Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-5-ton-non-inverter-ac-gs-18xsma1",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "2bc029cee35ee34aa3145632a299b32f",
+      "brand": "Gree",
+      "model": "GS-24XCOA5",
+      "title": "Gree 2 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-2-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "2c0adbc439a7aa8478b5b586b7363b22",
+      "brand": "Hisense",
+      "model": "AS-12TW4RYETD00BU",
+      "title": "Hisense 1 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-1-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "2c27d617bfbda12e02e82025b33c5d2f",
+      "brand": "Daikin",
+      "model": "FTKL18TV16WD",
+      "title": "Daikin 1.5 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/daikin-1-5-ton-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "2ca7a5149a32797958ec7c02617eb903",
+      "brand": "Oraimo",
+      "model": "Not stated",
+      "title": "Oraimo Oven Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/oraimo-oven",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "2cf66827b197b8f2152c9a169386c039",
+      "brand": "Whirlpool",
+      "model": "Not stated",
+      "title": "Whirlpool Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/whirlpool-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "2d3cd5d326a192bc080d78c248b51e4e",
+      "brand": "LG",
+      "model": "Not stated",
+      "title": "LG Refrigerator Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/lg-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "310773795426014b0a50fa5d0cd37ceb",
+      "brand": "Midea",
+      "model": "MSA-12CRN",
+      "title": "Midea 1 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/midea-1-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "31af9204de1403d7294d85aba15aa35a",
+      "brand": "Hisense",
+      "model": "AS-24CW4RBTKF00AU",
+      "title": "Hisense 2 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-2-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "329d658fcc801868daa740aae687940a",
+      "brand": "Xiaomi",
+      "model": "Not stated",
+      "title": "Xiaomi Air Purifier Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/xiaomi-air-purifier",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "32acc6de97cfb1f898bea5d97995c861",
+      "brand": "Daikin",
+      "model": "JTKJ21TV16UD",
+      "title": "Daikin 1.8 Ton Premium Inverter AC",
+      "source_url": "https://www.startech.com.bd/daikin-1-8-ton-premium-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "3573c6f1b9dd937510764f56be80a785",
+      "brand": "Kelvinator",
+      "model": "KSV-18HCTINV-SW",
+      "title": "KELVINATOR 1.5 Ton Heat & Cool WIFI Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-5-ton-heat-cool-wifi-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "39f3f4345378120cb2baee2176b44cb0",
+      "brand": "Daikin",
+      "model": "FTL18TV16T2D",
+      "title": "Daikin 1.5 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/daikin-1-5-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "3a7437f80111030e9aec468ebc046b86",
+      "brand": "Haier",
+      "model": "HSU-24EnergyCool",
+      "title": "Haier 2 Ton EnergyCool Inverter AC",
+      "source_url": "https://www.startech.com.bd/haier-2-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "3b24688385df2a159586811ddc63f91a",
+      "brand": "Walton",
+      "model": "WSI-INVERNA SUPERSAVER-12J PLASMA",
+      "title": "Walton 1 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/walton-1-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "3dc1fcac2357d37ff8e764255488a233",
+      "brand": "Hisense",
+      "model": "AUC-36TRERKKA2",
+      "title": "Hisense 3 Ton Cassette Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-3-ton-cassette-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "3f7dd8100c9edeee0dda396cd4b690c2",
+      "brand": "Daikin",
+      "model": "FTL24TV16T1D",
+      "title": "Daikin 2 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/daikin-2-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "424eed2a7f79a72145db04cf7072cb3f",
+      "brand": "Samsung",
+      "model": "AR12CVFYAWKUFE",
+      "title": "Samsung 1 Ton Digital Inverter AC",
+      "source_url": "https://www.startech.com.bd/samsung-1-ton-inverter-ac-ar12cvfyawkufe",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "43e406ffae41fafad76b450ce7c7dffa",
+      "brand": "Delonghi",
+      "model": "Not stated",
+      "title": "DeLonghi Air Purifier Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/delonghi-air-purifier",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "44123fc31edacfe754244bd39396839b",
+      "brand": "Haier",
+      "model": "Not stated",
+      "title": "Haier Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/haier-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "445506d797aa9b75cf86b9aa05b8ef44",
+      "brand": "General",
+      "model": "ASH12USCCW",
+      "title": "General 1 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/general-1-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "45d9d13fe317a803f43c49cc1e86d95c",
+      "brand": "Samsung",
+      "model": "Not stated",
+      "title": "Samsung Fridge Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/samsung-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "49c74730e17e84ddef4c73265cc8cca6",
+      "brand": "Hisense",
+      "model": "AS-12CW4RGRKF01BU",
+      "title": "Hisense 1 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-1-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "4adebd269425ff066dcbd423ff123f3b",
+      "brand": "Sharp",
+      "model": "Not stated",
+      "title": "Sharp Vacuum Cleaner Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/sharp-vacuum-cleaner",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "4d557484045696e7d35e09deae10cab1",
+      "brand": "Bosch",
+      "model": "Not stated",
+      "title": "BOSCH Refrigerator Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/bosch-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "523294aa3854c45c267f2e2a41ceb7f2",
+      "brand": "Haier",
+      "model": "HSU-19EnergyCool",
+      "title": "Haier 1.6 Ton EnergyCool Inverter AC",
+      "source_url": "https://www.startech.com.bd/haier-1-6-ton-energycool-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "530359a232f373892d81e2ab45050173",
+      "brand": "Walton",
+      "model": "WFE-3X9-GDEN-XX",
+      "title": "Walton Refrigerator WFE-3X9-GDEN-XX",
+      "source_url": "https://waltonbd.com/refrigerator-freezer/direct-cool-refrigerator/wfe-3x9-gden-xx",
+      "reason": "no unambiguous exact-model BDT price"
+    },
+    {
+      "id": "547f760e195e0d6e7b2de99cb648e996",
+      "brand": "Delonghi",
+      "model": "Not stated",
+      "title": "DeLonghi Coffee Maker Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/delonghi-coffee-maker",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "55fb652d60b662cd5aa83a95126d60b6",
+      "brand": "Walton",
+      "model": "WSI-DIAMOND-18M FROST CLEAN",
+      "title": "Walton 1.5 Ton Frost Clean Inverter AC",
+      "source_url": "https://www.startech.com.bd/walton-1-5-ton-inverter-ac-frost-clean",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "594e5308ffdbbe35f3477d6390863ab8",
+      "brand": "LG",
+      "model": "Not stated",
+      "title": "LG TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/lg-tv",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "5ac2f14f8c9df1494bc97c2cc4283963",
+      "brand": "Smart",
+      "model": "Not stated",
+      "title": "SMART Refrigerator Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/smart-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "5c300ae1e30eb436c736bc3f0f99c65e",
+      "brand": "Haier",
+      "model": "HSU-18TurboCool",
+      "title": "Haier 1.5 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/haier-1-5-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "5da880cc94765c3ffb53a1c7d6b99429",
+      "brand": "Panasonic",
+      "model": "KU18ZKY",
+      "title": "Panasonic 1.5 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/panasonic-1-5-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "5f17956e289bb3a92d7469b474732767",
+      "brand": "Hitachi",
+      "model": "Not stated",
+      "title": "Hitachi Air Purifier Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/hitachi-air-purifier",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "604fb7a32fe381a4900c318c9b1b3a88",
+      "brand": "TCL",
+      "model": "Not stated",
+      "title": "TCL Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/tcl-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "605c4f0b870f95d9078c77de317fdca1",
+      "brand": "Panasonic",
+      "model": "Not stated",
+      "title": "Panasonic Vacuum Cleaner Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/panasonic-vacuum-cleaner",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "6082abc6dc42bcdb3531440d15995b5b",
+      "brand": "General",
+      "model": "ASGA24SEFT",
+      "title": "General 2 Ton Constant Speed Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/general-2-ton-non-inverter-ac-asga24seft",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "608f7985f3a1ccb2e5b46e062bd2feb1",
+      "brand": "Walton",
+      "model": "WNI-6A9-GVHE-DI",
+      "title": "Walton Refrigerator WNI-6A9-GVHE-DI",
+      "source_url": "https://waltonbd.com/refrigerator-freezer/no-frost-refrigerator/wni-6a9-gvhe-di",
+      "reason": "no unambiguous exact-model BDT price"
+    },
+    {
+      "id": "624a0e28563dfbbb8ba8abb8e9496270",
+      "brand": "Philips",
+      "model": "HD9280/91",
+      "title": "Philips 5000 Series 6.2L Air Fryer (HD9280/91)",
+      "source_url": "https://www.startech.com.bd/philips-5000-series-xl-airfryer",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "62692c3964834ccaf7113f5c40ac7ee2",
+      "brand": "Gree",
+      "model": "GSH-12XFA410",
+      "title": "Gree 1 Ton Hot & Cool Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-ton-hot-and-cool-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "6369055b1cf8147065ec3ca447bdb22e",
+      "brand": "Haier",
+      "model": "HSU-12CleanCool",
+      "title": "Haier 1 Ton CleanCool Inverter AC",
+      "source_url": "https://www.startech.com.bd/haier-1-ton-inverter-ac-hsu-12cleancool",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "636e19163b9a47b58660aa25f3e9bb81",
+      "brand": "Haier",
+      "model": "HSU-12UVCool",
+      "title": "Haier 1 Ton UVCool WiFi Inverter AC",
+      "source_url": "https://www.startech.com.bd/haier-1-ton-inverter-ac-hsu-12uvcool",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "6476bbafa11cc36b0f9ddd280ddcfbda",
+      "brand": "Beko",
+      "model": "Not stated",
+      "title": "beko TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/beko-television",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "648b0bb879209bdae130165529240da5",
+      "brand": "Samsung",
+      "model": "Not stated",
+      "title": "Samsung TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/samsung-television",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "69ec29b7157aee425a6048b0a95ec206",
+      "brand": "Hisense",
+      "model": "AS-18TW4RGSKB02DU",
+      "title": "Hisense 1.5 Ton Smart Compact Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-1-5-ton-inverter-ac-as18tw4rgskb02du",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "6c4d3a08ee8df41d13a9114904a91c5e",
+      "brand": "Hitachi",
+      "model": "Not stated",
+      "title": "Hitachi Vacuum Cleaner Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/hitachi-vacuum-cleaner",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "6d6602b5cbfa16b59ba69c73a26e7bb6",
+      "brand": "Haier",
+      "model": "HSU-24CleanCool",
+      "title": "Haier 2 Ton CleanCool Inverter AC",
+      "source_url": "https://www.startech.com.bd/haier-2-ton-inverter-ac-hsu-24cleancool",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "6fc6bcdcf78865a11264037f6ccc0cfd",
+      "brand": "Midea",
+      "model": "Not stated",
+      "title": "Midea Refrigerator Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/midea-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "70097e0d93475b40d30b1b2b7b602fd3",
+      "brand": "Philips",
+      "model": "Not stated",
+      "title": "Philips Air Fryer Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/philips-air-fryer",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "73947693752bcb9ca77d17d465b1bc92",
+      "brand": "Hisense",
+      "model": "AUC-60TR6RNKA",
+      "title": "Hisense 5 Ton Cassette Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-5-ton-cassette-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "74c5d56a4f28fe14471831942a4135b4",
+      "brand": "Gree",
+      "model": "GSH-24XFA410",
+      "title": "Gree 2 Ton Hot & Cool Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-2-ton-hot-and-cool-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "7c50689b2a9f6f9c97db79c1fdfc54e6",
+      "brand": "Hisense",
+      "model": "AUC-24TRERJJA2",
+      "title": "Hisense 2 Ton Cassette Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-2-ton-cassette-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "7df40d4959152b4c64daff40b11f826b",
+      "brand": "Gree",
+      "model": "Not stated",
+      "title": "Gree Air Purifier Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/gree-air-purifier",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "7e4408202b430870844861883252fedd",
+      "brand": "Walton",
+      "model": "WSI-INVERNA SUPERSAVER-24H PLASMA",
+      "title": "Walton 2 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/walton-2-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "7f4ad5d8eb21600ef86f1b6cb3ec7160",
+      "brand": "Kelvinator",
+      "model": "KSV-18NVBD",
+      "title": "KELVINATOR 1.5 Ton Non Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-5-ton-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "81253e67cff0735ade26ced928aca9bf",
+      "brand": "Smart",
+      "model": "Not stated",
+      "title": "Smart Blender Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/smart-blender",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "8153be1f2c00ae9b1b97ef3afeeddbb4",
+      "brand": "Hisense",
+      "model": "AS-18TZ4RMATD01AU",
+      "title": "Hisense 1.5 Ton WiFi Full DC Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-1-5-ton-wifi-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "81a8a6bca86bf3cd92f665ea055a7c88",
+      "brand": "Oraimo",
+      "model": "Not stated",
+      "title": "Oraimo Air Fryer Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/oraimo-air-fryer",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "82eea73edc7c2a66ca16d501feea3e45",
+      "brand": "Bosch",
+      "model": "Not stated",
+      "title": "BOSCH Oven Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/bosch-oven",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "86a359eca817d668ada1c8c5397b0b22",
+      "brand": "Sony",
+      "model": "XR-65X90L",
+      "title": "Sony Bravia XR-65X90L 65-inch 4K Ultra HD Smart TV (Unofficial)",
+      "source_url": "https://www.startech.com.bd/sony-bravia-xr-65x90l-65-inch-smart-tv",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "87a1f78ca1a557f551fda0d3d76628d1",
+      "brand": "Samsung",
+      "model": "WW90TA047AX",
+      "title": "Samsung WW90TA047AX 9KG Inverter Front Loading Washing Machine",
+      "source_url": "https://www.startech.com.bd/samsung-ww90ta047ax-9kg-front-loading-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "8aeb0d63208c0c604695704fa763cce5",
+      "brand": "Smart",
+      "model": "Not stated",
+      "title": "SMART Oven Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/smart-oven",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "8f55f06c8e83f64958f63dee797d65b0",
+      "brand": "Gree",
+      "model": "GSH-18XFV32",
+      "title": "Gree 1.5 Ton Hot & Cool Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-5-ton-hot-and-cool-ac-gsh-18xfv32",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "900555e170d17044af3e2ae0c297c686",
+      "brand": "Xiaomi",
+      "model": "Not stated",
+      "title": "Xiaomi Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/xiaomi-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "90e2b6708a6af2efebda26ac3279c3df",
+      "brand": "Ariston",
+      "model": "Not stated",
+      "title": "Ariston Geyser Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/ariston-geyser-and-water-heater",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "92db540394722747e8217a8ede0739dc",
+      "brand": "LG",
+      "model": "Not stated",
+      "title": "LG Oven Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/lg-oven",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "946992fc92344843575ff9d2a69c89a8",
+      "brand": "Tefal",
+      "model": "Not stated",
+      "title": "Tefal Blender Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/tefal-blender",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "94a5842335a588b0b1477b13047f5750",
+      "brand": "Haier",
+      "model": "HSU-48CeilingType (INV)",
+      "title": "Haier 4 Ton Inverter Ceiling AC",
+      "source_url": "https://www.startech.com.bd/haier-4-ton-inverter-ceiling-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "95bcb27d0e204a86e157e4670e276330",
+      "brand": "Samsung",
+      "model": "WA95CG4545BVTC",
+      "title": "Samsung 9.5 KG Top Loading Inverter Washing Machine (WA95CG4545BVTC)",
+      "source_url": "https://www.startech.com.bd/samsung-wa95cg4545bvtc-9-5-kg-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "964b2728037294b28f658f6660debfd3",
+      "brand": "Daikin",
+      "model": "FTKL12TV16WD",
+      "title": "Daikin 1 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/daikin-1-ton-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "9b9026d60c0e08d16cf572fa3919ea1a",
+      "brand": "Gree",
+      "model": "GS-12XLM32",
+      "title": "Gree 1 Ton Lomo Split Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-ton-non-inverter-ac-gs-12xlm32",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "9b93b6dd87fafd7492637ddf737947db",
+      "brand": "Kelvinator",
+      "model": "KSV-24NVBD-FC",
+      "title": "KELVINATOR 2 Ton Split Non Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-2-ton-split-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "9bad49656e251e4d16d2d272e74597a5",
+      "brand": "Beko",
+      "model": "Not stated",
+      "title": "beko Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/beko-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "9cd224bb60ddc4f2093fc85534fd3762",
+      "brand": "Gree",
+      "model": "GS-12XCOA5",
+      "title": "Gree 1 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "9f0afe1a8cdd793e317c2d06bf6520ce",
+      "brand": "Smart",
+      "model": "SER-150CS",
+      "title": "SMART SER-150CS 150 Ltr Glass Door Deep Freezer",
+      "source_url": "https://www.startech.com.bd/smart-ser-150cs-deep-freezer",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "a017931cef3b2edf4a0280910a33d91e",
+      "brand": "Pigeon",
+      "model": "Not stated",
+      "title": "Pigeon Air Fryer Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/pigeon-air-fryer",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "a034ecde7ef47b9b578a0359a658be3d",
+      "brand": "LG",
+      "model": "Not stated",
+      "title": "LG Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/lg-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "a0874ba7c28eb1dda6acb80476ecc380",
+      "brand": "Kelvinator",
+      "model": "KSV-18RINV",
+      "title": "KELVINATOR 1.5 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-5-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "a18870465131662ec9323ec2a66601ac",
+      "brand": "ROWA",
+      "model": "Not stated",
+      "title": "ROWA TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/rowa-television",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "a2d5fd3a35f182be0f95e9864cf4c7c4",
+      "brand": "Hitachi",
+      "model": "Not stated",
+      "title": "Hitachi Fridge Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/hitachi-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "a49ee3ae54573371bac129aa7c2db16d",
+      "brand": "Hitachi",
+      "model": "Not stated",
+      "title": "Hitachi Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/hitachi-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "a5452db6b5dd03b82471ed42152380a6",
+      "brand": "Honor",
+      "model": "Not stated",
+      "title": "HONOR Air Fryer Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/honor-air-fryer",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "a5e6461a8ba8f9888ffd8f2ac6b3af42",
+      "brand": "Delonghi",
+      "model": "Not stated",
+      "title": "DeLonghi Air Fryer Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/delonghi-air-fryer",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "a60b891bb1d821e9c505cd0241a6165e",
+      "brand": "Walton",
+      "model": "WSI-OCEANUS 150-15J",
+      "title": "Walton 1.25 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/walton-1-25-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "a6146bb3ffa862508034ba506b4b3d98",
+      "brand": "Sharp",
+      "model": "AH-A24ZEVE",
+      "title": "Sharp 2 Ton AC",
+      "source_url": "https://www.startech.com.bd/sharp-2-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "a686b8009dd16846816bfc1970f1c8a0",
+      "brand": "Kenwood",
+      "model": "Not stated",
+      "title": "KENWOOD Blender Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/kenwood-blender",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "a837d9bf833064485b750fbae19907ea",
+      "brand": "General",
+      "model": "ASGG-24CPTA-V",
+      "title": "General 2 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/general-2-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "aae5bb85495fbd91f104254e2fc34929",
+      "brand": "Midea",
+      "model": "Not stated",
+      "title": "Midea Geyser Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/midea-geyser-and-water-heater",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "aaea7852ae20bdf2d06b5aecb298effa",
+      "brand": "General",
+      "model": "ASGA18SEFT",
+      "title": "General 1.5 Ton Constant Speed Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/general-1-5-ton-non-inverter-ac-asga18seft",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "af2bc81c4a0260abd4d7523e2e6f3491",
+      "brand": "Beko",
+      "model": "BOWM-WTL80IH12PB",
+      "title": "Beko 8 KG Top Load Washing Machine (BOWM-WTL80IH12PB)",
+      "source_url": "https://www.startech.com.bd/beko-bowm-wtl80ih12pb-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "b231afd2627a2776beca0e6248515609",
+      "brand": "Walton",
+      "model": "WNM-2F1-GEDE-DD",
+      "title": "Walton Refrigerator WNM-2F1-GEDE-DD",
+      "source_url": "https://waltonbd.com/refrigerator-freezer/no-frost-refrigerator/wnm-2f1-gede-dd-inverter",
+      "reason": "no unambiguous exact-model BDT price"
+    },
+    {
+      "id": "b27914817a2dd48294a18da793e0ef19",
+      "brand": "Kelvinator",
+      "model": "KSV-24BDINV GOLDEN",
+      "title": "KELVINATOR 2 Ton Inverter AC Golden",
+      "source_url": "https://www.startech.com.bd/kelvinator-2-ton-inverter-ac-golden",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "b2ca7ed5e8f0dc05628003140f39787e",
+      "brand": "Philips",
+      "model": "Not stated",
+      "title": "Philips Air Purifier Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/philips-air-purifier",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "b43b9c19c55ea52af3a7f7538208ae53",
+      "brand": "Walton",
+      "model": "WSI-DIAMOND-24M FROST CLEAN",
+      "title": "Walton 2 Ton Frost Clean Inverter AC",
+      "source_url": "https://www.startech.com.bd/walton-2-ton-inverter-ac-frost-clean",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "b58b2fbe7b83b149a264c1dbf18a6f43",
+      "brand": "Gree",
+      "model": "GS-18XCOA1V",
+      "title": "Gree 1.5 Ton Cosmo-Split Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-5-ton-inverter-ac-gs-18xcoa1v",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "b6ae3ae7e02f316c97f788c4c525c5be",
+      "brand": "LG",
+      "model": "FB1208S850",
+      "title": "LG 8 kg Front Load Washing Machine (FB1208S850)",
+      "source_url": "https://www.startech.com.bd/lg-8-kg-front-load-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "b6d2cbb4e273076a80e1b1f81e029baa",
+      "brand": "Samsung",
+      "model": "Not stated",
+      "title": "Samsung Oven Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/samsung-oven",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "b70f1d68a7eb621b089c6508481adab1",
+      "brand": "Midea",
+      "model": "MSG-18CRN",
+      "title": "Midea 1.5 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/midea-1-5-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "b86626181f352e82b568293926723ad3",
+      "brand": "Whirlpool",
+      "model": "Not stated",
+      "title": "Whirlpool Refrigerator Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/whirlpool-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "b90c0e7e774527b6d9025204ca56acac",
+      "brand": "Haier",
+      "model": "HSU-36CeilingType (INV)",
+      "title": "Haier 3 Ton Inverter Ceiling AC",
+      "source_url": "https://www.startech.com.bd/haier-3-ton-inverter-ceiling-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "b912e18de92899619d5db2002f96485b",
+      "brand": "Philips",
+      "model": "Not stated",
+      "title": "Philips Blender Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/philips-blender",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "b990e704e63d906dfe24d320a40d59ef",
+      "brand": "Oraimo",
+      "model": "Not stated",
+      "title": "Oraimo Blender Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/oraimo-blender",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "bbb10b63e23ce96461f4f1dbdfd5fd19",
+      "brand": "Kelvinator",
+      "model": "KSV-24RINV",
+      "title": "KELVINATOR 2 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-2-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "bc905d14492296e92f344b4f62a5f3d5",
+      "brand": "Beko",
+      "model": "Not stated",
+      "title": "beko Refrigerator Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/beko-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "c0863e9f128ae0f4bc2432c5f320c5c9",
+      "brand": "Haier",
+      "model": "HSU-13CleanCool:(INV)(Pro)(X6)",
+      "title": "Haier 1.1 Ton CleanCool Pro Inverter AC",
+      "source_url": "https://www.startech.com.bd/haier-1-1-ton-cleancool-pro-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "c11ca47fa4721a525329ad216320cab2",
+      "brand": "Vision",
+      "model": "Not stated",
+      "title": "Vision Air Cooler Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/vision-air-cooler",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "c5d5dff589a89a8e128948e93a91fba4",
+      "brand": "Smart",
+      "model": "Not stated",
+      "title": "SMART Brand TV Price in Bangladesh | Star Tech",
+      "source_url": "https://www.startech.com.bd/smart-brand-tv",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "c7d5bba4b03fb45fe953a8da994d0b6a",
+      "brand": "Kelvinator",
+      "model": "KSV-18BDINV Golden",
+      "title": "KELVINATOR 1.5 Ton Inverter AC Golden",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-5-ton-inverter-ac-golden",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "c8afcb0c23270905cf057a93e78da7b4",
+      "brand": "General",
+      "model": "ASGG30CETA-B",
+      "title": "General 2.5 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/general-2-5-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "cb7086e2e81fb7d48ba4e0d25d4b40c2",
+      "brand": "Hisense",
+      "model": "Not stated",
+      "title": "Hisense TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/hisense-tv",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "cbe75566d91afa2c886d8f9e74b73c59",
+      "brand": "Oraimo",
+      "model": "Not stated",
+      "title": "Oraimo Vacuum Cleaner Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/oraimo-vacuum-cleaner",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "cd49e6f387d417d3a1eb44b54f28d1a8",
+      "brand": "Panasonic",
+      "model": "Not stated",
+      "title": "Panasonic Blender Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/panasonic-blender",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "cdc07e9df3e88a5486e9843b740d9a29",
+      "brand": "Panasonic",
+      "model": "Not stated",
+      "title": "Panasonic Air Purifier Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/panasonic-air-purifier",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "cff66be828c88b625bee500e31490a1b",
+      "brand": "Midea",
+      "model": "MSA-24CRN",
+      "title": "Midea 2 Ton Non-Inverter AC",
+      "source_url": "https://www.startech.com.bd/midea-2-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "d0eb3af2b4f65fe7f18239ebaee2b9a7",
+      "brand": "Samsung",
+      "model": "AR18TVHYDWKUFE",
+      "title": "Samsung 1.5 Ton Digital Inverter AC",
+      "source_url": "https://www.startech.com.bd/samsung-1-5-ton-inverter-ac-ar18tvhydwkufe",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "d101514fa820240e3da3ccbd8d88318d",
+      "brand": "Beko",
+      "model": "BOREF-RDNE295DSE",
+      "title": "Beko BOREF-RDNE295DSE 275 Liter Refrigerator",
+      "source_url": "https://www.startech.com.bd/beko-boref-rdne295dse-refrigerator",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "d1101fc07b40ffc819f8e5c9f518ee89",
+      "brand": "TCL",
+      "model": "F708TLG",
+      "title": "TCL 8 KG Top Load Washing Machine (F708TLG)",
+      "source_url": "https://www.startech.com.bd/tcl-f708tlg-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "d1b243cea914a43adc63ef161407f916",
+      "brand": "Kelvinator",
+      "model": "KSV-12RINV",
+      "title": "KELVINATOR 1 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "d5f5648b3d73710a2f75e7a195b69303",
+      "brand": "Walton",
+      "model": "WFB-2B2-GELM-XX",
+      "title": "Walton Refrigerator WFB-2B2-GELM-XX",
+      "source_url": "https://waltonbd.com/refrigerator-freezer/direct-cool-refrigerator/wfb-2b2-gelm-xx",
+      "reason": "no unambiguous exact-model BDT price"
+    },
+    {
+      "id": "d821ec27a19dd30c0016bdc0b56d3ebb",
+      "brand": "Gree",
+      "model": "GSH-18XFA410",
+      "title": "Gree 1.5 Ton Hot & Cool Non Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-5-ton-hot-and-cool-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "d9e41cd8489a3321ef004b28173fd152",
+      "brand": "Gree",
+      "model": "GS-30XCMV410 Pro",
+      "title": "Gree 2.5 Ton Pro Charmo-Split Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-2-5-ton-charmo-inverter-ac-gs-30xcmv410-pro",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "db5960b1fd0fe69d2006bf67bcdf4105",
+      "brand": "Walton",
+      "model": "WFA-1N3-GDES-OT",
+      "title": "Walton Refrigerator WFA-1N3-GDES-OT",
+      "source_url": "https://waltonbd.com/refrigerator-freezer/direct-cool-refrigerator/wfa-1n3-gdes-ot",
+      "reason": "no unambiguous exact-model BDT price"
+    },
+    {
+      "id": "dbdbdfe67df7e1d131c4681682222a06",
+      "brand": "Kelvinator",
+      "model": "KSV-18TPINV-SW",
+      "title": "KELVINATOR 1.5 Ton WIFI Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-5-ton-wifi-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "ddbca688bd91f211c291699081b02918",
+      "brand": "TCL",
+      "model": "Not stated",
+      "title": "TCL TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/tcl-television",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "e0038e625a1735338c0f79ef88643dca",
+      "brand": "General",
+      "model": "ASGG-18CPTA-V",
+      "title": "General 1.5 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/general-1-5-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "e0c1864671a3be93ce6bad63fa48b59c",
+      "brand": "Xiaomi",
+      "model": "Not stated",
+      "title": "Xiaomi Air Fryer Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/xiaomi-air-fryer",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "e190f9ecbbbf042c94e482ed3e4a15b1",
+      "brand": "Panasonic",
+      "model": "KU24ZKY",
+      "title": "Panasonic 2 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/panasonic-2-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "e417638eab503b341d1f4ca368859b16",
+      "brand": "Samsung",
+      "model": "Not stated",
+      "title": "Samsung AC Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/samsung-air-conditioner",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "e522a12eb6b1e251aa0fae6559140193",
+      "brand": "Sony",
+      "model": "Not stated",
+      "title": "Sony TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/sony-television",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "e546baf7478800ee7d6e49076168d9f3",
+      "brand": "Xiaomi",
+      "model": "Not stated",
+      "title": "Xiaomi Portable Mini Fan Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/xiaomi-mini-fan",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "e8d0edfde438961dea102e2370a12277",
+      "brand": "Beko",
+      "model": "BOREF-B5RCNS37HUG",
+      "title": "Beko BOREF-B5RCNS37HUG 375 Liter Refrigerator",
+      "source_url": "https://www.startech.com.bd/beko-boref-b5rcns37hug-refrigerator",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "ea975beffaa1fecd9d82b5ff1f9b23f6",
+      "brand": "Panasonic",
+      "model": "KU18ZKYW",
+      "title": "Panasonic 1.5 Ton WiFi Inverter AC",
+      "source_url": "https://www.startech.com.bd/panasonic-1-5-ton-wifi-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "ee623692be2df92cb658192e0c924b2b",
+      "brand": "Kelvinator",
+      "model": "KSV-12BDINV GOLDEN",
+      "title": "KELVINATOR 1 Ton Inverter AC Golden",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-ton-inverter-ac-golden",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "ef263c4fef590737e43fdbfff8113efd",
+      "brand": "Kelvinator",
+      "model": "KSV-18NVBD-FC",
+      "title": "KELVINATOR 1.5 Ton Split Non Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-5-ton-split-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "ef36a53c91f859976cec2b3fd767ffde",
+      "brand": "Kelvinator",
+      "model": "KSV-24HCTINV-SW",
+      "title": "KELVINATOR 2 Ton Heat & Cool WIFI Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-2-ton-heat-cool-wifi-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f037ef802fd650b72a334d7f55d198b6",
+      "brand": "Transtec",
+      "model": "Not stated",
+      "title": "Transtec TV Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/transtec-tv",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "f10e6092b94f15e733661ec88d3cc3c0",
+      "brand": "Havells",
+      "model": "Not stated",
+      "title": "Havells Blender Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/havells-blender",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "f2cc94895d53d4f39526b0ea6f6f31b2",
+      "brand": "Oraimo",
+      "model": "OIC-201A",
+      "title": "Oraimo InstaCooker 2100W Induction Cooker (OIC-201A)",
+      "source_url": "https://www.startech.com.bd/oraimo-instacooker-2100w-induction-cooker",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f3fe02524d89490526ab155624596de8",
+      "brand": "Haier",
+      "model": "Not stated",
+      "title": "Haier Fridge Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/haier-refrigerator",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "f416c07f1ab704c52f4b7ffd34e0ca57",
+      "brand": "Samsung",
+      "model": "AR24TVHYDWKUFE",
+      "title": "Samsung 2 Ton Digital Inverter AC",
+      "source_url": "https://www.startech.com.bd/samsung-2-ton-inverter-ac-ar24tvhydwkufe",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f4fa9a4936692bbb6ffae844d76195f0",
+      "brand": "Daikin",
+      "model": "FTKL24TV16TD",
+      "title": "Daikin 2 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/daikin-2-ton-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f578d57303fbadbdccd420caf4e08ec4",
+      "brand": "Gree",
+      "model": "GS-18XCMV410 Pro",
+      "title": "Gree 1.5 Ton Pro Charmo-Split Inverter AC",
+      "source_url": "https://www.startech.com.bd/gree-1-5-ton-charmo-inverter-ac-gs-18xcmv410-pro",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f581a39217ddddc02304a21c5e613cdb",
+      "brand": "Beko",
+      "model": "BOWM-WCV10746XC0M",
+      "title": "Beko 10 KG Front Load Washing Machine (BOWM-WCV10746XC0M)",
+      "source_url": "https://www.startech.com.bd/beko-bowm-wcv10746xc0m-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f61686c5f5d4b238f44bfde8a7e9a510",
+      "brand": "Beko",
+      "model": "BOWM-WCV8636XB0M",
+      "title": "Beko 8 KG Front Load Washing Machine (BOWM-WCV8636XB0M)",
+      "source_url": "https://www.startech.com.bd/beko-bowm-wcv8636xb0m-washing-machine",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f638a6fcb8b2084e6796a76de88c3fdc",
+      "brand": "Samsung",
+      "model": "AR12TVHYDWKUFE",
+      "title": "Samsung 1 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/samsung-1-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f659ffa95b1983038c3ae9081e45389e",
+      "brand": "Oraimo",
+      "model": "OH-AF210N",
+      "title": "Oraimo SmartAirFryer 1500W 5L Air Fryer (OH-AF210N)",
+      "source_url": "https://www.startech.com.bd/oraimo-smartairfryer",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f6691a1c994c01cba4fc34ea68b7cf1e",
+      "brand": "Kelvinator",
+      "model": "KSV-12TPINV-SW",
+      "title": "KELVINATOR 1 Ton WIFI Inverter AC",
+      "source_url": "https://www.startech.com.bd/kelvinator-1-ton-wifi-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "f7562bd442eb504e3989ad30310a0a1b",
+      "brand": "Walton",
+      "model": "WNJ-5E8-GESE-RX",
+      "title": "Walton Refrigerator WNJ-5E8-GESE-RX",
+      "source_url": "https://waltonbd.com/refrigerator-freezer/no-frost-refrigerator/wnj-5e8-gese-rx",
+      "reason": "no unambiguous exact-model BDT price"
+    },
+    {
+      "id": "f7d6941f8d90f3b64945dd62bbbf9de4",
+      "brand": "Walton",
+      "model": "WFA-1E5-GDES-OT",
+      "title": "Walton Refrigerator WFA-1E5-GDES-OT",
+      "source_url": "https://waltonbd.com/refrigerator-freezer/direct-cool-refrigerator/wfa-1e5-gdes-ot",
+      "reason": "no unambiguous exact-model BDT price"
+    },
+    {
+      "id": "f8b2dc7e02aa11623e4f3e5836c879a7",
+      "brand": "Sharp",
+      "model": "Not stated",
+      "title": "Sharp Washing Machine Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/sharp-washing-machine",
+      "reason": "generic category listing; model not identified"
+    },
+    {
+      "id": "fbc9959b912d1c8bfd6cf8f79886c755",
+      "brand": "Sharp",
+      "model": "AH-A12ZEVE",
+      "title": "Sharp 1 Ton AC",
+      "source_url": "https://www.startech.com.bd/sharp-1-ton-non-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "fd2049ccd36c715cae0bcd748cc939a1",
+      "brand": "Walton",
+      "model": "WSI-INVERNA SUPERSAVER-18H PLASMA",
+      "title": "Walton 1.5 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/walton-1-5-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "fdec622a0b84d82250856dda9bd31405",
+      "brand": "Hisense",
+      "model": "AS-22TW4RXBTD00BU",
+      "title": "Hisense 2 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/hisense-2-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "fe5b9450e03a22571b31078c595eb37d",
+      "brand": "Samsung",
+      "model": "AR24CVFYAWKUFE",
+      "title": "Samsung 2 Ton Inverter AC",
+      "source_url": "https://www.startech.com.bd/samsung-2-ton-inverter-ac",
+      "reason": "no unambiguous exact-model price statement"
+    },
+    {
+      "id": "ff95a8a9930460966c54cf3f3caabba7",
+      "brand": "TESY",
+      "model": "Not stated",
+      "title": "TESY Geyser Price in Bangladesh",
+      "source_url": "https://www.startech.com.bd/tesy-geyser",
+      "reason": "generic category listing; model not identified"
+    }
+  ],
+  "backup": "G:\\bird-electronics\\research\\catalog\\v15-prices-backup-before-online-recovery-2026-11-14T03-45-02-093Z.json"
+}

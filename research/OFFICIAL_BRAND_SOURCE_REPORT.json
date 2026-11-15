@@ -1,0 +1,30 @@
+{
+  "checkedOn": "2026-11-12",
+  "manufacturerSources": [
+    {
+      "brand": "Haier",
+      "site": "https://www.haier.com/bd/",
+      "coverage": "tvs, water heaters, refrigeration, AC, washing machines",
+      "note": "Official manufacturer prices for 27 requested Haier models; 2 retailer-referenced."
+    },
+    {
+      "brand": "Walton",
+      "site": "https://waltonbd.com/refrigerator-freezer/direct-cool-refrigerator",
+      "coverage": "direct-cool, no-frost, freezers",
+      "note": "Indexed 25 distinct models in seed; sync discovers further public models."
+    },
+    {
+      "brand": "VISION",
+      "site": "https://vision.com.bd/products",
+      "coverage": "appliances, home and kitchen electronics",
+      "note": "Initial 16 model samples; public listing reports far more models."
+    },
+    {
+      "brand": "Hisense",
+      "site": "https://hisense.com.bd/",
+      "coverage": "TVs, ACs, refrigeration, washing machines",
+      "note": "Initial 12 model samples; public listing reports further models."
+    }
+  ],
+  "commercialUse": "Reference catalog only, do not treat prices/stock as Bird offers, third-party photo rights unverified"
+}

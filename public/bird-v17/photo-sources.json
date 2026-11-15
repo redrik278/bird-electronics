@@ -1,0 +1,305 @@
+{
+  "release": "bird-v17",
+  "license": "Pexels License — free commercial-use photo copyright license; depicted trademarks, people and third-party artwork are NOT additionally cleared",
+  "licenseUrl": "https://www.pexels.com/terms-of-service/",
+  "notes": "These are generic illustrative category photographs, NOT verified photographs of Bird Electronics stock or model SKUs. The 4K qualification refers to the source originals; the installer caches web-optimized delivery copies. Source pages are documented below. Category rows without a confirmed suitable image deliberately remain text-only, not emoji cartoons.",
+  "photos": [
+    {
+      "key": "televisions",
+      "label": "Televisions",
+      "id": 14715808,
+      "photographer": "Curtis Adams",
+      "width": 4000,
+      "height": 2668,
+      "sourcePage": "https://www.pexels.com/photo/a-flat-screen-television-on-a-wooden-rack-near-the-table-with-plant-14715808/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "air-conditioners",
+      "label": "Air Conditioners",
+      "id": 16914846,
+      "photographer": "Mak_ jp",
+      "width": 4000,
+      "height": 6000,
+      "sourcePage": "https://www.pexels.com/photo/air-conditioner-at-the-buildings-corner-16914846/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "washing-machines",
+      "label": "Washing Machines",
+      "id": 8774444,
+      "photographer": "Tima Miroshnichenko",
+      "width": 5949,
+      "height": 3966,
+      "sourcePage": "https://www.pexels.com/photo/washing-machine-with-clothes-inside-8774444/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "refrigerators-freezers",
+      "label": "Refrigerators & Freezers",
+      "id": 5825422,
+      "photographer": "Charlotte May",
+      "width": 4000,
+      "height": 6000,
+      "sourcePage": "https://www.pexels.com/photo/kitchen-with-modern-appliances-5825422/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "blenders-mixers",
+      "label": "Blenders & Mixers",
+      "id": 17890637,
+      "photographer": "Lisa Fotios",
+      "width": 3888,
+      "height": 5184,
+      "sourcePage": "https://www.pexels.com/photo/smoothie-ingredients-blending-in-blender-17890637/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "microwave-ovens",
+      "label": "Microwave Ovens",
+      "id": 8135120,
+      "photographer": "Max Vakhtbovych",
+      "width": 6916,
+      "height": 4912,
+      "sourcePage": "https://www.pexels.com/photo/microwave-and-oven-in-kitchen-8135120/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "air-fryers",
+      "label": "Air Fryers",
+      "id": 29461935,
+      "photographer": "Lisa Fotios",
+      "width": 3811,
+      "height": 5081,
+      "sourcePage": "https://www.pexels.com/photo/modern-kitchen-with-air-fryer-and-toaster-29461935/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "induction-cookers",
+      "label": "Induction Cookers",
+      "id": 35747335,
+      "photographer": "Alley Chien",
+      "width": 6000,
+      "height": 4000,
+      "sourcePage": "https://www.pexels.com/photo/modern-minimalist-kitchen-with-induction-stove-35747335/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "electric-kettles",
+      "label": "Electric Kettles",
+      "id": 10965752,
+      "photographer": "Engin Akyurt",
+      "width": 10000,
+      "height": 6667,
+      "sourcePage": "https://www.pexels.com/photo/glass-electric-kettle-in-close-up-shot-10965752/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "dishwashers",
+      "label": "Dishwashers",
+      "id": 7534298,
+      "photographer": "Max Vakhtbovych",
+      "width": 7222,
+      "height": 4820,
+      "sourcePage": "https://www.pexels.com/photo/minimalist-design-kitchen-area-7534298/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "fans",
+      "label": "Fans",
+      "id": 8102644,
+      "photographer": "cottonbro studio",
+      "width": 3847,
+      "height": 5771,
+      "sourcePage": "https://www.pexels.com/photo/close-up-photo-of-a-person-holding-feather-in-front-of-an-electric-fan-8102644/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "vacuum-cleaners",
+      "label": "Vacuum Cleaners",
+      "id": 4792771,
+      "photographer": "Anete Lusina",
+      "width": 5770,
+      "height": 3852,
+      "sourcePage": "https://www.pexels.com/photo/modern-vacuum-cleaner-washing-floor-in-flat-4792771/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "air-purifiers",
+      "label": "Air Purifiers",
+      "id": 31726758,
+      "photographer": "Alpha En",
+      "width": 4123,
+      "height": 6184,
+      "sourcePage": "https://www.pexels.com/photo/minimalist-modern-home-air-purifier-31726758/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "electric-irons",
+      "label": "Electric Irons",
+      "id": 5202922,
+      "photographer": "Kaboompics",
+      "width": 4480,
+      "height": 6720,
+      "sourcePage": "https://www.pexels.com/photo/person-using-a-black-clothes-iron-5202922/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "juicers",
+      "label": "Juicers",
+      "id": 5946802,
+      "photographer": "Charlotte May",
+      "width": 5040,
+      "height": 3360,
+      "sourcePage": "https://www.pexels.com/photo/cut-ripe-orange-placed-on-juicer-5946802/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "sandwich-makers",
+      "label": "Sandwich Makers",
+      "id": 13995330,
+      "photographer": "Diana",
+      "width": 3072,
+      "height": 4608,
+      "sourcePage": "https://www.pexels.com/photo/sandwich-in-an-electric-grill-13995330/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "toasters",
+      "label": "Toasters",
+      "id": 5825406,
+      "photographer": "Charlotte May",
+      "width": 4000,
+      "height": 6000,
+      "sourcePage": "https://www.pexels.com/photo/modern-toaster-on-shelf-in-kitchen-5825406/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "coffee-makers",
+      "label": "Coffee Makers",
+      "id": 8252787,
+      "photographer": "Julia Filirovska",
+      "width": 5616,
+      "height": 3744,
+      "sourcePage": "https://www.pexels.com/photo/coffee-maker-in-close-up-photography-8252787/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "gas-stoves",
+      "label": "Gas Stoves",
+      "id": 37864828,
+      "photographer": "Misbaa eri",
+      "width": 2160,
+      "height": 3840,
+      "sourcePage": "https://www.pexels.com/photo/modern-kitchen-with-gas-stove-and-microwave-37864828/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "kitchen-hoods",
+      "label": "Kitchen Hoods",
+      "id": 7045992,
+      "photographer": "Max Vakhtbovych",
+      "width": 6602,
+      "height": 4406,
+      "sourcePage": "https://www.pexels.com/photo/modern-kitchen-interior-with-fridge-and-cabinets-at-home-7045992/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "pressure-cookers",
+      "label": "Pressure Cookers",
+      "id": 35041644,
+      "photographer": "Milton Das",
+      "width": 5184,
+      "height": 3456,
+      "sourcePage": "https://www.pexels.com/photo/pressure-cooker-with-indian-vegetable-rice-and-salad-35041644/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "electric-ovens",
+      "label": "Electric Ovens",
+      "id": 11701150,
+      "photographer": "Max Vakhtbovych",
+      "width": 5400,
+      "height": 3600,
+      "sourcePage": "https://www.pexels.com/photo/oven-and-microwave-11701150/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "hair-dryers",
+      "label": "Hair Dryers",
+      "id": 8468136,
+      "photographer": "Nataliya Vaitkevich",
+      "width": 4160,
+      "height": 6240,
+      "sourcePage": "https://www.pexels.com/photo/woman-in-white-shirt-drying-her-hair-8468136/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "garment-steamers",
+      "label": "Garment Steamers",
+      "id": 30238392,
+      "photographer": "Mohammad abasi",
+      "width": 4160,
+      "height": 6240,
+      "sourcePage": "https://www.pexels.com/photo/elegant-handheld-garment-steamer-with-towels-30238392/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "other-home-electronics",
+      "label": "Other Home Electronics",
+      "id": 30946801,
+      "photographer": "Mohammad abasi",
+      "width": 4160,
+      "height": 6240,
+      "sourcePage": "https://www.pexels.com/photo/stylish-black-kitchen-appliance-set-on-warm-background-30946801/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "geysers-water-heaters",
+      "label": "Geysers & Water Heaters",
+      "id": 6436774,
+      "photographer": "Max Vakhtbovych",
+      "width": 4912,
+      "height": 7360,
+      "sourcePage": "https://www.pexels.com/photo/washstand-under-mirror-in-contemporary-bathroom-at-home-6436774/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "food-processors",
+      "label": "Food Processors",
+      "id": 30238394,
+      "photographer": "Mohammad abasi",
+      "width": 3648,
+      "height": 5472,
+      "sourcePage": "https://www.pexels.com/photo/stainless-steel-food-processor-on-wooden-surface-30238394/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    },
+    {
+      "key": "water-dispensers",
+      "label": "Water Dispensers",
+      "id": 34206531,
+      "photographer": "정규송 Nui MALAMA",
+      "width": 6328,
+      "height": 9520,
+      "sourcePage": "https://www.pexels.com/photo/stainless-steel-hot-water-dispenser-on-stand-34206531/",
+      "license": "Pexels License (free commercial use; third-party rights not cleared)"
+    }
+  ],
+  "pendingExactPhotoCategories": [
+    "Rice & Electric Cookers",
+    "Water Purifiers",
+    "Deep Freezers",
+    "Dehumidifiers",
+    "Infrared Cookers",
+    "Air Coolers",
+    "Room Heaters"
+  ],
+  "defaultFeaturedCategoryKeys": [
+    "televisions",
+    "air-conditioners",
+    "washing-machines",
+    "refrigerators-freezers",
+    "blenders-mixers"
+  ],
+  "researchDate": "2026-11-14"
+}

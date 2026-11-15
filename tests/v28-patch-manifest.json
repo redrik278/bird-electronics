@@ -1,0 +1,33 @@
+{
+  "version": "28.0",
+  "files": {
+    "src/app/page.tsx": {
+      "allowedPriorSha256": [
+        "bb13bc5218729c6a059c9a4dccb39276c297a21405ee508e3db29a1b74946874"
+      ],
+      "patchSha256": "04c39f16ceda2da1b5744e946f4f1deaac39f0e744146fbc0f8361fb16931f8a"
+    },
+    "src/app/category/[slug]/page.tsx": {
+      "allowedPriorSha256": [
+        "c079af4de496749c2e3497c615bc30e1e04ba23af363e551d0e2c82b3a488d61"
+      ],
+      "patchSha256": "50b3bd5465cdeee12eb3e21f3a2b4f5a70bfdcf2849024489331063385e200c7"
+    },
+    "src/components/catalog-grid.tsx": {
+      "allowedPriorSha256": [
+        "7d31521fb8005a0aba7724c8f762aaec701ba0511d3f4c5eb03aba9d2f255984"
+      ],
+      "patchSha256": "42d3008740d7afab0f85f0f64d5d1bf96b2419e052413bc555b94451728f263d"
+    },
+    "public/bird-v17-2/site.js": {
+      "allowedPriorSha256": [
+        "634d64684f27d02f342b5cab8ce8233294e679f3932ff3709d90fe66421f0c05"
+      ],
+      "patchSha256": "3759a269d76662f51fff258330f5d0179311b992b83ef7efe8a7367d2ad4f068"
+    },
+    "tests/v28-category-interaction.test.mjs": {
+      "allowedPriorSha256": [],
+      "patchSha256": "7b0bf6305bccc3fb26614db2057e1d195a8261cf7e9b27c8f0ae640242334349"
+    }
+  }
+}

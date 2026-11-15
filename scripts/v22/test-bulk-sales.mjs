@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parseCsv,validateActualInventoryRows,assertSaleEligibility,toCsv} from './bulk-sales-rules.mjs';
+const id='a'.repeat(32);
+const headers=['id','title','actual_stock','supplier_verified','warranty_verified','image_rights_verified'];
+const product={id,brand:'Haier',model:'H32S80GFX',price_bdt:32000,price_approved:true,approved_price_bdt:32000,active:false};
+test('quoted commas roundtrip',()=>{const rows=[{id,title:'TV, 32"',actual_stock:'2',supplier_verified:'YES',warranty_verified:'YES',image_rights_verified:'YES'}];assert.deepEqual(parseCsv(toCsv(rows,headers)),rows)});
+test('reject stock missing or invented zero',()=>{assert.throws(()=>validateActualInventoryRows([{id,actual_stock:'',supplier_verified:'YES',warranty_verified:'YES',image_rights_verified:'YES'}]),/actual unreserved/);assert.throws(()=>validateActualInventoryRows([{id,actual_stock:'0',supplier_verified:'YES',warranty_verified:'YES',image_rights_verified:'YES'}]),/actual unreserved/);});
+test('reject missing verification flags',()=>assert.throws(()=>validateActualInventoryRows([{id,actual_stock:'1',supplier_verified:'YES',warranty_verified:'NO',image_rights_verified:'YES'}]),/must explicitly be YES/));
+test('accept verified stock',()=>assert.deepEqual(validateActualInventoryRows([{id,actual_stock:'3',supplier_verified:'YES',warranty_verified:'YES',image_rights_verified:'YES'}]),[{id,actualStock:3}]));
+test('reject duplicate product IDs',()=>assert.throws(()=>validateActualInventoryRows([{id,actual_stock:'2',supplier_verified:'YES',warranty_verified:'YES',image_rights_verified:'YES'},{id,actual_stock:'2',supplier_verified:'YES',warranty_verified:'YES',image_rights_verified:'YES'}]),/repeated/));
+test('reject unknown model',()=>assert.throws(()=>assertSaleEligibility({...product,model:'Not stated'}),/identifiable model/));
+test('reject changed prices after approval',()=>assert.throws(()=>assertSaleEligibility({...product,approved_price_bdt:31000}),/changed since merchant approval/));
+test('reject publishing already live products',()=>assert.throws(()=>assertSaleEligibility({...product,active:true}),/already live/));
+test('accept product with merchant-approved current price',()=>assert.equal(assertSaleEligibility(product),true));
