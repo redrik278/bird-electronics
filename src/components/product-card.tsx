@@ -41,14 +41,14 @@ function ProductCardImpl({product}:{product:Product}){
  const {t,money}=usePreferences();
  const research=product.catalogStatus==='research';
  return <article className="product-card appliance-card">
-   <div className="product-image-wrap"><Link prefetch={false} href={'/product/'+product.slug} aria-label={'View '+product.title}><ProductArt product={product}/></Link>
+   <div className="product-image-wrap"><a href={'/product/'+product.slug} aria-label={'View '+product.title}><ProductArt product={product}/></a>
      {!research&&product.badge&&<span className="product-badge">{product.badge}</span>}
      <QuickActions id={product.id}/>
    </div>
-   <div className="product-body"><span className="product-category">{product.brand} · {t(categories.find(c=>c.slug===product.category)?.title||product.category)}</span><Link prefetch={false} className="product-title" href={'/product/'+product.slug}>{product.title}</Link><p className="product-spec">{product.short}</p>
+   <div className="product-body"><span className="product-category">{product.brand} · {t(categories.find(c=>c.slug===product.category)?.title||product.category)}</span><a className="product-title" href={'/product/'+product.slug}>{product.title}</a><p className="product-spec">{product.short}</p>
     <div className="price-row appliance-price">{research?<div><span className="ref-label">{t("Market reference price")}</span><strong>{product.referencePrice?money(product.referencePrice):t('Ask for pricing')}</strong></div>:<strong>{product.price?money(product.price):t('Price on request')}</strong>}</div>
     <div className="product-bottom">
-     {research?<Link prefetch={false} className="details-mini" href={'/product/'+product.slug} aria-label={'View '+product.title}><ArrowRight size={18}/></Link>:<span className="stock-pill"><span/>{product.stock>0?t('In stock'):t('Unavailable')}</span>}
+     {research?<a className="details-mini" href={'/product/'+product.slug} aria-label={'View '+product.title}><ArrowRight size={18}/></a>:<span className="stock-pill"><span/>{product.stock>0?t('In stock'):t('Unavailable')}</span>}
      <AddCartButton slug={product.slug} title={product.title}/>
     </div>
    </div>

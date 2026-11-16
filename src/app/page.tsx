@@ -21,7 +21,9 @@ function CategoryIcon({slug}:{slug:string}) {
   return <span className="cat-icon cat-icon-media" aria-hidden="true"><img src={`/bird-v30/icons/${imageName}.webp`} alt="" width={1024} height={1024} loading="lazy" decoding="async"/></span>;
 }
 /* bird-v41: immediate server-rendered hero */
-export const revalidate=120;
+// Always render against the live production configuration instead of baking in
+// local or build-time environment values (which caused a stale demo notice).
+export const dynamic='force-dynamic';
 export default async function Home(){
  const [curated,hero]=await Promise.all([listProducts({limit:100}),getInstantHero()]);
  const selection=(slug:string,count:number)=>curated.filter(p=>p.category===slug).slice(0,count);

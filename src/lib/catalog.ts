@@ -100,6 +100,7 @@ export async function listProducts(filters:CatalogFilters={}):Promise<Product[]>
   return sortProducts(matches,sort).slice(safeOffset,safeOffset+safeLimit);
  }
  // Live stock remains a distinct, server-validated table: research models are never saleable.
+ try {
  const sql=db();const termLike=`%${q.trim()}%`;
  const counts=await sql`SELECT count(*)::integer AS total FROM products WHERE active=true AND lower(trim(brand)) !~ '^(singer|rangs)([[:space:]]|$)'
  AND (${category}='' OR category_slug=${category})
@@ -132,14 +133,31 @@ export async function listProducts(filters:CatalogFilters={}):Promise<Product[]>
   &&(!maxPrice||((p.referencePrice||0)>0&&(p.referencePrice||0)<=maxPrice))
   &&(!term||[p.title,p.brand,p.category,p.short,Object.values(p.specs).join(' ')].join(' ').toLowerCase().includes(term)));
  return live.concat(await withMerchantContent(sortProducts(matches,sort).slice(refOffset,refOffset+safeLimit-live.length)));
+ } catch (error) {
+  // Serve reference-only models rather than crash customer product browsing.
+  // No unverified model becomes purchasable through this fallback.
+  console.error('Catalog database lookup failed; reference-only fallback used',error instanceof Error?error.name:'unknown');
+  const matches=getResearchProducts().filter(p=>(!category||p.category===category)&&(!brand||p.brand.toLowerCase()===brand.toLowerCase())
+   &&(!maxPrice||((p.referencePrice||0)>0&&(p.referencePrice||0)<=maxPrice))
+   &&(!term||[p.title,p.brand,p.category,p.short,Object.values(p.specs||{}).join(' ')].join(' ').toLowerCase().includes(term)));
+  return sortProducts(matches,sort).slice(safeOffset,safeOffset+safeLimit);
+ }
 }
 export async function getProduct(slug:string):Promise<Product|undefined>{
- if(!databaseEnabled())return getResearchProducts().find(p=>p.slug===slug);
- const rows=await db()`SELECT id::text,slug,title,brand,category_slug AS category,price_bdt AS price,compare_at_bdt AS old_price,stock,featured,badge,short_description AS short,emoji,accent,specifications AS specs,image_url AS image FROM products WHERE slug=${slug} AND active=true AND lower(trim(brand)) !~ '^(singer|rangs)([[:space:]]|$)' LIMIT 1`;
- if(rows[0])return rowToProduct(rows[0]);
+ // Never make browsing a research model depend on a healthy inventory DB.
+ // Selling eligibility is checked separately by v15 checkout against verified stock.
  const reference=getResearchProducts().find(p=>p.slug===slug);
- return reference?(await withMerchantContent([reference]))[0]:undefined;
+ if(!databaseEnabled())return reference;
+ try {
+  const rows=await db()`SELECT id::text,slug,title,brand,category_slug AS category,price_bdt AS price,compare_at_bdt AS old_price,stock,featured,badge,short_description AS short,emoji,accent,specifications AS specs,image_url AS image FROM products WHERE slug=${slug} AND active=true AND lower(trim(brand)) !~ '^(singer|rangs)([[:space:]]|$)' LIMIT 1`;
+  if(rows[0])return rowToProduct(rows[0]);
+  return reference?(await withMerchantContent([reference]))[0]:undefined;
+ } catch (error) {
+  console.error('Product catalog database lookup failed; research fallback used',error instanceof Error?error.name:'unknown');
+  return reference;
+ }
 }
+
 function rowToProduct(r:Record<string,unknown>):Product{
  return {id:String(r.id),slug:String(r.slug),title:String(r.title),brand:String(r.brand),category:String(r.category) as CategorySlug,price:Number(r.price),oldPrice:r.old_price==null?undefined:Number(r.old_price),stock:Number(r.stock),featured:Boolean(r.featured),badge:r.badge?String(r.badge):undefined,short:String(r.short??''),emoji:String(r.emoji??'📦'),accent:String(r.accent??'#e3edf2'),specs:(r.specs??{}) as Record<string,string>,image:r.image?String(r.image):undefined,catalogStatus:'store'};
 }
@@ -148,10 +166,11 @@ function rowToProduct(r:Record<string,unknown>):Product{
 export async function getCatalogBrands(category=''):Promise<string[]>{
  const names=new Set(getResearchBrands(category));
  if(databaseEnabled()){
-  const rows=await db()`SELECT DISTINCT brand FROM products WHERE active=true
+  try { const rows=await db()`SELECT DISTINCT brand FROM products WHERE active=true
    AND lower(trim(brand)) !~ '^(singer|rangs)([[:space:]]|$)'
    AND (${category}='' OR category_slug=${category})`;
   for(const row of rows){const name=String(row.brand||'');if(name&&brandAllowed(name))names.add(name);}
+  } catch { /* Research brands remain available during DB interruptions. */ }
  }
  return [...names].sort((a,b)=>a.localeCompare(b));
 }
