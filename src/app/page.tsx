@@ -2,7 +2,6 @@
 import Link from 'next/link';
 import {ArrowUpRight,ArrowRight,ShieldCheck,Truck,Headset,RefreshCcw,SlidersHorizontal,HeartHandshake} from 'lucide-react';
 import {categories,listProducts,getResearchProducts} from '@/lib/catalog';
-import {databaseEnabled} from '@/lib/db';
 import {ProductCard,SectionHeading} from '@/components/product-card';
 import {Translate} from '@/components/presentation-preferences';
 import {ShopBySpace} from '@/components/shop-by-space';
@@ -53,7 +52,6 @@ export default async function Home(){
  }
 
  return <>
-  {!databaseEnabled()&&<div className="demo-strip"><div className="container"><strong><Translate k="Browse our appliance catalog:"/></strong> <Translate k="Please confirm the final price, stock and warranty with Bird Electronics. Online checkout is unavailable for products without verified stock."/></div></div>}
   <div className="container home-top"><div className="hero-grid appliance-hero-grid"><BirdInstantHero slides={hero.slides} rotationSeconds={hero.rotationSeconds}/>
   <div className="side-heroes"><Link className="side-hero side-hero-top" href="/category/televisions"><div><span><Translate k={"BRILLIANT ENTERTAINMENT"}/></span><h2><Translate k="Smart TVs for"/><br/><Translate k="every space."/></h2><b><Translate k="Explore TVs"/> <ArrowUpRight size={16}/></b></div><span className="side-art side-art-media" aria-hidden="true"><img src="/bird-v30/icons/televisions.webp" alt="" width={900} height={900} loading="eager" decoding="async"/></span></Link><Link className="side-hero side-hero-bottom" href="/category/air-conditioners"><div><span><Translate k={"REFRESH YOUR SPACE"}/></span><h2><Translate k="Feel the"/><br/><Translate k="difference."/></h2><b><Translate k="Shop AC models"/> <ArrowUpRight size={16}/></b></div><span className="side-art side-art-media" aria-hidden="true"><img src="/bird-v30/icons/air-conditioners.webp" alt="" width={900} height={900} loading="eager" decoding="async"/></span></Link></div></div></div>
   <BrandAtelier brands={atelierBrands}/>
