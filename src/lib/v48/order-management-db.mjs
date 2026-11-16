@@ -1,5 +1,6 @@
 import {getOrderRequestDb} from '../v47/order-storage.mjs';
 import {validateAdminMutation} from './order-management.mjs';
+import {decodeStoredOrderItems} from '../v49/stored-order-items.mjs';
 let migration;
 export async function getManagedOrderRequestDb(){
  const db=await getOrderRequestDb();
@@ -29,11 +30,12 @@ export async function getManagedOrderRequestDb(){
 }
 export async function applyAdminOrderRequestAction(db,id,actorId,body){
  return db.begin(async tx=>{
-  const rows=await tx`SELECT id::text,status,items,unit_prices_bdt,delivery_bdt,
+  const rows=await tx`SELECT id::text,status,items::text AS items_json,unit_prices_bdt,delivery_bdt,
       subtotal_bdt::int,total_bdt::int FROM bird_v47_order_requests
       WHERE id=${id}::uuid FOR UPDATE`;
   if(rows.length!==1) return {ok:false,code:'not_found',error:'Order request not found'};
   const saved=rows[0];
+  saved.items=decodeStoredOrderItems(saved.items_json);
   // PostgreSQL bigint values may be strings depending on adapter.
   saved.total_bdt=saved.total_bdt==null?null:Number(saved.total_bdt);
   const action=validateAdminMutation(body,saved);

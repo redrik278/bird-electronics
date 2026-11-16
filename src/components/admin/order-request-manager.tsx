@@ -31,6 +31,7 @@ export function OrderRequestManager({order,defaultDelivery}:{order:ManagedOrder;
  const availableTarget=selections.includes(targetStatus)?targetStatus:(selections[0]||'');
  const subtotal=unitPrices.reduce((sum,price,i)=>sum+(Number(price)||0)*order.items[i].quantity,0);
  const total=subtotal+(Number(delivery)||0);
+ const missingPrice=unitPrices.some(v=>v.trim()==='');
  const hasStoredQuote=order.unit_prices_bdt?.length===order.items.length && order.total_bdt!=null;
  const mutation=async(payload:object)=>{
   if(busy)return;
@@ -67,14 +68,14 @@ export function OrderRequestManager({order,defaultDelivery}:{order:ManagedOrder;
    <h3 style={{fontSize:'1rem',marginBottom:12}}>Final selling prices (BDT)</h3>
    {order.items.map((item,i)=><div key={item.slug+'-'+i} style={{display:'flex',alignItems:'center',gap:12,flexWrap:'wrap',marginBottom:12}}>
     <div style={{flex:'1 1 260px'}}><strong>{item.title}</strong> · Qty {item.quantity}
-     {item.online_price_bdt!=null?<span style={{display:'block',fontSize:12,color:'#647885'}}>Online reference: {currency(item.online_price_bdt)}</span>:null}</div>
+     {item.online_price_bdt!=null?<span style={{display:'block',fontSize:12,color:'#647885'}}>Online reference: {currency(item.online_price_bdt)}</span>:<span style={{display:'block',fontSize:12,color:'#a02e29'}}>No online price saved — enter the agreed unit price.</span>}</div>
     <label style={{fontSize:13}}>Unit price ৳ <input type="number" min={1} max={10000000} step="1" aria-label={'Final price for '+item.title}
       disabled={!editable||busy} value={unitPrices[i]} onChange={e=>setUnitPrices(old=>old.map((p,n)=>n===i?e.target.value:p))}
       style={{width:132,padding:8,border:'1px solid #b3c5cc',borderRadius:6}}/></label>
    </div>)}
    <label style={{display:'block',margin:'12px 0',fontSize:13}}>Delivery charge ৳ <input type="number" min={0} max={100000} step="1" value={delivery} disabled={!editable||busy}
      onChange={e=>setDelivery(e.target.value)} style={{width:132,padding:8,border:'1px solid #b3c5cc',borderRadius:6}}/></label>
-   <p><strong>{hasStoredQuote?'Saved total':'Draft total'}: {currency(hasStoredQuote?Number(order.total_bdt):total)}</strong></p>
+   <p><strong>{hasStoredQuote?'Saved total':missingPrice?'Draft total incomplete':'Draft total'}: {hasStoredQuote?currency(Number(order.total_bdt)):missingPrice?'Add product prices above':currency(total)}</strong></p>
    {editable?<div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
     <button type="button" onClick={savePrices} disabled={busy} style={{padding:'9px 16px',background:'#0c5258',color:'white',borderRadius:6}}>{busy?'Saving…':'Save final prices'}</button>
     <button type="button" onClick={()=>void mutation({action:'set_status',status:'confirmed'})} disabled={busy||!hasStoredQuote}
