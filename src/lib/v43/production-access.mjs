@@ -21,7 +21,7 @@ export function shouldForwardStorefront({pathname, method='GET', hostname='', pr
   if (path==='/api' || path.startsWith('/api/')) {
     if (PUBLIC_READ_APIS.has(path) && (verb==='GET'||verb==='HEAD')) return true;
     if (path==='/api/auth/register'||path==='/api/auth/login'||path==='/api/auth/logout') return verb==='POST';
-    if (path==='/api/v24/checkout-selection'||path==='/api/v15/orders'||path==='/api/v18/claim') return verb==='POST';
+    if (path==='/api/v24/checkout-selection'||path==='/api/v15/orders'||path==='/api/v18/claim'||path==='/api/v47/order-requests') return verb==='POST';
     if (path==='/api/v15/orders'||path.startsWith('/api/v15/orders/')) return verb==='GET'||verb==='HEAD'||(path==='/api/v15/orders'&&verb==='POST');
     if (path==='/api/orders') return verb==='GET'||verb==='HEAD'||verb==='POST';
     if (path==='/api/v15/payments/ssl/ipn'||path==='/api/payments/ssl/ipn') return verb==='POST';

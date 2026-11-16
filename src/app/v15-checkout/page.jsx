@@ -109,6 +109,8 @@ export default function BirdVerifiedCheckout(){
   const orderItems=useMemo(()=>products.map(p=>({productId:p.productId,quantity:p.quantity})),[products]);
   const delivery=shipping[region]||0;
   const canOrder=!loading&&!busy&&!receipt&&products.length>0&&unavailable.length===0&&methods.some(x=>x.id===method&&x.enabled);
+  const requestMode=!loading&&items.length>0&&unavailable.length>0;
+  const canRequest=requestMode&&!busy&&!receipt&&methods.some(x=>x.id===method&&x.enabled);
 
   function persistSelection(next){
     if(source==='buy')return;
@@ -148,12 +150,12 @@ export default function BirdVerifiedCheckout(){
 
   async function placeOrder(e){
     e.preventDefault();setError('');
-    if(!canOrder){setError(t.choose);return;}
+    if(!canOrder&&!canRequest){setError(t.choose);return;}
     setBusy(true);
     try{
-      const res=await fetch('/api/v15/orders',{
+      const res=await fetch(requestMode?'/api/v47/order-requests':'/api/v15/orders',{
         method:'POST',headers:{'Content-Type':'application/json','Idempotency-Key':crypto.randomUUID(),'X-Bird-Checkout':'v15'},
-        body:JSON.stringify({items:orderItems,region,method,customer,website:''})
+        body:JSON.stringify({items:requestMode?items:orderItems,region,method,customer,website:''})
       });
       const data=await res.json();
       if(!res.ok)throw new Error(data.error||'Could not place order');
@@ -190,7 +192,7 @@ export default function BirdVerifiedCheckout(){
     {error?<p className="bird-v15-error" role="alert">{error}</p>:null}
     {receipt?<section className="bird-v15-success" aria-live="polite">
       <h2>{t.received}</h2><p>{t.reference}: <strong>{receipt.orderId}</strong></p>
-      <p>{t.status}: {receipt.status}</p><p>Total: ৳{currency(receipt.total_bdt,lang)}</p><p>{t.receipt}</p>
+      <p>{t.status}: {receipt.status}</p>{receipt.requestOnly?<p><strong>Final selling price and delivery total will be confirmed by Bird Electronics before payment.</strong> Do not transfer bKash or Nagad funds yet. Your order is recorded under the reference above.</p>:<><p>Total: ৳{currency(receipt.total_bdt,lang)}</p><p>{t.receipt}</p></>}
       {receipt.paymentInstructions?<div className="bird-v18-manual">
         <h3><Translate k="Manual payment —"/> {receipt.paymentInstructions.method==='manual_bkash'?'bKash':'Nagad'}</h3>
         <p><Translate k="Pay exactly"/> <strong>৳{currency(receipt.total_bdt,lang)}</strong> to approved business receiver <strong>{receipt.paymentInstructions.receiver}</strong> using a provider-approved business payment feature. Pay only after receiving this order reference. The order reserves stock for 2 hours while awaiting verification.</p>
@@ -200,14 +202,15 @@ export default function BirdVerifiedCheckout(){
           <label><Translate k={"Sender phone last 4 digits (optional)"}/><input value={claimLast4} onChange={e=>setClaimLast4(e.target.value)} maxLength={4} pattern="[0-9]{4}" /></label>
           <button disabled={claimBusy} type="submit">{claimBusy?(language==='bn'?'জমা হচ্ছে…':'Submitting…'):(language==='bn'?'লেনদেনের নম্বর যাচাইয়ের জন্য জমা দিন':'Submit transaction reference for review')}</button>
         </form>:null}{claimMsg?<p role="status">{claimMsg}</p>:null}
-      </div>:<p>{receipt.status==='pending_cod'?'Cash on delivery selected. Pay the delivery provider when your order arrives.':'Payment is awaiting independent verification.'}</p>}
+      </div>:<p>{receipt.requestOnly?'Order is recorded, awaiting Bird Electronics confirmation. No payment is due now.':receipt.status==='pending_cod'?'Cash on delivery selected. Pay the delivery provider when your order arrives.':'Payment is awaiting independent verification.'}</p>}
     </section>:null}
     {!receipt?<div className="bird-v15-layout">
       <section className="bird-v15-products"><h2>{t.available}</h2>
         {!loading&&!items.length?<div className="bird-v24-empty"><p>{t.choose}</p><Link href="/shop">Continue shopping</Link></div>:null}
-        {unavailable.length>0?<div className="bird-v15-error" role="alert"><strong>Some selected items cannot be ordered:</strong>
-          {unavailable.map(item=><p key={item.key}>{item.title||item.key}: {item.reason} <button type="button" className="bird-v24-remove" onClick={()=>removeItem(item.key)}><Translate k={"Remove"}/></button></p>)}
-          <p>Remove unavailable items to continue. No other products will be added automatically.</p>
+        {unavailable.length>0?<div className="bird-v47-pending" role="status" style={{padding:14,border:'1px solid #c8d2d9',borderRadius:10,marginBottom:12}}>
+          <strong>Order placement is available for all selected products.</strong>
+          <p>These products will be recorded for merchant confirmation before payment. No money is collected now.</p>
+          {unavailable.map(item=><p key={item.key}><strong>{item.title||item.key}</strong> — Qty {items.find(i=>(i.slug||i.legacyId)===item.key)?.quantity||1} <button type="button" className="bird-v24-remove" onClick={()=>removeItem(item.key)}><Translate k={"Remove"}/></button></p>)}
         </div>:null}
         {products.map(p=><article className="bird-v15-product" key={p.productId}>
           <div><strong>{p.title}</strong><small>{p.brand} · {p.model}</small><span>৳{currency(p.price_bdt,lang)}</span></div>
@@ -236,9 +239,9 @@ export default function BirdVerifiedCheckout(){
           </div>
           <div className="bird-v15-total"><span>{t.subtotal}</span><strong>৳{currency(subtotal,lang)}</strong></div>
           <div className="bird-v15-total"><span>{t.shipping}</span><strong>৳{currency(delivery,lang)}</strong></div>
-          <div className="bird-v15-total bird-v24-grand-total"><span>{t.total}</span><strong>৳{currency(subtotal+delivery,lang)}</strong></div>
-          <p className="bird-v15-note">Final prices, availability and delivery charges are recalculated by the server before an order is created.</p>
-          <button type="submit" disabled={!canOrder}>{busy?t.processing:t.place}</button>
+          <div className="bird-v15-total bird-v24-grand-total"><span>{requestMode?"Listed subtotal (partial)":t.total}</span><strong>{requestMode?"Final total to confirm":"৳"+currency(subtotal+delivery,lang)}</strong></div>
+          <p className="bird-v15-note">{requestMode?'Order is recorded now, with final price and delivery confirmed by Bird Electronics before any payment. bKash/Nagad are only preferences here; do not transfer money yet.':'Final prices, availability and delivery charges are recalculated by the server before an order is created.'}</p>
+          <button type="submit" disabled={requestMode?!canRequest:!canOrder}>{busy?t.processing:requestMode?'Place order — confirm total before payment':t.place}</button>
         </form>
       </section>
     </div>:null}

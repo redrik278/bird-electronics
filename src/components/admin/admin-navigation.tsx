@@ -5,6 +5,7 @@ const items=[
  {label:'Overview',href:'/admin',icon:LayoutDashboard},
  {label:'Products',href:'/admin/verified-inventory',icon:Package},
  {label:'Orders',href:'/admin/orders',icon:ShoppingBag},
+ {label:'Order requests',href:'/admin/order-requests',icon:ShoppingBag},
  {label:'Payments',href:'/admin/payments',icon:WalletCards},
  {label:'Customers',href:'/admin/customers',icon:Users},
  {label:'Images',href:'/admin/media',icon:ImageIcon},

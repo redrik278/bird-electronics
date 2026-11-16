@@ -16,7 +16,7 @@ export function ProductDetail({product}:{product:Product}){
   const {toggleWishlist,toggleCompare,wishlist,compare}=useStore();
   const research=product.catalogStatus==='research';
   const displayPrice=research?product.referencePrice:product.price;
-  const canShowOrderControls=research||product.stock>0;
+  const canShowOrderControls=true; // Every customer-visible listing can be submitted as an order.
 
   function addToCart(){
     try{
@@ -40,10 +40,10 @@ export function ProductDetail({product}:{product:Product}){
       <div className="eyebrow">{product.brand.toUpperCase()} · {product.category.replace(/-/g,' ').toUpperCase()}</div>
       <h1>{product.title}</h1><p className="detail-sub">{product.short}</p>
       {research?
-        <div className="research-detail-notice"><strong>{product.referencePrice?'Secure checkout':'Price on request'}</strong>
-          <p>{product.referencePrice?'Add this product to your cart or choose Order Now. Checkout checks approved selling price and available quantity before accepting an order.':'Contact Bird Electronics for the final selling price and availability.'}</p>
+        <div className="research-detail-notice"><strong>Available to order</strong>
+          <p>{product.referencePrice?'Choose Order Now or add to your cart. You can place the order even when store confirmation is needed.':'Choose Order Now. Bird Electronics will confirm the final selling price before any payment.'}</p>
         </div>:
-        <span className="detail-status"><CheckCircle size={16}/>{product.stock>0?'Available for ordering':'Currently unavailable'}</span>}
+        <span className="detail-status"><CheckCircle size={16}/>{product.stock>0?'Available for ordering':'Available to order — confirmation required'}</span>}
       <div className="detail-price"><div>{research&&<span className="ref-label">{t('Market reference price')}</span>}
         <strong>{displayPrice?money(displayPrice):t('Contact for price')}</strong></div>
         {!research&&product.oldPrice&&<del>{money(product.oldPrice)}</del>}
