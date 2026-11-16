@@ -25,6 +25,38 @@ export function proxy(request) {
     // continue through the existing public prelaunch policy below.
     return safeHeaders(NextResponse.next());
   }
+  // BIRD_PUBLIC_READ_ONLY_PREVIEW:
+  // Show the real storefront on our Netlify domain, but keep
+  // write operations blocked during launch verification.
+  const pathname = request.nextUrl.pathname;
+  const publicReadApis = [
+    '/api/products',
+    '/api/products/brands',
+    '/api/site-appearance',
+    '/api/v15/products',
+    '/api/v18/options',
+    '/api/v24/checkout-selection',
+    '/api/auth/me',
+    '/api/health',
+    '/api/ready',
+    '/api/v16/status'
+  ];
+
+  const isRead = request.method === 'GET' || request.method === 'HEAD';
+  const isPublicPage =
+    !pathname.startsWith('/api/') &&
+    !pathname.startsWith('/admin') &&
+    pathname !== '/launch' &&
+    pathname !== '/robots.txt';
+
+  if (
+    process.env.NODE_ENV === 'production' &&
+    request.nextUrl.hostname === 'bird-electronics-bd-preview.netlify.app' &&
+    isRead &&
+    (isPublicPage || publicReadApis.includes(pathname))
+  ) {
+    return safeHeaders(NextResponse.next());
+  }
   const action = classifyV16({
     pathname: request.nextUrl.pathname,
     method: request.method,
