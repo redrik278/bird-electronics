@@ -2,6 +2,7 @@ import {NextRequest, NextResponse} from 'next/server';
 import {randomUUID} from 'node:crypto';
 import {mkdir, writeFile} from 'node:fs/promises';
 import path from 'node:path';
+import {getStore} from '@netlify/blobs';
 import {sessionFor, sameOrigin} from '@/lib/auth';
 import {detectUploadedImageType, IMAGE_MAX_BYTES} from '@/lib/admin/v35-upload.mjs';
 
@@ -26,10 +27,18 @@ export async function POST(request:NextRequest){
   const detected=detectUploadedImageType(bytes);
   if(!detected||detected.mime!==file.type)return error('Image file signature does not match the image type',415);
   const filename=`${randomUUID()}.${detected.extension}`;
-  const folder=path.join(process.cwd(),'public','uploads','bird-products');
-  try{
-    await mkdir(folder,{recursive:true});
-    await writeFile(path.join(folder,filename),bytes,{flag:'wx',mode:0o644});
-  }catch{return error('Could not store image locally',503);}
+  try {
+    if (process.env.SITE_ID) {
+      await getStore('bird-product-images').set(filename, file, {
+        metadata: {contentType: detected.mime}
+      });
+    } else {
+      const folder=path.join(process.cwd(),'public','uploads','bird-products');
+      await mkdir(folder,{recursive:true});
+      await writeFile(path.join(folder,filename),bytes,{flag:'wx',mode:0o644});
+    }
+  } catch {
+    return error('Could not save product image',503);
+  }
   return NextResponse.json({ok:true,url:`/uploads/bird-products/${filename}`,size:file.size},{status:201,headers});
 }

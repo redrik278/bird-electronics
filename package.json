@@ -17,6 +17,7 @@
         "catalog:import-research": "node --env-file-if-exists=.env.local scripts/import-research-catalog.mjs"
     },
     "dependencies": {
+        "@netlify/blobs": "^11.1.9",
         "lucide-react": "1.72.0",
         "next": "16.4.6",
         "postgres": "4.1.1",

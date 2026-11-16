@@ -97,3 +97,7 @@ postgres-data/
 *.rar
 *.bak
 *.backup
+
+# Local Netlify folder
+.netlify
+.neon
