@@ -56,6 +56,9 @@ export function proxy(request) {
   if (action === 'block') return safeHeaders(new Response(JSON.stringify({ok:false,code:'PRELAUNCH_ONLY',message:'Ordering and data APIs are not public yet.'}),{status:503,headers:{'Content-Type':'application/json; charset=utf-8'}}));
   return safeHeaders(new Response(PUBLIC_PRELAUNCH_HTML, {status:200,headers:{'Content-Type':'text/html; charset=utf-8'}}));
 }
+
 export const config = {
-  matcher: ['/((?!_next/static|_next/image).*)'],
+  matcher: [
+    '/((?!_next/static|_next/image|favicon.ico|sitemap.xml|robots.txt).*)',
+  ],
 };
