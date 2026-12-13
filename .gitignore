@@ -54,6 +54,7 @@ research/catalog/official-sync-report.json
 .env
 .env.*
 !.env.example
+!backend/.env.production
 *.pem
 *.p12
 *.pfx
