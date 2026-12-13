@@ -7,20 +7,12 @@
         "build": "next build",
         "start": "next start",
         "lint": "eslint src scripts",
-        "admin:create": "node --env-file-if-exists=.env.local scripts/create-admin.mjs",
         "typecheck": "tsc --noEmit",
-        "db:init": "node --env-file-if-exists=.env.local scripts/db-init.mjs",
-        "test:unit": "node scripts/selftest.mjs",
-        "db:release-expired": "node --env-file-if-exists=.env.local scripts/release-expired.mjs",
-        "test:smoke": "node scripts/load-test.mjs",
-        "catalog:audit": "node scripts/audit-research-catalog.mjs",
-        "catalog:import-research": "node --env-file-if-exists=.env.local scripts/import-research-catalog.mjs"
+        "test:unit": "node scripts/selftest.mjs"
     },
     "dependencies": {
-        "@netlify/blobs": "^11.1.9",
         "lucide-react": "1.72.0",
         "next": "16.4.6",
-        "postgres": "4.1.1",
         "react": "19.3.0",
         "react-dom": "19.3.0"
     },

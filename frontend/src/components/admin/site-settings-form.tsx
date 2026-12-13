@@ -2,6 +2,7 @@
 import {useEffect,useState} from 'react';
 import type {FormEvent} from 'react';
 import {defaultPresentation} from '@/lib/admin/v34.mjs';
+import {apiFetch} from '@/lib/api-client';
 type Content={announcementLeft:string;announcementRight:string;brandTagline:string;footerDescription:string};
 const fields:[keyof Content,string,string][]=[
  ['announcementLeft','Top announcement · left','Shown on the left of the existing announcement bar'],
@@ -12,13 +13,13 @@ const fields:[keyof Content,string,string][]=[
 export function SiteSettingsForm(){
  const [form,setForm]=useState<Content>({...defaultPresentation});
  const [loading,setLoading]=useState(true),[saving,setSaving]=useState(false),[notice,setNotice]=useState(''),[error,setError]=useState('');
- useEffect(()=>{let active=true;fetch('/api/admin/site-settings',{cache:'no-store'})
+ useEffect(()=>{let active=true;apiFetch('/api/admin/site-settings')
    .then(async r=>{const v=await r.json();if(!r.ok)throw new Error(v.error||'Load failed');return v;})
-   .then(v=>{if(active){setForm(v.presentation);setLoading(false);}})
+   .then(v=>{if(active){setForm({...defaultPresentation,...(v.presentation||{})});setLoading(false);}})
    .catch(e=>{if(active){setLoading(false);setError(e.message);}});
    return()=>{active=false;};},[]);
  async function save(e:FormEvent){e.preventDefault();setSaving(true);setError('');setNotice('');
-  try{const response=await fetch('/api/admin/site-settings',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(form)});
+  try{const response=await apiFetch('/api/admin/site-settings',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({presentation:form})});
   const result=await response.json();if(!response.ok)throw new Error(result.error||'Save failed');
   setNotice('Changes saved. Refresh the storefront to see the new header and footer text.');}
   catch(e){setError(e instanceof Error?e.message:'Save failed');}finally{setSaving(false);}}

@@ -6,6 +6,7 @@ import type {Product} from '@/lib/catalog-shared';
 import {categories} from '@/lib/catalog-shared';
 import {usePreferences} from './presentation-preferences';
 import {ProductCard} from './product-card';
+import {apiUrl} from '@/lib/api-base';
 import {SlidersHorizontal,Search,ChevronLeft,ChevronRight} from 'lucide-react';
 // Reuse recent catalog responses when customers revisit filters. Bounded in-memory only.
 // Never cache orders, payment information, inventory approval or other checkout data here.
@@ -47,7 +48,7 @@ export function CatalogGrid({products:initial,initialCategory='',initialQuery=''
    setLoading(true);
    const timeout=setTimeout(async()=>{
      try{
-       const res=await fetch('/api/products?'+key,{signal:controller.signal});
+       const res=await fetch(apiUrl('/api/products?'+key),{signal:controller.signal,cache:'no-store'});
        if(!res.ok)throw new Error('Catalog unavailable');
        const result=await res.json();
        const nextProducts=Array.isArray(result.products)?result.products:[];
@@ -76,7 +77,7 @@ export function CatalogGrid({products:initial,initialCategory='',initialQuery=''
    const requestedCategory=category;
    if(loadedForCategory.current.has(requestedCategory)||brandsRequest.current)return;
    const controller=new AbortController();brandsRequest.current=controller;
-   fetch('/api/products/brands?category='+encodeURIComponent(requestedCategory),{signal:controller.signal})
+   fetch(apiUrl('/api/products/brands?category='+encodeURIComponent(requestedCategory)),{signal:controller.signal,cache:'no-store'})
      .then(r=>r.ok?r.json():Promise.reject(new Error('Brand list unavailable')))
      .then((data:{brands?:string[]})=>{
        if(!controller.signal.aborted&&Array.isArray(data.brands)){

@@ -1,0 +1,10 @@
+.venv/
+.venv-workers/
+.venv-cli/
+.wrangler/
+python_modules/
+__pycache__/
+.pytest_cache/
+.env
+.dev.vars
+*.pyc

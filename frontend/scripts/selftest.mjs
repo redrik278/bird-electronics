@@ -6,11 +6,11 @@ function walk(dir){for(const d of fs.readdirSync(dir,{withFileTypes:true})){cons
 walk(path.join(root,'src'));
 function load(name,requireFn){const fp=path.join(root,'src','lib',name+'.ts');const js=ts.transpileModule(fs.readFileSync(fp,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true,resolveJsonModule:true}}).outputText;const exports={};vm.runInNewContext(js,{exports,require:requireFn||createRequire(fp),console,process:{env:{},cwd:()=>root},Intl,Date,Set,Buffer},{filename:fp});return exports;}
 const shared=load('catalog-shared');
-const catalog=load('catalog',name=>name==='./db'
- ? {databaseEnabled:()=>false,db:()=>{throw Error('Database should not be used for demo tests')}}
- : name==='./catalog-shared' ? shared : require(name));
+const localModules=name=>name==='./api-base'?{backendApiUrl:()=>''}:name==='./catalog-shared'?shared:require(name);
+const catalog=load('catalog',localModules);
 const store=load('store');
-const admin=load('admin',name=>name==='./auth'?{sessionFor:async()=>null}:name==='./catalog-shared'?shared:require(name));
+const adminRequire=createRequire(path.join(root,'src','lib','admin.ts'));
+const admin=load('admin',name=>name==='./catalog-shared'?shared:adminRequire(name));
 assert.ok(shared.demoProducts.length>=100,'Expected 100+ researched appliance SKUs');
 assert.ok(shared.categories.length>=30);
 assert.ok(shared.demoProducts.every(p=>p.catalogStatus==='research'&&p.stock===0&&p.price===0&&p.sourceUrl),'Research products must be inactive for sales and sourced');
@@ -29,8 +29,7 @@ const synthetic=Array.from({length:3000},(_,i)=>({id:'market-test-'+i,slug:'synt
  brand:'Haier',model:'TEST'+i,modelKey:'haier:test'+i,category:'air-conditioners',price:0,
  stock:0,referencePrice:30000+i,catalogStatus:'research',specs:{Model:'TEST'+i},short:'Test fixture',emoji:'🏠',accent:'#e8f0f3',featured:false,sourceUrl:'https://example.com/product/'+i}));
 const fakeFs={statSync:()=>({mtimeMs:123}),readFileSync:()=>JSON.stringify(synthetic)};
-const bulk=load('catalog',name=>name==='./db'?{databaseEnabled:()=>false,db:()=>{throw Error('DB not expected')}}:
- name==='./catalog-shared'?shared:name==='node:fs'?fakeFs:require(name));
+const bulk=load('catalog',name=>name==='./api-base'?{backendApiUrl:()=>''}:name==='./catalog-shared'?shared:name==='node:fs'?fakeFs:require(name));
 const page=await bulk.listProducts({category:'air-conditioners',brand:'Haier',limit:24,offset:48});
 assert.equal(page.length,24,'Bulk research index must paginate 24 models');
 assert.ok(page.every(p=>p.price===0&&p.stock===0&&p.catalogStatus==='research'),'Bulk candidates must not be sellable');

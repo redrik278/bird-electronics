@@ -2,7 +2,6 @@
 'use client';
 import Link from 'next/link';
 import {memo,useState} from 'react';
-import {CART_EVENT,addItem,readCart,writeCart} from '@/lib/v19/request-cart.mjs';
 import {Heart,GitCompareArrows,ShoppingCart,Check,ArrowUpRight,ArrowRight} from 'lucide-react';
 import {categories} from '@/lib/catalog-shared';
 import type {Product} from '@/lib/catalog-shared';
@@ -25,16 +24,9 @@ const QuickActions=memo(function QuickActions({id}:{id:string}){
   <button type="button" aria-label="Compare products" onClick={()=>toggleCompare(id)}>{compare.includes(id)?<Check size={17}/>:<GitCompareArrows size={17}/>}</button>
  </div>;
 });
-const AddCartButton=memo(function AddCartButton({slug,title}:{slug:string;title:string}){
- const {notify}=useStore();
- const addToCart=()=>{
-  try{
-   const next=addItem(readCart(window.localStorage),{slug,title});
-   writeCart(window.localStorage,next);
-   window.dispatchEvent(new Event(CART_EVENT));
-   notify('Added to cart');
-  }catch(error){notify(error instanceof Error?error.message:'Unable to add this product to the cart');}
- };
+const AddCartButton=memo(function AddCartButton({id,title}:{id:string;title:string}){
+ const {add}=useStore();
+ const addToCart=()=>add(id);
  return <button type="button" className="add-circle" aria-label={'Add '+title+' to cart'} title="Add to cart" onClick={addToCart}><ShoppingCart size={17} aria-hidden="true"/></button>;
 });
 function ProductCardImpl({product}:{product:Product}){
@@ -49,7 +41,7 @@ function ProductCardImpl({product}:{product:Product}){
     <div className="price-row appliance-price">{research?<div><span className="ref-label">{t("Market reference price")}</span><strong>{product.referencePrice?money(product.referencePrice):t('Ask for pricing')}</strong></div>:<strong>{product.price?money(product.price):t('Price on request')}</strong>}</div>
     <div className="product-bottom">
      {research?<a className="details-mini" href={'/product/'+product.slug} aria-label={'View '+product.title}><ArrowRight size={18}/></a>:<span className="stock-pill"><span/>{product.stock>0?t('In stock'):t('Unavailable')}</span>}
-     <AddCartButton slug={product.slug} title={product.title}/>
+     <AddCartButton id={product.id} title={product.title}/>
     </div>
    </div>
  </article>;

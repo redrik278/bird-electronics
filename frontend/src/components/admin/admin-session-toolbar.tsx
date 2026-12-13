@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import {useState} from 'react';
 import {LayoutDashboard,LogOut} from 'lucide-react';
+import {apiFetch,clearSession} from '@/lib/api-client';
 
 export function AdminSessionToolbar(){
   const [signingOut,setSigningOut]=useState(false);
@@ -10,7 +11,8 @@ export function AdminSessionToolbar(){
     if(signingOut)return;
     setSigningOut(true);setError('');
     try{
-      const response=await fetch('/api/auth/logout',{method:'POST',credentials:'same-origin',cache:'no-store'});
+      const response=await apiFetch('/api/auth/logout',{method:'POST'});
+      clearSession();
       if(!response.ok)throw new Error('Sign out failed. Please try again.');
       // Full navigation clears authenticated RSC/client state after cookie removal.
       window.location.replace('/login');

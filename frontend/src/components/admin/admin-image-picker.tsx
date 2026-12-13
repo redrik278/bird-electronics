@@ -1,5 +1,6 @@
 'use client';
 import {useState} from 'react';
+import {apiFetch} from '@/lib/api-client';
 import styles from './admin-image-picker.module.css';
 
 export function AdminImagePicker({initial='',name,onChange}:{initial?:string|null;name?:string;onChange?:(value:string)=>void}){
@@ -14,11 +15,12 @@ export function AdminImagePicker({initial='',name,onChange}:{initial?:string|nul
   if(!file||!rights||busy)return;
   setBusy(true);setNotice('');
   try{
-   const body=new FormData();body.append('photo',file);body.append('rightsConfirmed','true');
-   const response=await fetch('/api/admin/v35/upload',{method:'POST',credentials:'same-origin',body});
-   const data=await response.json();
-   if(!response.ok||typeof data.url!=='string')throw new Error(data.error||'Upload unsuccessful');
-   setReference(data.url);onChange?.(data.url);setSuccess(true);setFile(null);
+   const ticketResponse=await apiFetch('/api/admin/media/uploads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({contentType:file.type,contentLength:file.size})});
+   const ticket=await ticketResponse.json();
+   if(!ticketResponse.ok||typeof ticket.uploadUrl!=='string'||typeof ticket.publicUrl!=='string')throw new Error(ticket.error||'Upload unsuccessful');
+   const stored=await fetch(ticket.uploadUrl,{method:ticket.method||'PUT',headers:ticket.headers,body:file});
+   if(!stored.ok)throw new Error('The photo store rejected this file.');
+   setReference(ticket.publicUrl);onChange?.(ticket.publicUrl);setSuccess(true);setFile(null);
    setNotice('Photo uploaded. Save the product or click Save image to apply it.');
   }catch(e){setNotice(e instanceof Error?e.message:'Could not upload this photo');}
   finally{setBusy(false);}
@@ -33,6 +35,6 @@ export function AdminImagePicker({initial='',name,onChange}:{initial?:string|nul
   <label className={styles.rights}><input type="checkbox" checked={rights} onChange={e=>setRights(e.currentTarget.checked)}/>I own this image or have permission to use it on Bird Electronics.</label>
   <button type="button" disabled={!file||!rights||busy} onClick={()=>{void upload();}}>{busy?'Uploading…':'Upload selected image'}</button>
   {notice&&<p className={success?styles.message:styles.notice} role="status">{notice}</p>}
-  {reference.startsWith('/uploads/bird-products/')&&<div className={styles.preview}><img src={reference} alt="Uploaded product preview"/>Stored locally. This path is used when you save the product.</div>}
+  {reference.startsWith('https://')&&<div className={styles.preview}><img src={reference} alt="Uploaded product preview"/>Saved as an HTTPS photo address. Apply it when you save the product.</div>}
  </div>;
 }

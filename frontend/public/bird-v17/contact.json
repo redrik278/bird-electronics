@@ -1,8 +1,0 @@
-{
-  "store":"Bird Electronics",
-  "streetAddress":"455 DIT Road, TV Center, West Rampura, Dhaka, Bangladesh",
-  "whatsappNumbers":["01909-361422","01409-844306"],
-  "imoNumbers":["01909-361422","01409-844306"],
-  "imoOfficialProfileUrl":"",
-  "note":"imo's official help documents sharing a personal imo profile link/QR. Set imoOfficialProfileUrl to the actual shared imo account link; do not invent a numbered imo deep link."
-}

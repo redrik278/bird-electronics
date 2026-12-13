@@ -4,6 +4,11 @@ const nextConfig:NextConfig={
   // before activating Cache Components in a future distributed deployment.
   cacheComponents:false,
   poweredByHeader:false,
+  async rewrites(){
+    const api=(process.env.API_URL||process.env.NEXT_PUBLIC_API_URL||'').replace(/\/$/,'');
+    if(!api)return [];
+    return [{source:'/api/:path*',destination:`${api}/api/:path*`}];
+  },
   async headers(){return [{source:'/(.*)',headers:[
     {key:'X-Content-Type-Options',value:'nosniff'},
     {key:'Referrer-Policy',value:'strict-origin-when-cross-origin'},

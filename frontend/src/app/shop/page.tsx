@@ -4,6 +4,7 @@ import {listProducts} from '@/lib/catalog';
 import {CatalogGrid} from '@/components/catalog-grid';
 import {Translate} from '@/components/presentation-preferences';
 export const metadata:Metadata={title:'Home appliances in Bangladesh'};
+export const dynamic='force-dynamic';
 export default async function Shop({searchParams}:{searchParams:Promise<{q?:string;maxPrice?:string;brand?:string}>}){
  const {q='',maxPrice='',brand=''}=await searchParams;
  const products=await listProducts({limit:24,q:q.slice(0,100),brand:brand.slice(0,80),maxPrice:Number(maxPrice)||undefined});

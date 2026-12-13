@@ -1,6 +1,4 @@
-import type {NextRequest} from 'next/server';
-import {brandAllowed} from './catalog-shared';import {sessionFor} from './auth';import {isUploadedProductPhoto} from './admin/v35-upload.mjs';
-export async function isAdmin(req:NextRequest){const identity=await sessionFor(req);return identity?.role==='admin';}
+import {brandAllowed} from './catalog-shared';import {isUploadedProductPhoto} from './admin/v35-upload.mjs';
 export function validateProduct(b:Record<string,unknown>){
  const title=String(b.title||'').trim(),slug=String(b.slug||'').trim(),brand=String(b.brand||'').trim(),category=String(b.category||'').trim();const price=Number(b.price),stock=Number(b.stock),oldPrice=b.oldPrice==null?null:Number(b.oldPrice);
  if(title.length<3||title.length>200||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||slug.length>180||brand.length<1||brand.length>100||category.length<2||category.length>50||!Number.isSafeInteger(price)||price<0||price>99999999||!Number.isSafeInteger(stock)||stock<0||stock>1000000||(oldPrice!==null&&(!Number.isSafeInteger(oldPrice)||oldPrice<0)))throw new Error('Invalid product fields. Check title, slug, brand, category, price and stock.');

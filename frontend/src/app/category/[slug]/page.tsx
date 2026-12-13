@@ -7,6 +7,7 @@ import {unstable_cache} from 'next/cache';
 import {Translate} from '@/components/presentation-preferences';
 // Category listings contain public catalog data only. Cache the first page briefly;
 // checkout always rechecks live prices and availability against PostgreSQL.
+export const dynamic='force-dynamic';
 const cachedCategoryProducts=unstable_cache(
   async (slug:string,query:string,maxPrice?:number)=>listProducts({category:slug,q:query,limit:24,maxPrice}),
   ['bird-category-list-v28'],

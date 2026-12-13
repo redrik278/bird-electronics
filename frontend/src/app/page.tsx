@@ -1,7 +1,7 @@
 /* bird-v40 localized customer interface */
 import Link from 'next/link';
 import {ArrowUpRight,ArrowRight,ShieldCheck,Truck,Headset,RefreshCcw,SlidersHorizontal,HeartHandshake} from 'lucide-react';
-import {categories,listProducts,getResearchProducts} from '@/lib/catalog';
+import {categories,listProducts} from '@/lib/catalog';
 import {ProductCard,SectionHeading} from '@/components/product-card';
 import {Translate} from '@/components/presentation-preferences';
 import {ShopBySpace} from '@/components/shop-by-space';
@@ -27,7 +27,7 @@ export default async function Home(){
  const [curated,hero]=await Promise.all([listProducts({limit:100}),getInstantHero()]);
  const selection=(slug:string,count:number)=>curated.filter(p=>p.category===slug).slice(0,count);
  // Brand navigation is derived only from models represented in the catalog; no partner claims.
- const atelierItems=getResearchProducts();
+ const atelierItems=curated;
  const brandMap = new Map<string, {name:string;modelCount:number;categories:Set<string>}>();
  for (const p of atelierItems) {
   const label=String(p.brand||'').trim();

@@ -18,8 +18,6 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run test:unit
-      - run: npm run catalog:audit
       - run: node scripts/release-code-check.mjs
-      - run: node scripts/release-catalog-audit.mjs
       - run: npx tsc --noEmit
       - run: npm run build

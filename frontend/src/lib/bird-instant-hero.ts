@@ -1,7 +1,6 @@
 import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
-import {databaseEnabled,db} from '@/lib/db';
-import {readHeroCacheManifest,resolveHeroPhoto} from '@/lib/bird-hero-photo.mjs';
+import {listProducts} from '@/lib/catalog';
 
 /** Server-side first paint for the homepage hero: no hydration-time DOM swap or client fetch. */
 export type InstantHeroSlide={
@@ -48,33 +47,17 @@ function config(){
 }
 export async function getInstantHero():Promise<{slides:InstantHeroSlide[];rotationSeconds:number}>{
  const settings=config();
- const root=process.cwd();
- const cached=readHeroCacheManifest(root);
- if(databaseEnabled()){
-  try{
-   const rows=await db()`SELECT id::text,title,brand,model,category,image_url
-      FROM v15_products WHERE active=TRUE AND stock_available>0 AND price_bdt>0
-        AND image_rights_verified AND warranty_verified AND supplier_verified
-        AND image_url IS NOT NULL AND BTRIM(image_url)<>''
-      ORDER BY CASE WHEN image_url LIKE '/uploads/bird-products/%' THEN 0 ELSE 1 END, brand,title LIMIT 150`;
-   const withPhotos=[...rows].filter(row=>Boolean(resolveHeroPhoto(root,row.image_url,cached)));
-   if(withPhotos.length){
-    const selected=withPhotos.sort((a,b)=>{
-     const aidx=settings.ids.indexOf(String(a.id)),bidx=settings.ids.indexOf(String(b.id));
-     return (aidx===-1?100:aidx)-(bidx===-1?100:bidx);
-    }).slice(0,4);
-    const productSlides:InstantHeroSlide[]=selected.map(row=>{
-     const label=String(row.title||'Home appliance');
-     const photo=resolveHeroPhoto(root,row.image_url,cached)!;
-     return {id:String(row.id),label,eyebrow:'Approved store inventory',
-      description:String(row.brand||'Bird Electronics')+(row.model?' · '+String(row.model):''),
-      href:'/v15-checkout',image:photo,alt:`Product image: ${label}`,
-      imageLabel:'Product image',kind:'product' as const};
-    });
-    const extras=categorySlides(settings.categories).slice(0,Math.max(1,5-productSlides.length));
-    return {rotationSeconds:settings.seconds,slides:[...productSlides,...extras]};
-   }
-  }catch{/* A failed database connection still renders an immediate, honest category hero. */}
- }
+ try{
+  const products=await listProducts({limit:12});
+  const photos=products.filter(product=>product.catalogStatus==='store'&&product.image).slice(0,4);
+  if(photos.length){
+   const productSlides:InstantHeroSlide[]=photos.map(product=>({
+    id:product.id,label:product.title,eyebrow:product.brand,description:product.short||product.brand,
+    href:'/product/'+product.slug,image:product.image||null,alt:product.title,imageLabel:'Product image',kind:'product'
+   }));
+   const extras=categorySlides(settings.categories).slice(0,Math.max(1,5-productSlides.length));
+   return {rotationSeconds:settings.seconds,slides:[...productSlides,...extras]};
+  }
+ }catch{/* Category slides still render when the catalog API is quiet. */}
  return {rotationSeconds:settings.seconds,slides:categorySlides(settings.categories)};
 }

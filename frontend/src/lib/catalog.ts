@@ -1,7 +1,7 @@
 /** Server-only product data access. Never import into a Client Component. */
 import fs from 'node:fs';
 import path from 'node:path';
-import { db, databaseEnabled } from './db';
+import { backendApiUrl } from './api-base';
 import { categories, demoProducts, brandAllowed } from './catalog-shared';
 import type { Product, CategorySlug } from './catalog-shared';
 export { categories, demoProducts, taka } from './catalog-shared';
@@ -42,43 +42,6 @@ export function getResearchProducts():Product[]{
 /** Match the public research reference to its merchant-owned v15 row by ORIGINAL research identity.
  * The returned object intentionally retains its research status (and cannot become a purchasable
  * legacy product simply because an admin edited descriptive content). Never expose supplier data. */
-function researchIdentity(p:Product){
- if(!p.model?.trim())return '';
- const brand=p.brand.normalize('NFKC').trim().replace(/\s+/g,' ').toLowerCase();
- const model=p.model.trim().toLowerCase().replace(/\s+/g,' ');
- const category=p.category.normalize('NFKC').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,120);
- return `${brand}|${model}|${category}`;
-}
-async function withMerchantContent(items:Product[]):Promise<Product[]>{
- if(!databaseEnabled()||!items.length)return items;
- const keys=[...new Set(items.filter(p=>p.catalogStatus==='research').map(researchIdentity).filter(Boolean))];
- if(!keys.length)return items;
- try{
-  const rows=await db()`SELECT research_key,title,brand,model,category,short_description,full_description,
-   specifications,gallery_images,image_url,image_rights_verified,badge,featured,
-   seo_title,seo_description,warranty_details,delivery_notes FROM v15_products
-   WHERE research_key=ANY(${keys})`;
-  const overrides=new Map<string,Record<string,unknown>>();
-  for(const row of rows)overrides.set(String(row.research_key),row);
-  return items.map(item=>{
-   if(item.catalogStatus!=='research')return item;
-   const row=overrides.get(researchIdentity(item));if(!row)return item;
-   const specs=(row.specifications||{}) as Record<string,string>;
-   const approved=Boolean(row.image_rights_verified);
-   return {...item,
-    title:String(row.title||item.title),brand:String(row.brand||item.brand),
-    model:String(row.model||item.model),category:(String(row.category||item.category)) as CategorySlug,
-    short:String(row.short_description||item.short),
-    specs:Object.keys(specs).length?specs:item.specs,
-    image:approved&&row.image_url?String(row.image_url):item.image,
-    gallery:approved&&Array.isArray(row.gallery_images)?row.gallery_images.filter((x:unknown)=>typeof x==='string') as string[]:undefined,
-    fullDescription:String(row.full_description||''),warrantyDetails:String(row.warranty_details||''),
-    deliveryNotes:String(row.delivery_notes||''),seoTitle:String(row.seo_title||''),
-    seoDescription:String(row.seo_description||''),badge:String(row.badge||item.badge||'')};
-  });
- }catch{return items;} // Safe fallback during migration or database downtime.
-}
-
 function sortProducts(items:Product[],sort?:string){
  if(sort==='price-asc')return items.sort((a,b)=>(a.price||a.referencePrice||Number.MAX_SAFE_INTEGER)-(b.price||b.referencePrice||Number.MAX_SAFE_INTEGER));
  if(sort==='price-desc')return items.sort((a,b)=>(b.price||b.referencePrice||0)-(a.price||a.referencePrice||0));
@@ -90,87 +53,51 @@ export function getResearchBrands(category=''){
  .filter(Boolean).sort((a,b)=>a.localeCompare(b));
 }
 
+function fromApiProduct(row:Record<string,unknown>):Product{
+ return {id:String(row.id),slug:String(row.slug),title:String(row.title),brand:String(row.brand),category:String(row.category) as CategorySlug,price:Number(row.price),oldPrice:row.oldPrice==null?undefined:Number(row.oldPrice),stock:Number(row.stock),featured:Boolean(row.featured),badge:row.badge?String(row.badge):undefined,short:String(row.short??''),emoji:String(row.emoji??'📦'),accent:String(row.accent??'#e3edf2'),specs:(row.specs??{}) as Record<string,string>,image:row.image?String(row.image):undefined,catalogStatus:'store'};
+}
+async function listFromApi(filters:CatalogFilters):Promise<Product[]>{
+ const {category='',q='',brand='',maxPrice,sort='latest',limit=48,offset=0}=filters;
+ const safeLimit=Math.min(60,Math.max(1,limit)),safeOffset=Math.max(0,offset);
+ const params=new URLSearchParams({page:String(Math.floor(safeOffset/safeLimit)+1),limit:String(safeLimit),sort:sort||'latest',q:q.slice(0,100),category:category.slice(0,50),brand:brand.slice(0,50)});
+ if(maxPrice&&maxPrice>0)params.set('maxPrice',String(maxPrice));
+ const response=await fetch(`${backendApiUrl()}/api/products?${params}`,{cache:'no-store'});
+ if(!response.ok)throw new Error('Catalog API unavailable');
+ const body=await response.json() as {products?:Record<string,unknown>[]};
+ return (body.products||[]).map(fromApiProduct);
+}
 export async function listProducts(filters:CatalogFilters={}):Promise<Product[]>{
  const {category='',q='',brand='',maxPrice,sort='latest',limit=48,offset=0}=filters;
  const safeLimit=Math.min(500,Math.max(1,limit)),safeOffset=Math.max(0,offset),term=q.trim().toLowerCase();
- if(!databaseEnabled()){
-  const matches=getResearchProducts().filter(p=>(!category||p.category===category)&&(!brand||p.brand.toLowerCase()===brand.toLowerCase())
+ if(backendApiUrl()){
+  try{return await listFromApi(filters);}catch(error){console.error('Sellable catalog API unavailable',error instanceof Error?error.message:'unknown');return [];}
+ }
+ const matches=getResearchProducts().filter(p=>(!category||p.category===category)&&(!brand||p.brand.toLowerCase()===brand.toLowerCase())
   &&(!maxPrice||((p.price||p.referencePrice||0)>0&&(p.price||p.referencePrice||0)<=maxPrice))
   &&(!term||[p.title,p.brand,p.category,p.short,Object.values(p.specs).join(' ')].join(' ').toLowerCase().includes(term)));
-  return sortProducts(matches,sort).slice(safeOffset,safeOffset+safeLimit);
- }
- // Live stock remains a distinct, server-validated table: research models are never saleable.
- try {
- const sql=db();const termLike=`%${q.trim()}%`;
- const counts=await sql`SELECT count(*)::integer AS total FROM products WHERE active=true AND lower(trim(brand)) !~ '^(singer|rangs)([[:space:]]|$)'
- AND (${category}='' OR category_slug=${category})
- AND (${brand}='' OR lower(brand)=lower(${brand}))
- AND (${maxPrice??null}::integer IS NULL OR price_bdt<=${maxPrice??null})
- AND (${q.trim()}='' OR title ILIKE ${termLike} OR brand ILIKE ${termLike} OR short_description ILIKE ${termLike})`;
- const realTotal=Number(counts[0]?.total||0);
- let live:Product[]=[];
- if(safeOffset<realTotal){
-  const rows=await sql`SELECT id::text,slug,title,brand,category_slug AS category,price_bdt AS price,
- compare_at_bdt AS old_price,stock,featured,badge,short_description AS short,
- emoji,accent,specifications AS specs,image_url AS image
- FROM products WHERE active=true AND lower(trim(brand)) !~ '^(singer|rangs)([[:space:]]|$)'
- AND (${category}='' OR category_slug=${category})
- AND (${brand}='' OR lower(brand)=lower(${brand}))
- AND (${maxPrice??null}::integer IS NULL OR price_bdt<=${maxPrice??null})
- AND (${q.trim()}='' OR title ILIKE ${termLike} OR brand ILIKE ${termLike} OR short_description ILIKE ${termLike})
- ORDER BY
- CASE WHEN ${sort}='price-asc' THEN price_bdt END ASC NULLS LAST,
- CASE WHEN ${sort}='price-desc' THEN price_bdt END DESC NULLS LAST,
- CASE WHEN ${sort}='name' THEN title END ASC NULLS LAST,
- created_at DESC
- LIMIT ${safeLimit} OFFSET ${safeOffset}`;
-  live=rows.map(rowToProduct);
- }
- if(live.length>=safeLimit)return live;
- // Independent research reference catalog appended after genuine Bird stock products.
- const refOffset=Math.max(0,safeOffset-realTotal);
- const matches=getResearchProducts().filter(p=>(!category||p.category===category)&&(!brand||p.brand.toLowerCase()===brand.toLowerCase())
-  &&(!maxPrice||((p.referencePrice||0)>0&&(p.referencePrice||0)<=maxPrice))
-  &&(!term||[p.title,p.brand,p.category,p.short,Object.values(p.specs).join(' ')].join(' ').toLowerCase().includes(term)));
- return live.concat(await withMerchantContent(sortProducts(matches,sort).slice(refOffset,refOffset+safeLimit-live.length)));
- } catch (error) {
-  // Serve reference-only models rather than crash customer product browsing.
-  // No unverified model becomes purchasable through this fallback.
-  console.error('Catalog database lookup failed; reference-only fallback used',error instanceof Error?error.name:'unknown');
-  const matches=getResearchProducts().filter(p=>(!category||p.category===category)&&(!brand||p.brand.toLowerCase()===brand.toLowerCase())
-   &&(!maxPrice||((p.referencePrice||0)>0&&(p.referencePrice||0)<=maxPrice))
-   &&(!term||[p.title,p.brand,p.category,p.short,Object.values(p.specs||{}).join(' ')].join(' ').toLowerCase().includes(term)));
-  return sortProducts(matches,sort).slice(safeOffset,safeOffset+safeLimit);
- }
+ return sortProducts(matches,sort).slice(safeOffset,safeOffset+safeLimit);
 }
 export async function getProduct(slug:string):Promise<Product|undefined>{
- // Never make browsing a research model depend on a healthy inventory DB.
- // Selling eligibility is checked separately by v15 checkout against verified stock.
- const reference=getResearchProducts().find(p=>p.slug===slug);
- if(!databaseEnabled())return reference;
- try {
-  const rows=await db()`SELECT id::text,slug,title,brand,category_slug AS category,price_bdt AS price,compare_at_bdt AS old_price,stock,featured,badge,short_description AS short,emoji,accent,specifications AS specs,image_url AS image FROM products WHERE slug=${slug} AND active=true AND lower(trim(brand)) !~ '^(singer|rangs)([[:space:]]|$)' LIMIT 1`;
-  if(rows[0])return rowToProduct(rows[0]);
-  return reference?(await withMerchantContent([reference]))[0]:undefined;
- } catch (error) {
-  console.error('Product catalog database lookup failed; research fallback used',error instanceof Error?error.name:'unknown');
-  return reference;
+ if(backendApiUrl()){
+  try{
+   const response=await fetch(`${backendApiUrl()}/api/products/${encodeURIComponent(slug)}`,{cache:'no-store'});
+   if(response.status===404)return undefined;
+   if(!response.ok)return undefined;
+   return fromApiProduct(await response.json() as Record<string,unknown>);
+  }catch(error){console.error('Product API unavailable',error instanceof Error?error.message:'unknown');return undefined;}
  }
+ return getResearchProducts().find(p=>p.slug===slug);
 }
 
-function rowToProduct(r:Record<string,unknown>):Product{
- return {id:String(r.id),slug:String(r.slug),title:String(r.title),brand:String(r.brand),category:String(r.category) as CategorySlug,price:Number(r.price),oldPrice:r.old_price==null?undefined:Number(r.old_price),stock:Number(r.stock),featured:Boolean(r.featured),badge:r.badge?String(r.badge):undefined,short:String(r.short??''),emoji:String(r.emoji??'📦'),accent:String(r.accent??'#e3edf2'),specs:(r.specs??{}) as Record<string,string>,image:r.image?String(r.image):undefined,catalogStatus:'store'};
-}
-
-/** Live storefront brands plus research-only brands, both filtered by category. */
+/** Brands for the shop filters. The API list is used when the storefront is pointed at FastAPI. */
 export async function getCatalogBrands(category=''):Promise<string[]>{
- const names=new Set(getResearchBrands(category));
- if(databaseEnabled()){
-  try { const rows=await db()`SELECT DISTINCT brand FROM products WHERE active=true
-   AND lower(trim(brand)) !~ '^(singer|rangs)([[:space:]]|$)'
-   AND (${category}='' OR category_slug=${category})`;
-  for(const row of rows){const name=String(row.brand||'');if(name&&brandAllowed(name))names.add(name);}
-  } catch { /* Research brands remain available during DB interruptions. */ }
+ if(backendApiUrl()){
+  try{
+   const response=await fetch(`${backendApiUrl()}/api/products/brands?category=${encodeURIComponent(category)}`,{cache:'no-store'});
+   if(!response.ok)return [];
+   const body=await response.json() as {brands?:string[]};
+   return body.brands||[];
+  }catch{return [];}
  }
- return [...names].sort((a,b)=>a.localeCompare(b));
+ return getResearchBrands(category);
 }
