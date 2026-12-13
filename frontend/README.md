@@ -25,6 +25,6 @@ Set these environment variables for Production and Preview:
 | `NEXT_PUBLIC_SHIPPING_OUTSIDE_BDT` | Whole taka, for example `150` |
 | `API_URL` | Same origin as `NEXT_PUBLIC_API_URL`, used by the server rewrite |
 
-Product photos are uploaded from the admin screen to Cloudflare R2 through the API. Configure the R2 variables on the API, not on Vercel.
+The storefront displays images from `NEXT_PUBLIC_ASSET_BASE_URL`. The API uploads those files to the public Neon bucket `assets`. Do not put the storage key on Vercel.
 
-Category icons, room photos, and brand logos are not in this folder. The copies for a later R2 upload are in `backup/frontend-public` at the repository root.
+Category icons, room photos, and brand logos are not in this folder. The copies for a later upload are in `backup/frontend-public` at the repository root.

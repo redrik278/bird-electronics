@@ -8,6 +8,7 @@ import {ShopBySpace} from '@/components/shop-by-space';
 import {BrandAtelier, type AtelierBrand} from '@/components/brand-atelier';
 import {BirdInstantHero} from '@/components/bird-instant-hero';
 import {getInstantHero} from '@/lib/bird-instant-hero';
+import {assetUrl} from '@/lib/asset-base';
 function CategoryIcon({slug}:{slug:string}) {
   // Realistic local appliance cutouts, rendered with the page — no DOM replacement or emoji overlays.
   const imageName = ({
@@ -17,7 +18,7 @@ function CategoryIcon({slug}:{slug:string}) {
     blenders:'blenders-mixers',
     freezers:'deep-freezers'
   } as Record<string,string>)[slug] || slug;
-  return <span className="cat-icon cat-icon-media" aria-hidden="true"><img src={`/bird-v30/icons/${imageName}.webp`} alt="" width={1024} height={1024} loading="lazy" decoding="async"/></span>;
+  return <span className="cat-icon cat-icon-media" aria-hidden="true"><img src={assetUrl(`/bird-v30/icons/${imageName}.webp`)} alt="" width={1024} height={1024} loading="lazy" decoding="async"/></span>;
 }
 /* bird-v41: immediate server-rendered hero */
 // Always render against the live production configuration instead of baking in
@@ -53,7 +54,7 @@ export default async function Home(){
 
  return <>
   <div className="container home-top"><div className="hero-grid appliance-hero-grid"><BirdInstantHero slides={hero.slides} rotationSeconds={hero.rotationSeconds}/>
-  <div className="side-heroes"><Link className="side-hero side-hero-top" href="/category/televisions"><div><span><Translate k={"BRILLIANT ENTERTAINMENT"}/></span><h2><Translate k="Smart TVs for"/><br/><Translate k="every space."/></h2><b><Translate k="Explore TVs"/> <ArrowUpRight size={16}/></b></div><span className="side-art side-art-media" aria-hidden="true"><img src="/bird-v30/icons/televisions.webp" alt="" width={900} height={900} loading="eager" decoding="async"/></span></Link><Link className="side-hero side-hero-bottom" href="/category/air-conditioners"><div><span><Translate k={"REFRESH YOUR SPACE"}/></span><h2><Translate k="Feel the"/><br/><Translate k="difference."/></h2><b><Translate k="Shop AC models"/> <ArrowUpRight size={16}/></b></div><span className="side-art side-art-media" aria-hidden="true"><img src="/bird-v30/icons/air-conditioners.webp" alt="" width={900} height={900} loading="eager" decoding="async"/></span></Link></div></div></div>
+  <div className="side-heroes"><Link className="side-hero side-hero-top" href="/category/televisions"><div><span><Translate k={"BRILLIANT ENTERTAINMENT"}/></span><h2><Translate k="Smart TVs for"/><br/><Translate k="every space."/></h2><b><Translate k="Explore TVs"/> <ArrowUpRight size={16}/></b></div><span className="side-art side-art-media" aria-hidden="true"><img src={assetUrl('/bird-v30/icons/televisions.webp')} alt="" width={900} height={900} loading="eager" decoding="async"/></span></Link><Link className="side-hero side-hero-bottom" href="/category/air-conditioners"><div><span><Translate k={"REFRESH YOUR SPACE"}/></span><h2><Translate k="Feel the"/><br/><Translate k="difference."/></h2><b><Translate k="Shop AC models"/> <ArrowUpRight size={16}/></b></div><span className="side-art side-art-media" aria-hidden="true"><img src={assetUrl('/bird-v30/icons/air-conditioners.webp')} alt="" width={900} height={900} loading="eager" decoding="async"/></span></Link></div></div></div>
   <BrandAtelier brands={atelierBrands}/>
   <section className="container perks-row"><div><Truck/><span><b><Translate k="Bangladesh focused"/></b><small><Translate k="Home appliances for Bangladesh"/></small></span></div><div><ShieldCheck/><span><b><Translate k="Know the specifications"/></b><small><Translate k="Compare key features"/></small></span></div><div><Headset/><span><b><Translate k="Ask before purchase"/></b><small><Translate k="Availability must be confirmed"/></small></span></div><div><RefreshCcw/><span><b><Translate k="Better buying decisions"/></b><small><Translate k="Clear category navigation"/></small></span></div></section>
   <ShopBySpace/>

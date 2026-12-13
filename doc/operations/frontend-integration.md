@@ -22,7 +22,7 @@ Local admin, created by `backend/scripts/seed_dev.py`: `dev-admin@bird.test` / `
 
 ## Photo upload
 
-Admins request `POST /api/admin/media/uploads`, then the browser PUTs the file to Cloudflare R2. The returned HTTPS address is saved with the existing media update.
+The API uploads product photos to the public Neon Object Storage bucket `assets` and returns an HTTPS address. The storefront displays that address and does not upload the file itself.
 
 ## Removed from the storefront
 

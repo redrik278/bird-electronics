@@ -1,4 +1,5 @@
 .venv/
+.venv-cli/
 .venv-workers/
 .venv-cli/
 .wrangler/

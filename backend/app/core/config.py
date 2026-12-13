@@ -23,11 +23,11 @@ class Settings(BaseSettings):
     db_pool_size: int = 5
     db_max_overflow: int = 2
     cache_ttl_seconds: int = 30
-    r2_account_id: str = ""
-    r2_access_key_id: str = ""
-    r2_secret_access_key: str = ""
-    r2_bucket: str = ""
-    r2_public_base_url: str = ""
+    aws_endpoint_url_s3: str = ""
+    aws_access_key_id: str = ""
+    aws_secret_access_key: str = ""
+    aws_region: str = "ap-southeast-1"
+    aws_bucket: str = "assets"
     admin_email: str = ""
     admin_password: str = ""
 
@@ -65,13 +65,13 @@ class Settings(BaseSettings):
         return bool(self.ssl_store_id and self.ssl_store_password and self.public_api_url)
 
     @property
-    def r2_configured(self) -> bool:
+    def storage_configured(self) -> bool:
         return bool(
-            self.r2_account_id
-            and self.r2_access_key_id
-            and self.r2_secret_access_key
-            and self.r2_bucket
-            and self.r2_public_base_url.startswith("https://")
+            self.aws_endpoint_url_s3.startswith("https://")
+            and self.aws_access_key_id
+            and self.aws_secret_access_key
+            and self.aws_region
+            and self.aws_bucket
         )
 
 

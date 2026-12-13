@@ -152,11 +152,6 @@ class SiteSettingsIn(BaseModel):
     presentation: dict = Field(default_factory=dict)
 
 
-class UploadIn(BaseModel):
-    contentType: str
-    contentLength: int
-
-
 class OrderStatusIn(BaseModel):
     status: str
 

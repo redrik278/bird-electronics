@@ -7,7 +7,7 @@ The first public deployment uses three free tiers. Each service hosts one part o
 | Storefront (`frontend/`) | Vercel | Free |
 | API (`backend/`) | Cloudflare Workers | Free |
 | Database | Neon PostgreSQL | Free |
-| Product photos | Cloudflare R2 | Free allowance |
+| Product photos | Neon Object Storage | Same Neon project |
 
 ## Storefront on Vercel
 
@@ -39,4 +39,4 @@ Local development follows the same split: the Next.js dev server in `frontend/`,
 
 ## First deployment boundary
 
-The storefront deploys from the `frontend` directory on Vercel. Product photos use an R2 bucket in the same Cloudflare account as the API. Domain, email, and a production payment merchant are later steps. Online card payment stays off until the SSLCOMMERZ sandbox has been checked against the API callback URL.
+The storefront deploys from the `frontend` directory on Vercel. The API uploads images to the public Neon Object Storage bucket `assets`, and the storefront displays those HTTPS addresses. Domain, email, and a production payment merchant are later steps. Online card payment stays off until the SSLCOMMERZ sandbox has been checked against the API callback URL.

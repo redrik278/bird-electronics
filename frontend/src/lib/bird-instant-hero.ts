@@ -1,5 +1,6 @@
 import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
+import {assetUrl} from '@/lib/asset-base';
 import {listProducts} from '@/lib/catalog';
 
 /** Server-side first paint for the homepage hero: no hydration-time DOM swap or client fetch. */
@@ -25,7 +26,7 @@ const categoryLabels:Record<string,string>={
  * Never show a generic appliance photograph as a named model's own photo. */
 function categoryIllustration(category:string){
  const known=['televisions','air-conditioners','washing-machines','refrigerators-freezers','blenders-mixers'];
- return `/bird-v17-2/icons/${known.includes(category)?category:'televisions'}.webp`;
+ return assetUrl(`/bird-v17-2/icons/${known.includes(category)?category:'televisions'}.webp`);
 }
 const categorySlides=(categories:string[]):InstantHeroSlide[]=>categories.slice(0,5).map(category=>({
  id:'category-'+category,label:categoryLabels[category]||category,eyebrow:'Explore our collections',

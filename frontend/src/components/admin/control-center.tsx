@@ -11,7 +11,7 @@ const links=[
   {name:'Orders',detail:'Move paid and cash-on-delivery orders through fulfillment.',url:'/admin/orders',icon:ShoppingBag,tag:'Orders'},
   {name:'Payments',detail:'Record a cash collection after a delivered cash-on-delivery order.',url:'/admin/payments',icon:WalletCards,tag:'Collections'},
   {name:'Customers',detail:'See accounts that have registered on the store.',url:'/admin/customers',icon:Users,tag:'Accounts'},
-  {name:'Product images',detail:'Upload a photo to Cloudflare R2 or paste an HTTPS image address.',url:'/admin/media',icon:ImageIcon,tag:'Photos'},
+  {name:'Product images',detail:'Upload a photo through the API, or paste an HTTPS image address.',url:'/admin/media',icon:ImageIcon,tag:'Photos'},
   {name:'Storefront appearance',detail:'Edit announcement text, the brand tagline, and the footer.',url:'/admin/site-settings',icon:Settings2,tag:'Copy'},
   {name:'Reports',detail:'See order totals from the live order list.',url:'/admin/reports',icon:BarChart3,tag:'Orders'},
 ];

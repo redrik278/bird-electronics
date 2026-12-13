@@ -385,40 +385,68 @@ def _insert_card_order(product_id: uuid.UUID, user_id: uuid.UUID) -> str:
         session.close()
 
 
-def test_photo_upload_uses_r2(client, monkeypatch) -> None:
+def test_photo_upload_stores_on_neon(client, monkeypatch) -> None:
     from app.core.config import get_settings
 
     token = admin_token(client)
+    settings = get_settings()
+    monkeypatch.setattr(settings, "aws_access_key_id", "")
     unconfigured = client.post(
         "/api/admin/media/uploads",
-        json={"contentType": "image/jpeg", "contentLength": 1200},
+        files={"file": ("photo.jpg", b"\xff\xd8\xff" + b"x" * 20, "image/jpeg")},
         headers=bearer(token),
     )
     assert unconfigured.status_code == 503
-    settings = get_settings()
-    monkeypatch.setattr(settings, "r2_account_id", "account")
-    monkeypatch.setattr(settings, "r2_access_key_id", "access-key")
-    monkeypatch.setattr(settings, "r2_secret_access_key", "secret-key-value")
-    monkeypatch.setattr(settings, "r2_bucket", "bird-photos")
-    monkeypatch.setattr(settings, "r2_public_base_url", "https://media.example.com")
+    monkeypatch.setattr(settings, "aws_endpoint_url_s3", "https://storage.example.test")
+    monkeypatch.setattr(settings, "aws_access_key_id", "access-key")
+    monkeypatch.setattr(settings, "aws_secret_access_key", "secret-key-value")
+    monkeypatch.setattr(settings, "aws_region", "ap-southeast-1")
+    monkeypatch.setattr(settings, "aws_bucket", "assets")
+
+    class _Response:
+        status = 200
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+        def read(self):
+            return b""
+
+    captured: dict[str, object] = {}
+
+    def fake_urlopen(request, timeout=60):
+        captured["url"] = request.full_url
+        captured["method"] = request.method
+        captured["body"] = request.data
+        captured["authorization"] = request.headers["Authorization"]
+        return _Response()
+
+    monkeypatch.setattr("app.services.storage.urlopen", fake_urlopen)
     rejected = client.post(
         "/api/admin/media/uploads",
-        json={"contentType": "image/gif", "contentLength": 1200},
+        files={"file": ("photo.gif", b"GIF89a", "image/gif")},
         headers=bearer(token),
     )
     assert rejected.status_code == 400
+    payload = b"RIFF" + b"x" * 20
     created = client.post(
         "/api/admin/media/uploads",
-        json={"contentType": "image/webp", "contentLength": 1200},
+        files={"file": ("photo.webp", payload, "image/webp")},
         headers=bearer(token),
     )
     assert created.status_code == 201
     body = created.json()
-    assert body["method"] == "PUT"
-    assert body["publicUrl"].startswith("https://media.example.com/products/")
+    assert body["publicUrl"].startswith("https://storage.example.test/assets/products/")
     assert body["publicUrl"].endswith(".webp")
-    assert body["uploadUrl"].startswith("https://account.r2.cloudflarestorage.com/bird-photos/products/")
-    assert "X-Amz-Signature=" in body["uploadUrl"]
-    assert body["headers"]["Content-Type"] == "image/webp"
+    assert captured["method"] == "PUT"
+    assert str(captured["url"]).startswith("https://storage.example.test/assets/products/")
+    assert captured["body"] == payload
+    assert "Credential=access-key/" in str(captured["authorization"])
     client.cookies.clear()
-    assert client.post("/api/admin/media/uploads", json={"contentType": "image/webp", "contentLength": 10}).status_code == 401
+    assert client.post(
+        "/api/admin/media/uploads",
+        files={"file": ("photo.webp", payload, "image/webp")},
+    ).status_code == 401

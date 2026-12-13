@@ -35,20 +35,20 @@ html[data-theme='dark'] .space-room-icon{background:#355563;color:#d3f6fa}
 /* BEGIN BIRD-ELECTRONICS SHOWROOM PHOTOS v33 */
 /* Only imagery for the existing four rooms changes; interaction and layout are untouched. */
 .space-studio-panel.space-scene-tv {
-  --bird-room-photo-fallback: url('/bird-v33/rooms/living-1920.webp');
-  --bird-room-photo: image-set(url('/bird-v33/rooms/living-1920.webp') 1x, url('/bird-v33/rooms/living-3840.webp') 2x);
+  --bird-room-photo-fallback: url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/living-1920.webp');
+  --bird-room-photo: image-set(url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/living-1920.webp') 1x, url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/living-3840.webp') 2x);
 }
 .space-studio-panel.space-scene-ac {
-  --bird-room-photo-fallback: url('/bird-v33/rooms/cooling-1920.webp');
-  --bird-room-photo: image-set(url('/bird-v33/rooms/cooling-1920.webp') 1x, url('/bird-v33/rooms/cooling-3840.webp') 2x);
+  --bird-room-photo-fallback: url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/cooling-1920.webp');
+  --bird-room-photo: image-set(url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/cooling-1920.webp') 1x, url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/cooling-3840.webp') 2x);
 }
 .space-studio-panel.space-scene-kitchen {
-  --bird-room-photo-fallback: url('/bird-v33/rooms/kitchen-1920.webp');
-  --bird-room-photo: image-set(url('/bird-v33/rooms/kitchen-1920.webp') 1x, url('/bird-v33/rooms/kitchen-3840.webp') 2x);
+  --bird-room-photo-fallback: url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/kitchen-1920.webp');
+  --bird-room-photo: image-set(url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/kitchen-1920.webp') 1x, url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/kitchen-3840.webp') 2x);
 }
 .space-studio-panel.space-scene-wash {
-  --bird-room-photo-fallback: url('/bird-v33/rooms/laundry-1920.webp');
-  --bird-room-photo: image-set(url('/bird-v33/rooms/laundry-1920.webp') 1x, url('/bird-v33/rooms/laundry-3840.webp') 2x);
+  --bird-room-photo-fallback: url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/laundry-1920.webp');
+  --bird-room-photo: image-set(url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/laundry-1920.webp') 1x, url('https://br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech/assets/bird-v33/rooms/laundry-3840.webp') 2x);
 }
 .space-studio-panel .space-scene-art {
   z-index: 0;

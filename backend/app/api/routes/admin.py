@@ -1,9 +1,9 @@
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, File, UploadFile
 
 from app.api.deps import get_admin, require_admin
 from app.core.config import Settings, get_settings
 from app.models.entities import User
-from app.schemas.dto import MediaIn, ProductIn, SiteSettingsIn, UploadIn
+from app.schemas.dto import MediaIn, ProductIn, SiteSettingsIn
 from app.services.admin import AdminService
 from app.services.storage import ObjectStorage
 
@@ -41,13 +41,13 @@ def media(q: str = "", user: User = Depends(require_admin), admin: AdminService 
 
 
 @router.post("/media/uploads", status_code=201)
-def create_upload(
-    body: UploadIn,
+async def create_upload(
+    file: UploadFile = File(),
     user: User = Depends(require_admin),
     settings: Settings = Depends(get_settings),
 ) -> dict:
     del user
-    return ObjectStorage(settings).upload_ticket(body.contentType, body.contentLength)
+    return ObjectStorage(settings).upload(file.content_type or "", await file.read())
 
 
 @router.patch("/media/{product_id}")

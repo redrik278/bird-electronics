@@ -1,7 +1,9 @@
 import hashlib
 import hmac
 from datetime import UTC, datetime
-from urllib.parse import quote
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote, urlparse
+from urllib.request import Request, urlopen
 from uuid import uuid4
 
 from app.core.config import Settings
@@ -12,94 +14,90 @@ _MAX_BYTES = 8 * 1024 * 1024
 
 
 class ObjectStorage:
-    """Short-lived upload URLs for Cloudflare R2. The browser sends the file directly."""
+    """Uploads bytes to the public Neon Object Storage bucket. The storefront only displays the HTTPS address."""
 
     def __init__(self, settings: Settings) -> None:
         self.settings = settings
 
-    def upload_ticket(self, content_type: str, content_length: int) -> dict:
-        if not self.settings.r2_configured:
+    def upload(self, content_type: str, body: bytes) -> dict:
+        if not self.settings.storage_configured:
             raise AppError("Photo storage is not configured.", 503)
         extension = _CONTENT_TYPES.get(content_type)
-        if extension is None or not 1 <= content_length <= _MAX_BYTES:
+        if extension is None or not 1 <= len(body) <= _MAX_BYTES:
             raise AppError("Use a JPEG, PNG, or WebP image up to 8 MB.", 400)
         key = f"products/{uuid4()}.{extension}"
-        upload_url = presign_put(
-            account_id=self.settings.r2_account_id,
-            access_key=self.settings.r2_access_key_id,
-            secret_key=self.settings.r2_secret_access_key,
-            bucket=self.settings.r2_bucket,
-            key=key,
-            content_type=content_type,
+        self.put_object(key, body, content_type)
+        return {"publicUrl": self.public_url(key)}
+
+    def put_object(self, key: str, body: bytes, content_type: str) -> None:
+        if not self.settings.storage_configured:
+            raise AppError("Photo storage is not configured.", 503)
+        endpoint = self.settings.aws_endpoint_url_s3.rstrip("/")
+        host = urlparse(endpoint).netloc
+        bucket = self.settings.aws_bucket.strip("/")
+        moment = datetime.now(UTC)
+        amz_date = moment.strftime("%Y%m%dT%H%M%SZ")
+        datestamp = moment.strftime("%Y%m%d")
+        payload_hash = hashlib.sha256(body).hexdigest()
+        canonical_uri = "/" + "/".join(quote(part, safe="-_.~") for part in (bucket, *key.split("/")))
+        signed_headers = "content-type;host;x-amz-content-sha256;x-amz-date"
+        canonical_headers = (
+            f"content-type:{content_type}\n"
+            f"host:{host}\n"
+            f"x-amz-content-sha256:{payload_hash}\n"
+            f"x-amz-date:{amz_date}\n"
         )
-        public = self.settings.r2_public_base_url.rstrip("/")
-        return {
-            "method": "PUT",
-            "uploadUrl": upload_url,
-            "publicUrl": f"{public}/{key}",
-            "headers": {"Content-Type": content_type},
-        }
+        canonical_request = "\n".join(
+            ["PUT", canonical_uri, "", canonical_headers, signed_headers, payload_hash]
+        )
+        scope = f"{datestamp}/{self.settings.aws_region}/s3/aws4_request"
+        string_to_sign = "\n".join(
+            [
+                "AWS4-HMAC-SHA256",
+                amz_date,
+                scope,
+                hashlib.sha256(canonical_request.encode()).hexdigest(),
+            ]
+        )
+        signature = hmac.new(
+            _signing_key(self.settings.aws_secret_access_key, datestamp, self.settings.aws_region),
+            string_to_sign.encode(),
+            hashlib.sha256,
+        ).hexdigest()
+        authorization = (
+            "AWS4-HMAC-SHA256 "
+            f"Credential={self.settings.aws_access_key_id}/{scope}, "
+            f"SignedHeaders={signed_headers}, Signature={signature}"
+        )
+        request = Request(
+            f"{endpoint}{canonical_uri}",
+            data=body,
+            method="PUT",
+            headers={
+                "Content-Type": content_type,
+                "Host": host,
+                "x-amz-content-sha256": payload_hash,
+                "x-amz-date": amz_date,
+                "Authorization": authorization,
+            },
+        )
+        try:
+            with urlopen(request, timeout=60) as response:
+                if response.status >= 300:
+                    raise AppError("Photo storage rejected the file.", 502)
+        except HTTPError as error:
+            raise AppError("Photo storage rejected the file.", 502) from error
+        except URLError as error:
+            raise AppError("Photo storage could not be reached.", 502) from error
+
+    def public_url(self, key: str) -> str:
+        endpoint = self.settings.aws_endpoint_url_s3.rstrip("/")
+        bucket = self.settings.aws_bucket.strip("/")
+        return f"{endpoint}/{bucket}/{key}"
 
 
-def presign_put(
-    *,
-    account_id: str,
-    access_key: str,
-    secret_key: str,
-    bucket: str,
-    key: str,
-    content_type: str,
-    expires: int = 120,
-    now: datetime | None = None,
-) -> str:
-    moment = now or datetime.now(UTC)
-    amz_date = moment.strftime("%Y%m%dT%H%M%SZ")
-    datestamp = moment.strftime("%Y%m%d")
-    host = f"{account_id}.r2.cloudflarestorage.com"
-    credential = f"{access_key}/{datestamp}/auto/s3/aws4_request"
-    scope = f"{datestamp}/auto/s3/aws4_request"
-    signed_headers = "content-type;host"
-    query = {
-        "X-Amz-Algorithm": "AWS4-HMAC-SHA256",
-        "X-Amz-Credential": credential,
-        "X-Amz-Date": amz_date,
-        "X-Amz-Expires": str(expires),
-        "X-Amz-SignedHeaders": signed_headers,
-    }
-    canonical_query = "&".join(
-        f"{_aws_quote(name)}={_aws_quote(query[name])}" for name in sorted(query)
-    )
-    canonical_uri = "/" + "/".join(_aws_quote(part) for part in (bucket, *key.split("/")))
-    canonical_headers = f"content-type:{content_type}\nhost:{host}\n"
-    canonical_request = "\n".join(
-        [
-            "PUT",
-            canonical_uri,
-            canonical_query,
-            canonical_headers,
-            signed_headers,
-            "UNSIGNED-PAYLOAD",
-        ]
-    )
-    string_to_sign = "\n".join(
-        [
-            "AWS4-HMAC-SHA256",
-            amz_date,
-            scope,
-            hashlib.sha256(canonical_request.encode()).hexdigest(),
-        ]
-    )
-    signing_key = _signing_key(secret_key, datestamp)
-    signature = hmac.new(signing_key, string_to_sign.encode(), hashlib.sha256).hexdigest()
-    return f"https://{host}{canonical_uri}?{canonical_query}&X-Amz-Signature={signature}"
-
-
-def _aws_quote(value: str) -> str:
-    return quote(value, safe="-_.~")
-
-
-def _signing_key(secret: str, datestamp: str) -> bytes:
+def _signing_key(secret: str, datestamp: str, region: str) -> bytes:
     date_key = hmac.new(f"AWS4{secret}".encode(), datestamp.encode(), hashlib.sha256).digest()
-    region_key = hmac.new(date_key, b"auto", hashlib.sha256).digest()
+    region_key = hmac.new(date_key, region.encode(), hashlib.sha256).digest()
     service_key = hmac.new(region_key, b"s3", hashlib.sha256).digest()
     return hmac.new(service_key, b"aws4_request", hashlib.sha256).digest()

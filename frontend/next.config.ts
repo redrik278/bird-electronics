@@ -4,6 +4,7 @@ const nextConfig:NextConfig={
   // before activating Cache Components in a future distributed deployment.
   cacheComponents:false,
   poweredByHeader:false,
+  images:{remotePatterns:[{protocol:'https',hostname:'br-odd-sun-aocr62y5.storage.c-2.ap-southeast-1.aws.neon.tech',pathname:'/assets/**'}]},
   async rewrites(){
     const api=(process.env.API_URL||process.env.NEXT_PUBLIC_API_URL||'').replace(/\/$/,'');
     if(!api)return [];

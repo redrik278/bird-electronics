@@ -26,19 +26,9 @@ uv run --python 3.14 pytest
 
 `APP_RUNTIME=local` keeps a pool of 5 connections. `APP_RUNTIME=workers` switches to a null pool so idle isolates do not hold Neon connections. Use the Neon pooled connection string in that mode.
 
-## Product photos on Cloudflare R2
+## Product photos
 
-Admin photo upload creates a short-lived PUT URL. The browser sends the file to R2, then the API stores the public HTTPS address on the product. Set these in `.env` and on the API host:
-
-```
-R2_ACCOUNT_ID=
-R2_ACCESS_KEY_ID=
-R2_SECRET_ACCESS_KEY=
-R2_BUCKET=bird-photos
-R2_PUBLIC_BASE_URL=https://media.example.com
-```
-
-`R2_PUBLIC_BASE_URL` is the bucket's public address (an `r2.dev` URL or a custom domain). On the bucket, allow `PUT` from the storefront origins (`http://localhost:3000`, `http://127.0.0.1:3000`, and the Vercel URL) and allow the `Content-Type` header. The free allowance is Standard storage: 10 GB, 1 million writes, and 10 million reads each month. Egress is free. Usage past that allowance is billed.
+The API uploads product photos and storefront images into the public Neon Object Storage bucket `assets`. The storefront only displays the returned HTTPS address. The storage key lives in the API environment.
 
 ## Rules
 

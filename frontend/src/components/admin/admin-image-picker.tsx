@@ -15,12 +15,12 @@ export function AdminImagePicker({initial='',name,onChange}:{initial?:string|nul
   if(!file||!rights||busy)return;
   setBusy(true);setNotice('');
   try{
-   const ticketResponse=await apiFetch('/api/admin/media/uploads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({contentType:file.type,contentLength:file.size})});
-   const ticket=await ticketResponse.json();
-   if(!ticketResponse.ok||typeof ticket.uploadUrl!=='string'||typeof ticket.publicUrl!=='string')throw new Error(ticket.error||'Upload unsuccessful');
-   const stored=await fetch(ticket.uploadUrl,{method:ticket.method||'PUT',headers:ticket.headers,body:file});
-   if(!stored.ok)throw new Error('The photo store rejected this file.');
-   setReference(ticket.publicUrl);onChange?.(ticket.publicUrl);setSuccess(true);setFile(null);
+   const body=new FormData();
+   body.append('file',file);
+   const storedResponse=await apiFetch('/api/admin/media/uploads',{method:'POST',body});
+   const stored=await storedResponse.json();
+   if(!storedResponse.ok||typeof stored.publicUrl!=='string')throw new Error(stored.error||'Upload unsuccessful');
+   setReference(stored.publicUrl);onChange?.(stored.publicUrl);setSuccess(true);setFile(null);
    setNotice('Photo uploaded. Save the product or click Save image to apply it.');
   }catch(e){setNotice(e instanceof Error?e.message:'Could not upload this photo');}
   finally{setBusy(false);}

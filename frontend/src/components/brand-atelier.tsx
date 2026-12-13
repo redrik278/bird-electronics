@@ -12,20 +12,17 @@ import {bird144RepairLogos} from './brand-logo-assets-v14_4';
 import {bird145MissingLogos} from './brand-logo-assets-v14_5';
 import {bird146VerifiedLogos} from './brand-logo-assets-v14_6';
 import {bird147FinalFourLogos} from './brand-logo-assets-v14_7';
+import {assetUrl} from '@/lib/asset-base';
 
-// All artwork lives on the Bird Electronics domain; no external logo requests in the browser.
+// Brand marks load from the public Neon assets bucket.
 const logoAssets:Record<string,string>={...bird14BrandLogos,...bird142AdditionalLogos,...bird143AdditionalLogos};
 // Invalid/misidentified previous images are not displayed unless a new source-verified
 // manufacturer asset was downloaded. Previously approved marks stay unchanged.
 const suspectLegacyArtwork = new Set(['oraimo','tefal','panasonic','haier','philips','midea','sony']);
 function logoForBrand(key:string){
- if(bird147FinalFourLogos[key]) return bird147FinalFourLogos[key];
- if(bird146VerifiedLogos[key]) return bird146VerifiedLogos[key];
- if(bird145MissingLogos[key]) return bird145MissingLogos[key];
- if(bird144RepairLogos[key]) return bird144RepairLogos[key];
- if(suspectLegacyArtwork.has(key)) return undefined;
- if(bird143AdditionalLogos[key]) return bird143AdditionalLogos[key];
- return logoAssets[key];
+ const path=bird147FinalFourLogos[key]||bird146VerifiedLogos[key]||bird145MissingLogos[key]||bird144RepairLogos[key]
+  ||(suspectLegacyArtwork.has(key)?'':(bird143AdditionalLogos[key]||logoAssets[key]));
+ return path?assetUrl(path):undefined;
 }
 
 export type AtelierBrand = {name:string; modelCount:number; categorySlugs:string[]};
