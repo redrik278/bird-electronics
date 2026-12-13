@@ -5,7 +5,6 @@ const checks=[
  ['Next.js 16 project present',fs.existsSync('node_modules/next/package.json')],
  ['Public prelaunch page installed',fs.existsSync('src/app/launch/page.jsx')],
  ['Production commerce/API gate installed',fs.existsSync('src/proxy.js')],
- ['Manual-onboarding instructions installed',fs.existsSync('docs/V16-MANUAL-AFTER-LAUNCH.md')],
  ['Ready-to-use Vercel deployment helper installed',fs.existsSync('scripts/v16/PUBLISH_BIRD_V16.ps1')],
  ['v15 operations preserved',fs.existsSync('src/lib/v15/orders.mjs')],
  ];

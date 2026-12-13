@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bird Electronics
 
-## Getting Started
+Home-appliance store for Bangladesh. This repository is split so the storefront, the API, and the notes can be deployed separately.
 
-First, run the development server:
+## Layout
+
+| Path | Role | Target host |
+|---|---|---|
+| `frontend/` | Next.js storefront | Vercel free plan |
+| `backend/` | FastAPI API | Cloudflare Workers free plan |
+| `doc/` | Architecture, platforms, and notes still to be written | — |
+
+The database is PostgreSQL on the Neon free tier. The API will own accounts, catalog writes, orders, and payments. The storefront will call that API.
+
+## Frontend
 
 ```bash
+cd frontend
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The current checkout still serves catalog pages from the Next.js app, including the API routes that will move into `backend/`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Backend
 
-## Learn More
+The FastAPI service is not implemented yet. See `backend/README.md`.
 
-To learn more about Next.js, take a look at the following resources:
+## Documentation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `doc/architecture.md` describes how the storefront, API, and database work together.
+- `doc/platforms.md` records the first deployment: Vercel, Cloudflare Workers, and Neon.
+- `doc/principle/`, `doc/standard/`, `doc/test/`, `doc/schema/`, `doc/api/`, `doc/security/`, and `doc/operations/` are reserved for notes still to be written.
