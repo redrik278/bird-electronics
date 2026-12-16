@@ -8,7 +8,6 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     app_env: str = "local"
-    app_runtime: str = "local"
     database_url: str
     jwt_secret: str
     access_token_minutes: int = 15

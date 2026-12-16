@@ -10,7 +10,7 @@ The shape is small on purpose. One thousand customers, their orders, and a few t
 |---|---|
 | `users` | Customer and admin accounts. Email is unique. |
 | `refresh_tokens` | SHA-256 of refresh tokens. Revoked tokens stay in the row. |
-| `login_attempts` | Failed-login window, shared by every Worker. |
+| `login_attempts` | Failed-login window. Stored in PostgreSQL so a restart does not clear it. |
 | `categories` | Storefront categories. Seeded on startup. Not a free-form string. |
 | `products` | Sellable Bird Electronics inventory. Price and stock are integers. |
 | `orders` | One checkout. Totals are integers in taka. |

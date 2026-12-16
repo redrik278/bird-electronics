@@ -6,7 +6,6 @@ os.environ["SHIPPING_DHAKA_BDT"] = "80"
 os.environ["SHIPPING_OUTSIDE_BDT"] = "150"
 os.environ["SSL_WEBHOOK_TOKEN"] = "test-webhook-token"
 os.environ["APP_ENV"] = "local"
-os.environ["APP_RUNTIME"] = "local"
 os.environ["CORS_ORIGINS"] = "http://localhost:3000"
 
 import pytest

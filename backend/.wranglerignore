@@ -1,7 +1,0 @@
-.venv/
-.venv-cli/
-.venv-workers/
-.pytest_cache/
-__pycache__/
-*.pyc
-.dev.vars

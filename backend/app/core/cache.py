@@ -3,7 +3,7 @@ from typing import Any
 
 
 class MemoryCache:
-    """Per-isolate TTL cache. Workers do not share it. PostgreSQL stays the source of truth."""
+    """In-process TTL cache. PostgreSQL stays the source of truth."""
 
     def __init__(self) -> None:
         self._items: dict[str, tuple[float, Any]] = {}

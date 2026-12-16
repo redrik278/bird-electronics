@@ -25,7 +25,7 @@
 
 ## Rate and size limits
 
-- Login failures: 8 per email per 15 minutes, stored in PostgreSQL so every Worker sees them.
+- Login failures: 8 per email per 15 minutes, stored in PostgreSQL so a restart does not clear the lockout.
 - Cart: at most 40 distinct products, quantity 1–10 each.
 - Catalog page size: default 24, maximum 60.
 - Admin product lists: 200 rows.

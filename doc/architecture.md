@@ -13,9 +13,9 @@ Next.js storefront          (Vercel)
         |
         |  HTTPS JSON
         v
-FastAPI API                 (Cloudflare Workers)
+FastAPI API                 (Northflank)
         |
-        |  SQL, one short connection per request
+        |  SQL through a small connection pool
         v
 PostgreSQL                  (Neon)
 ```
@@ -37,7 +37,7 @@ The storefront does not open a database connection. The browser does not receive
 1. The customer opens a page on the storefront.
 2. The storefront calls the API over HTTPS with the action and, when the customer is signed in, the session cookie or token.
 3. The API checks origin, authentication, and the payload.
-4. The API opens a short-lived connection to Neon, runs the query, and closes it. Workers do not keep a process-wide connection pool.
+4. The API uses its connection pool to run the query on Neon. The pool stays small so an idle container does not hold a crowd of database sessions.
 5. The API returns JSON. The storefront renders it.
 
 A payment notification from SSLCOMMERZ is the same kind of call, except the sender is the payment provider and the URL is on the API, not on Vercel. The API checks the notification, updates the order once, and records the event so a repeat notification does not charge or restock twice.

@@ -7,7 +7,7 @@ Home-appliance store for Bangladesh. This repository is split so the storefront,
 | Path | Role | Target host |
 |---|---|---|
 | `frontend/` | Next.js storefront | Vercel free plan |
-| `backend/` | FastAPI API | Cloudflare Workers free plan |
+| `backend/` | FastAPI API | Northflank Sandbox |
 | `doc/` | Architecture, standards, schema, and platform notes | — |
 
 The database is PostgreSQL on the Neon free tier. The API will own accounts, catalog writes, orders, and payments. The storefront will call that API.
@@ -31,5 +31,5 @@ The FastAPI service is in `backend/`. Local PostgreSQL listens on port 6432. Swa
 ## Documentation
 
 - `doc/architecture.md` describes how the storefront, API, and database work together.
-- `doc/platforms.md` records the first deployment: Vercel, Cloudflare Workers, and Neon.
+- `doc/platforms.md` records the deployment: Vercel, Northflank, and Neon.
 - `doc/principle/`, `doc/standard/`, `doc/security/`, `doc/schema/`, `doc/test/`, `doc/api/`, and `doc/operations/` hold the backend rules.

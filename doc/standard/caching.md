@@ -1,6 +1,6 @@
 # Caching
 
-The free Cloudflare Workers plan is 100,000 requests per day. One thousand shoppers fit when catalog reads are cached and checkout is not.
+Catalog reads are cached so a busy shop does not repeat the same query. Checkout is not cached.
 
 ## What is cached
 
@@ -11,7 +11,7 @@ The free Cloudflare Workers plan is 100,000 requests per day. One thousand shopp
 | `GET /api/products/brands` | 30 seconds | public |
 | `GET /api/products/{slug}` | 30 seconds | public |
 
-The response header is `Cache-Control: public, s-maxage=30, stale-while-revalidate=90`, the same window the storefront already uses. The process also keeps a `MemoryCache` for the same keys so a warm Worker isolate does not repeat the query.
+The response header is `Cache-Control: public, s-maxage=30, stale-while-revalidate=90`, the same window the storefront already uses. The process also keeps a `MemoryCache` for the same keys so a warm container does not repeat the query.
 
 ## What is never cached
 

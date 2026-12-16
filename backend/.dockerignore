@@ -1,0 +1,14 @@
+.venv
+.venv-cli
+.venv-workers
+.wrangler
+python_modules
+__pycache__
+.pytest_cache
+.env
+.env.*
+.dev.vars
+tests
+.git
+*.pyc
+default.profraw
