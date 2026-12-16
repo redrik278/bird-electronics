@@ -29,7 +29,7 @@ export function AdminImagePicker({initial='',name,onChange}:{initial?:string|nul
   <label>Image URL (external HTTPS link or your uploaded photo)
    <input name={name} type="text" value={reference} maxLength={1200} onChange={e=>change(e.target.value)} placeholder="https://... or /uploads/bird-products/..." autoComplete="off"/>
   </label>
-  <label>Or upload an image from your computer (JPEG, PNG, WebP; max 8 MB)
+  <label>Or upload an image from your computer (JPEG, PNG, WebP; max 4 MB)
    <input type="file" accept="image/jpeg,image/png,image/webp" onChange={e=>{setFile(e.currentTarget.files?.[0]||null);setNotice('');setSuccess(false);}}/>
   </label>
   <label className={styles.rights}><input type="checkbox" checked={rights} onChange={e=>setRights(e.currentTarget.checked)}/>I own this image or have permission to use it on Bird Electronics.</label>

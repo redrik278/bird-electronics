@@ -13,14 +13,14 @@ Open http://localhost:3000. `frontend/.env.local` must set `NEXT_PUBLIC_API_URL`
 
 ## Vercel
 
-Create the Vercel project with the root directory set to `frontend`. Framework preset is Next.js (`vercel.json`).
+The live shop is https://www.birdelectronicsbd.com. `birdelectronicsbd.com` redirects there. The Vercel project root is `frontend`. Framework preset is Next.js (`vercel.json`). Production deploys from `main`.
 
 Set these environment variables for Production and Preview:
 
 | Name | Value |
 |---|---|
-| `NEXT_PUBLIC_API_URL` | The public FastAPI origin |
-| `NEXT_PUBLIC_SITE_URL` | The Vercel site URL |
+| `NEXT_PUBLIC_API_URL` | `https://bird-electronics-api.vercel.app` |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.birdelectronicsbd.com` |
 | `NEXT_PUBLIC_SHIPPING_DHAKA_BDT` | Whole taka, for example `80` |
 | `NEXT_PUBLIC_SHIPPING_OUTSIDE_BDT` | Whole taka, for example `150` |
 | `API_URL` | Same origin as `NEXT_PUBLIC_API_URL`, used by the server rewrite |

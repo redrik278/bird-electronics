@@ -23,7 +23,5 @@ export function canPreviewLocally({
 
   const verb = String(method || 'GET').toUpperCase();
   // A local production preview is for browsing and testing cart UI, not sales.
-  if (verb === 'GET' || verb === 'HEAD') return true;
-  // Cart selection merely resolves price/availability; it does not create orders.
-  return verb === 'POST' && path === '/api/v24/checkout-selection';
+  return verb === 'GET' || verb === 'HEAD';
 }

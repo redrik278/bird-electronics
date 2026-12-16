@@ -1,53 +1,73 @@
 # Platforms
 
-The public deployment uses three hosts. Each one runs one part of the system from `architecture.md`.
+Production is two Vercel projects and one Neon project.
 
-| Part | Platform | Plan |
+| Part | Platform | Address |
 |---|---|---|
-| Storefront (`frontend/`) | Vercel | Free |
-| API (`backend/`) | Northflank | Sandbox (free, card required) |
-| Database | Neon PostgreSQL | Free |
-| Product photos | Neon Object Storage | Same Neon project |
+| Storefront (`frontend/`) | Vercel, Hobby, Next.js | https://www.birdelectronicsbd.com |
+| API (`backend/`) | Vercel, Hobby, FastAPI | https://bird-electronics-api.vercel.app |
+| Database | Neon PostgreSQL, free | Neon project `bird-electronics-prod` |
+| Images | Neon Object Storage, public bucket `assets` | Served from the Neon storage host |
 
-## Storefront on Vercel
+Both Vercel projects belong to the `bird-electronics` team. A commit on `main` of the connected GitHub repository `nwoshadalve/bird-electronics` deploys both. Other branches get preview deployments. This clone’s `origin` may be a different GitHub account; Vercel only deploys the repository it is connected to.
 
-Vercel builds and serves the Next.js app. The Vercel project root is `frontend/`.
-
-The storefront's public environment holds the API origin, `NEXT_PUBLIC_API_URL`. It does not hold `DATABASE_URL` or payment store passwords. Customers and staff reach the shop on the Vercel URL. Their browsers then call the API on the Northflank URL.
-
-## API on Northflank
-
-Northflank runs the FastAPI container from `backend/Dockerfile`. The service stays awake. Checkout, admin, account, and payment callbacks use that one HTTPS origin.
-
-Create the Northflank project in **Asia Southeast** so the container sits in the same region as the Neon database. Use one service, the `nf-compute-50` size (0.5 vCPU, 1 GB). That is about $12 of the Sandbox's $20 monthly credit. Do not add a Northflank database. The API keeps using the existing Neon database `bird`.
-
-Build settings:
+## Storefront
 
 | Setting | Value |
 |---|---|
-| Build context | `backend` |
-| Dockerfile | `backend/Dockerfile` |
-| Internal port | `8000` (or the `PORT` Northflank injects) |
-| Health check | `GET /health` |
+| Project | `bird-electronics` |
+| Root directory | `frontend` |
+| Framework | Next.js |
+| Production branch | `main` |
+| Files outside the root | Excluded |
 
-Secrets live in the Northflank service environment, not in the Vercel project and not in the repository: `DATABASE_URL` (the Neon pooled URL, `postgresql+psycopg://`), `JWT_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `CORS_ORIGINS`, the two shipping fees, and the Neon object-storage keys when photo upload is on. Set `APP_ENV=production` and `PUBLIC_API_URL` to the Northflank HTTPS address.
+Public environment variables, set for Production, Preview, and Development:
 
-The process keeps a pool of 5 connections, plus 2 overflow, through Neon's pooled host. Neon free compute can still sleep when idle, so the first query after a quiet period may be slow.
+| Name | Purpose |
+|---|---|
+| `NEXT_PUBLIC_API_URL` | `https://bird-electronics-api.vercel.app` |
+| `API_URL` | Same origin, used by the Next.js rewrite |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.birdelectronicsbd.com` |
+| `NEXT_PUBLIC_SHIPPING_DHAKA_BDT` | `80` |
+| `NEXT_PUBLIC_SHIPPING_OUTSIDE_BDT` | `150` |
+| `NEXT_PUBLIC_ASSET_BASE_URL` | Public `assets` bucket URL |
 
-## Database on Neon
+The storefront does not receive `DATABASE_URL`, the JWT secret, or the storage keys. Product and room images are plain image URLs on Neon, so they do not use Vercel image optimization.
 
-Neon hosts the PostgreSQL database. The API is the only application that connects to it.
+## API
 
-The free tier suspends idle compute and resumes it on the next query. Schema changes are applied from the notes and migrations that will be kept in `doc/schema/`.
+| Setting | Value |
+|---|---|
+| Project | `bird-electronics-api` |
+| Root directory | `backend` |
+| Framework | FastAPI |
+| Production branch | `main` |
+| Files outside the root | Excluded |
+| Health | `GET /health` |
+| Database check | `GET /ready` |
 
-## How the three are wired
+Vercel runs `app` from `backend/app/main.py` as one Python function. It is not an always-on container. The function reads its settings from the project environment.
+
+Secrets stay in the Vercel environment, not in the storefront project: `DATABASE_URL` (Neon pooled URL, `postgresql+psycopg://`), `JWT_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `CORS_ORIGINS`, and the `AWS_*` storage values. Also set `APP_ENV=production`, `PUBLIC_API_URL=https://bird-electronics-api.vercel.app`, `SHIPPING_DHAKA_BDT=80`, `SHIPPING_OUTSIDE_BDT=150`, `DB_POOL_SIZE=1`, and `DB_MAX_OVERFLOW=0`.
+
+`CORS_ORIGINS` includes `https://www.birdelectronicsbd.com`, `https://bird-electronics.vercel.app`, and the local Next.js origins. The apex name redirects to `www`. Photo uploads accept JPEG, PNG, and WebP up to 4 MB, which fits the Hobby request-body limit. The API writes the object; the browser only displays `publicUrl`.
+
+## Database and images on Neon
+
+Neon hosts PostgreSQL. Only the API connects to it. Idle compute sleeps and wakes on the next query. The API uses the pooled connection string and, on Vercel, one connection plus no overflow.
+
+The public bucket `assets` holds storefront images and product photos. The private bucket `uploads` is separate and is not used by the shop.
+
+## How a request moves
 
 ```text
-Browser  ->  Vercel (Next.js)  ->  Northflank (FastAPI)  ->  Neon (PostgreSQL)
+Browser  ->  Vercel (Next.js)  ->  Vercel (FastAPI)  ->  Neon (PostgreSQL)
+                                      |
+                                      +->  Neon Object Storage (assets)
 ```
 
-Local development follows the same split: the Next.js dev server in `frontend/`, the FastAPI app in `backend/`, and a Neon database URL in the API environment when you are not using the local Docker database.
+Local development uses the same split: Next.js on port 3000, FastAPI on port 8000, and PostgreSQL in Docker on port 6432 when `DATABASE_URL` points at the local database.
 
-## First deployment boundary
+## Still later
 
-The storefront deploys from the `frontend` directory on Vercel. The API uploads images to the public Neon Object Storage bucket `assets`, and the storefront displays those HTTPS addresses. Domain, email, and a production payment merchant are later steps. Online card payment stays off until the SSLCOMMERZ sandbox has been checked against the API callback URL.
+A custom domain, email, and a production SSLCOMMERZ merchant are not part of this deployment. Card payment stays off until the merchant credentials and the API callback URL have been checked.

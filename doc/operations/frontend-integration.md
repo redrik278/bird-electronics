@@ -14,11 +14,14 @@ The storefront keeps its pages. Sellable data and customer actions go to the Fas
 
 Local admin, created by `backend/scripts/seed_dev.py`: `dev-admin@bird.test` / `correct-horse-battery`.
 
-## This pass
+## Production
 
-1. Server catalog (`listProducts`, `getProduct`, brand list) reads `/api/products` when the API URL is set.
-2. Shop filters, sign-in, registration, account, logout, checkout, the legacy admin console, site text, and media URL updates call the API.
-3. `/checkout` uses that API instead of the older v15 checkout while the API URL is set.
+| App | Address |
+|---|---|
+| Storefront | https://www.birdelectronicsbd.com |
+| API | https://bird-electronics-api.vercel.app |
+
+When `NEXT_PUBLIC_API_URL` is set, catalog, sign-in, registration, account, checkout, and admin screens call that API. An empty API URL keeps the local research catalog for browsing only. Those rows are not sellable.
 
 ## Photo upload
 

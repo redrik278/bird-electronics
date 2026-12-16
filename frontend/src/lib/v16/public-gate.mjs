@@ -4,7 +4,7 @@
  * All existing API/cart/checkout paths stay inaccessible in production.
  * Local `next dev` continues to expose the original application for testing.
  */
-const EXACT_ALLOWED = new Set(['/launch','/api/v16/status','/favicon.ico','/icon.png','/apple-icon.png']);
+const EXACT_ALLOWED = new Set(['/launch','/favicon.ico','/icon.png','/apple-icon.png']);
 export function classifyV16({pathname,method='GET',production=false}) {
   const path = typeof pathname === 'string' && pathname.startsWith('/') ? pathname : '/';
   const verb = String(method).toUpperCase();

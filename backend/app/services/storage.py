@@ -10,7 +10,7 @@ from app.core.config import Settings
 from app.core.errors import AppError
 
 _CONTENT_TYPES = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp"}
-_MAX_BYTES = 8 * 1024 * 1024
+_MAX_BYTES = 4 * 1024 * 1024
 
 
 class ObjectStorage:
@@ -24,7 +24,7 @@ class ObjectStorage:
             raise AppError("Photo storage is not configured.", 503)
         extension = _CONTENT_TYPES.get(content_type)
         if extension is None or not 1 <= len(body) <= _MAX_BYTES:
-            raise AppError("Use a JPEG, PNG, or WebP image up to 8 MB.", 400)
+            raise AppError("Use a JPEG, PNG, or WebP image up to 4 MB.", 400)
         key = f"products/{uuid4()}.{extension}"
         self.put_object(key, body, content_type)
         return {"publicUrl": self.public_url(key)}

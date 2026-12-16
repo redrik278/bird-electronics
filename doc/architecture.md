@@ -13,7 +13,7 @@ Next.js storefront          (Vercel)
         |
         |  HTTPS JSON
         v
-FastAPI API                 (Northflank)
+FastAPI API                 (Vercel)
         |
         |  SQL through a small connection pool
         v
@@ -37,7 +37,7 @@ The storefront does not open a database connection. The browser does not receive
 1. The customer opens a page on the storefront.
 2. The storefront calls the API over HTTPS with the action and, when the customer is signed in, the session cookie or token.
 3. The API checks origin, authentication, and the payload.
-4. The API uses its connection pool to run the query on Neon. The pool stays small so an idle container does not hold a crowd of database sessions.
+4. The API uses its connection pool to run the query on Neon. On Vercel that pool is one connection. Local Docker uses a pool of 5.
 5. The API returns JSON. The storefront renders it.
 
 A payment notification from SSLCOMMERZ is the same kind of call, except the sender is the payment provider and the URL is on the API, not on Vercel. The API checks the notification, updates the order once, and records the event so a repeat notification does not charge or restock twice.
@@ -46,16 +46,16 @@ A payment notification from SSLCOMMERZ is the same kind of call, except the send
 
 Until Neon has verified Bird Electronics inventory, the storefront can still show the researched catalog that ships with the frontend. Those listings are market reference data. They are not stock the shop can sell. Placing an order requires the API and the database.
 
-## Documents still to write
+## Where the notes live
 
-| Folder | Will hold |
+| Folder | Holds |
 |---|---|
 | `doc/principle/` | Product and engineering principles |
-| `doc/standard/` | Coding, API, and review standards |
+| `doc/standard/` | Coding, caching, and review standards |
 | `doc/test/` | Test strategy and cases |
 | `doc/schema/` | PostgreSQL schema |
 | `doc/api/` | HTTP contracts between the storefront and the API |
 | `doc/security/` | Auth, payments, and secrets |
-| `doc/operations/` | Environments, backups, and release checks |
+| `doc/operations/` | Environments, free-tier limits, and the storefront integration |
 
-The first deployment hosts are described in `platforms.md`.
+The live hosts and project settings are in `platforms.md`.

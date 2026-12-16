@@ -1,5 +1,5 @@
 // Uploaded images have unguessable filenames and are never executable content.
-export const IMAGE_MAX_BYTES = 8 * 1024 * 1024;
+export const IMAGE_MAX_BYTES = 4 * 1024 * 1024;
 export const UPLOADED_PHOTO_PATTERN = /^\/uploads\/bird-products\/[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}\.(?:jpg|png|webp)$/i;
 
 export function isUploadedProductPhoto(value) {

@@ -1,16 +1,16 @@
 # Bird Electronics
 
-Home-appliance store for Bangladesh. This repository is split so the storefront, the API, and the notes can be deployed separately.
+Home-appliance store for Bangladesh. The storefront and the API deploy separately. Only the API talks to the database.
 
 ## Layout
 
-| Path | Role | Target host |
+| Path | Role | Host |
 |---|---|---|
-| `frontend/` | Next.js storefront | Vercel free plan |
-| `backend/` | FastAPI API | Northflank Sandbox |
+| `frontend/` | Next.js storefront | https://www.birdelectronicsbd.com |
+| `backend/` | FastAPI API | https://bird-electronics-api.vercel.app |
 | `doc/` | Architecture, standards, schema, and platform notes | — |
 
-The database is PostgreSQL on the Neon free tier. The API will own accounts, catalog writes, orders, and payments. The storefront will call that API.
+PostgreSQL and the public image bucket `assets` are on Neon. Project settings, environment names, and the Git branch that deploys production are in `doc/platforms.md`.
 
 ## Frontend
 
@@ -20,9 +20,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
-
-The current checkout still serves catalog pages from the Next.js app, including the API routes that will move into `backend/`.
+Open http://localhost:3000. Set `NEXT_PUBLIC_API_URL` to the API.
 
 ## Backend
 
@@ -31,5 +29,5 @@ The FastAPI service is in `backend/`. Local PostgreSQL listens on port 6432. Swa
 ## Documentation
 
 - `doc/architecture.md` describes how the storefront, API, and database work together.
-- `doc/platforms.md` records the deployment: Vercel, Northflank, and Neon.
+- `doc/platforms.md` records the live Vercel and Neon setup.
 - `doc/principle/`, `doc/standard/`, `doc/security/`, `doc/schema/`, `doc/test/`, `doc/api/`, and `doc/operations/` hold the backend rules.

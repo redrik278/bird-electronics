@@ -1,6 +1,6 @@
 # JWT authentication
 
-Access tokens are JSON Web Tokens signed with HMAC-SHA256. Refresh tokens are opaque and stored only as a SHA-256 hash, so a restart or a second container can still validate them.
+Access tokens are JSON Web Tokens signed with HMAC-SHA256. Refresh tokens are opaque and stored only as a SHA-256 hash, so a restart or another function instance can still validate them.
 
 ## Tokens
 

@@ -1,0 +1,9 @@
+.env
+.env.*
+.venv
+.venv-cli
+default.profraw
+__pycache__
+.pytest_cache
+.mypy_cache
+*.profraw

@@ -59,7 +59,7 @@ export function proxy(request) {
       /^\/category\/[^/]+$/.test(path);
 
     const indexable =
-      request.nextUrl.hostname === 'birdelectronicsbd.com' &&
+      request.nextUrl.hostname === 'www.birdelectronicsbd.com' &&
       ['GET', 'HEAD'].includes(request.method) &&
       publicPage;
 

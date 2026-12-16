@@ -11,7 +11,7 @@ Catalog reads are cached so a busy shop does not repeat the same query. Checkout
 | `GET /api/products/brands` | 30 seconds | public |
 | `GET /api/products/{slug}` | 30 seconds | public |
 
-The response header is `Cache-Control: public, s-maxage=30, stale-while-revalidate=90`, the same window the storefront already uses. The process also keeps a `MemoryCache` for the same keys so a warm container does not repeat the query.
+The response header is `Cache-Control: public, s-maxage=30, stale-while-revalidate=90`, the same window the storefront already uses. The process also keeps a `MemoryCache` for the same keys so a warm function does not repeat the query.
 
 ## What is never cached
 

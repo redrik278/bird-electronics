@@ -4,7 +4,7 @@ FastAPI service for Bird Electronics.
 
 - **Local API:** [http://localhost:8000/docs](http://localhost:8000/docs) (Swagger) and `/redoc`
 - **Local database:** PostgreSQL 16 in Docker, published on port **6432**
-- **Production target:** Northflank Sandbox, Neon PostgreSQL free tier
+- **Production:** https://bird-electronics-api.vercel.app on Vercel, with Neon PostgreSQL
 
 Accounts, sellable catalog, stock, orders, and payments live here. The researched market catalog stays in the Next.js app and is not sellable.
 
@@ -24,23 +24,15 @@ The app database is `bird`. Tests use `bird_test` on the same server:
 uv run --python 3.14 pytest
 ```
 
-The process keeps a pool of 5 connections. Point `DATABASE_URL` at the Neon pooled connection string (`postgresql+psycopg://`) when this API should use the shared `bird` database.
+Locally the process keeps a pool of 5 connections. On Vercel the pool is 1. Point `DATABASE_URL` at the Neon pooled connection string (`postgresql+psycopg://`) when this API should use the shared `bird` database.
 
-## Northflank
+## Vercel
 
-`Dockerfile` builds this service. In the Northflank project (region **Asia Southeast**):
+The Vercel project is `bird-electronics-api`. Its root directory is `backend`, the framework is FastAPI, and production deploys from `main`. Vercel runs the `app` object in `app/main.py`. Health is `GET /health`.
 
-| Setting | Value |
-|---|---|
-| Build context | `backend` |
-| Dockerfile | `Dockerfile` |
-| Compute | `nf-compute-50` (0.5 vCPU, 1 GB) |
-| Port | `8000` |
-| Health check | `GET /health` |
+Set these in the Vercel project environment, not in the storefront: `APP_ENV=production`, `DATABASE_URL`, `JWT_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `CORS_ORIGINS` (the storefront origin, and localhost while developing), `SHIPPING_DHAKA_BDT`, `SHIPPING_OUTSIDE_BDT`, `PUBLIC_API_URL`, `DB_POOL_SIZE=1`, `DB_MAX_OVERFLOW=0`, and the `AWS_*` object-storage values. The storefront `NEXT_PUBLIC_API_URL` is `https://bird-electronics-api.vercel.app`.
 
-Set these in the service environment, not in git: `APP_ENV=production`, `DATABASE_URL`, `JWT_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `CORS_ORIGINS` (the Vercel origin, and localhost while developing), `SHIPPING_DHAKA_BDT`, `SHIPPING_OUTSIDE_BDT`, `PUBLIC_API_URL`, and the `AWS_*` object-storage values when photo upload is on. After the service has a public URL, set the storefront `NEXT_PUBLIC_API_URL` to that address with no trailing slash.
-
-Do not create a Northflank Postgres addon. The database stays on Neon.
+The database stays on Neon. There is no separate database service on Vercel.
 
 ## Product photos
 
