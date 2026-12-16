@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import {memo,useState} from 'react';
 import {Heart,GitCompareArrows,ShoppingCart,Check,ArrowUpRight,ArrowRight} from 'lucide-react';
+import {assetUrl} from '@/lib/asset-base';
 import {categories} from '@/lib/catalog-shared';
 import type {Product} from '@/lib/catalog-shared';
 import {usePreferences} from './presentation-preferences';
@@ -10,8 +11,8 @@ import {useStore} from './store-provider';
 export function ProductArt({product,large=false}:{product:Product;large?:boolean}){
  const [failed,setFailed]=useState(false);
  return <div className={'product-art'+(large?' product-art-large':'')+' appliance-art'} style={{background:`linear-gradient(155deg,${product.accent},#fff 80%)`}}>
-  {product.image&&!failed?/* eslint-disable-next-line @next/next/no-img-element -- External reference photos are research-only until merchant supplies licensed assets. */
-   <img src={product.image} alt={product.title} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>
+  {product.image&&!failed?/* eslint-disable-next-line @next/next/no-img-element -- External reference photos stay as given. Site paths load from the public Neon bucket. */
+   <img src={assetUrl(product.image)} alt={product.title} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>
    :<><div className="product-glow"/><span aria-hidden="true">{product.emoji}</span></>}
  </div>;
 }

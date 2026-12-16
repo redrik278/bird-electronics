@@ -9,7 +9,7 @@ Production is two Vercel projects and one Neon project.
 | Database | Neon PostgreSQL, free | Neon project `bird-electronics-prod` |
 | Images | Neon Object Storage, public bucket `assets` | Served from the Neon storage host |
 
-Both Vercel projects belong to the `bird-electronics` team. A commit on `main` of the connected GitHub repository `nwoshadalve/bird-electronics` deploys both. Other branches get preview deployments. This clone’s `origin` may be a different GitHub account; Vercel only deploys the repository it is connected to.
+Both Vercel projects belong to the `bird-electronics` team. They deploy from `main` of https://github.com/redrik278/bird-electronics. Other branches get preview deployments. Vercel can save that connection only after the repository author installs the Vercel GitHub app on the `redrik278` account and allows this repository. Until that approval, the projects are not attached to a Git repository, so a push does not deploy.
 
 ## Storefront
 
